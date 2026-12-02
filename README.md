@@ -51,6 +51,7 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 - **Ground-Truth Fixtures & Browser-Local Inspector**: [https://realtest.org/benchmark/](https://realtest.org/benchmark/)
 - **No-Login & Watermark-Free Filter**: [https://realtest.org/free/](https://realtest.org/free/)
 - **Task-Bound Alternatives Matrix**: [https://realtest.org/alternatives/](https://realtest.org/alternatives/)
+- **Official Public Mirrors**: [GitHub (`realtest-org/online-tool-benchmarks`)](https://github.com/realtest-org/online-tool-benchmarks) · [HuggingFace (`realtest-org/online-tool-benchmarks`)](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)
 
 ---
 
