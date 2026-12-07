@@ -1,13 +1,13 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-07, RealTest indexes **537 verified product profiles**, **53 active task categories**, and **658 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-07, RealTest indexes **538 verified product profiles**, **55 active task categories**, and **666 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
 - **Current Pricing Separated from Historical Benchmarks**: Product profiles carry structured pricing plans verified against archived official captures without altering historical benchmark scores or test dates.
 - **Traceable Native Evidence**: Every released score binds to a versioned Ground-Truth fixture (`anchor_*_v1`), a native exported artifact, network-observed server wait time, and a seven-aspect editorial assessment.
 
-## Task Benchmark Hubs (53 Active Categories)
+## Task Benchmark Hubs (55 Active Categories)
 
 - [Background removal](https://realtest.org/tasks/background-remover/): Remove backgrounds. Compare edges, exports and pricing (74 released, 47 no-login & watermark-free; top: canva.com (95/100), photopea.com (93/100), Clipdrop (91/100))
 - [Image compression](https://realtest.org/tasks/image-compressor/): Compare file size, visual quality and export formats (50 released, 42 no-login & watermark-free; top: Squoosh (97/100), JPEG-Optimizer (95/100), picresize.com (95/100))
@@ -57,17 +57,19 @@
 - [Subtitle translator](https://realtest.org/tasks/subtitle-translator/): Compare SRT/VTT subtitle translators on cue timestamp alignment, numerical/token translation fidelity, segment retention, and free export gates (1 released, 1 no-login & watermark-free; top: subtitlewise.com (96/100))
 - [AI Room Redesign](https://realtest.org/tasks/ai-room-redesign/): Compare AI room redesign and virtual staging tools on architectural perspective preservation (structure_corr), genuine interior restyling delta, output resolution retention, and free watermark or credit gates (2 released, 0 no-login & watermark-free; top: roomdesign-ai.online (89/100), airoomredesign.net (50/100))
 - [Manga & comic image translator](https://realtest.org/tasks/manga-comic-translator/): Compare manga and comic image translators on speech-bubble OCR/inpainting & English typesetting clarity, non-bubble line-art/screentone retention, output resolution preservation, and free export or credit gates (1 released, 0 no-login & watermark-free; top: mangatranslate.com (84/100))
-- [Audio Trimmer](https://realtest.org/tasks/audio-trimmer/): Compare audio trimmers on segment cut duration accuracy (4.0s–11.0s, 7.0s target), spectral fidelity, sample rate and stereo channel retention, and free export format or duration gates (1 released, 0 no-login & watermark-free; top: cocuyo.ai (97/100))
+- [Audio Trimmer](https://realtest.org/tasks/audio-trimmer/): Compare audio trimmers on segment cut duration accuracy (4.0s–11.0s, 7.0s target), spectral fidelity, sample rate and stereo channel retention, and free export format or duration gates (3 released, 0 no-login & watermark-free; top: soundtools.app (98/100), delkaro.de (98/100), cocuyo.ai (97/100))
 - [AI video object swap](https://realtest.org/tasks/ai-video-object-swap/): Compare AI video object & character swap tools on foreground replacement quality, background retention, duration & resolution preservation, and free watermark or credit gates (1 released, 0 no-login & watermark-free; top: anypose.art (79/100))
 - [AI Image Extender](https://realtest.org/tasks/ai-image-extender/): Compare AI image extender & outpainting tools on canvas expansion ratio (16:9 / >=1.3x), core subject preservation (core_preservation_corr), border texture synthesis quality, and free watermark or credit gates (1 released, 0 no-login & watermark-free; top: uncropai.pro (82/100))
 - [AI voice cloning](https://realtest.org/tasks/ai-voice-cloning/): Compare AI voice cloning tools on cloned-speech container validity, sample rate and duration integrity (anchor_voiceclone_v1), verification token articulation, and free quota or paywall gates (2 released, 0 no-login & watermark-free; top: finevoice.org (77/100), miso-one.com (69/100))
-- [Audio format converter](https://realtest.org/tasks/audio-converter/): Compare online audio format converters on transcoding the 6.0s 44.1kHz stereo M4A master (anchor_audioconv_v1) into MP3/WAV/FLAC: container validity, duration & stereo channel retention, sample rate/spectral fidelity, and local vs cloud free export limits (1 released, 0 no-login & watermark-free; top: ai-video-download.com (91/100))
+- [Audio format converter](https://realtest.org/tasks/audio-converter/): Compare online audio format converters on transcoding the 6.0s 44.1kHz stereo M4A master (anchor_audioconv_v1) into MP3/WAV/FLAC: container validity, duration & stereo channel retention, sample rate/spectral fidelity, and local vs cloud free export limits (3 released, 0 no-login & watermark-free; top: soundtools.app (97/100), audiotranscriber.org (95/100), ai-video-download.com (91/100))
+- [GLB 3D model viewer](https://realtest.org/tasks/glb-model-viewer/): Compare online GLB 3D model viewers on loading the multi-material PBR calibration sculpture (anchor_glb_v1; 962 vertices, 1,600 faces): geometry preservation, render/mesh export integrity (STL/OBJ/GLB/PNG), browser-local zero-upload privacy, and free export gates (1 released, 0 no-login & watermark-free; top: imageto3dmodel.io (90/100))
+- [Online PDF text editor](https://realtest.org/tasks/pdf-editor/): Compare online PDF text editors on in-place editing of the 2-page vector quotation master (anchor_pdfedit_v1): target edit completion, genuine stale-text purging vs white-box masking, unmodified table & page-2 retention, and free watermark-free export gates (3 released, 3 no-login & watermark-free; top: Sejda (95/100), komopdf.com (87/100), nocoai.co.kr (47/100))
 
 ## Key Entry Points & Machine-Readable Datasets
-- [Complete Benchmark Corpus (Markdown Tables · All 658 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 53 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 666 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 55 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (537 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (53 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (538 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (55 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -76,7 +78,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 658 released reports and 537 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 666 released reports and 538 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -84,7 +86,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (658 Released Assessments Across 53 Categories & 537 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (666 Released Assessments Across 55 Categories & 538 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 74 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -930,10 +932,12 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | mangatranslate.com | `mangatranslate.com` | **84** (83.9) | — / — | Yes | No/Gated | 1024 × 1024 · PNG | `13.18s` | 2026-11-28 | MangaTranslate (mangatranslate.com, Ficory LLC) lets guests translate without sign-in using 5 daily IP credits (13.18s async server wait), cleanly inpainting and typesetting all 3 Japanese speech bubbles into natural English comic lettering at full 1024x1024 resolution with 97.6% line-art/screentone retention and clear pricing; the main trade-off is a bottom-right 'MANGATRANSLATE.COM' footer watermark on free exports (removed on $8/mo+ plans). | [Profile](https://realtest.org/tools/mangatranslate.com/#feature-manga-comic-translator) · [Report](https://realtest.org/reviews/manga-comic-translator/mangatranslate.com/) |
 
-## Table 49: Audio Trimmer (`audio-trimmer` · Fixture `anchor_audiotrim_v1` · 1 Tools)
+## Table 49: Audio Trimmer (`audio-trimmer` · Fixture `anchor_audiotrim_v1` · 3 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| #1 | cocuyo.ai | `cocuyo.ai` | **97** (97.3) | — / — | No | No/Gated | MP3 · Output attached | `0.32s` | 2026-11-30 | Pure browser-side trimmer slices MP3s in 0.32s (7.03s vs 7.0s target, 99.6% duration accuracy, 0.9998 spectral similarity) with zero server upload and zero credit cost; free login required to download. | [Profile](https://realtest.org/tools/cocuyo.ai/#feature-audio-trimmer) · [Report](https://realtest.org/reviews/audio-trimmer/cocuyo.ai/) |
+| #1 | soundtools.app | `soundtools.app` | **98** (98.1) | — / — | Yes | No/Gated | WAV · Output attached | `0.22s` | 2026-12-07 | Sound Tools' Audio Trimmer is 100% free, account-free, ad-free, and zero-upload (0 bytes transmitted via CDP), pairing millisecond-exact numeric Start/End inputs with 0.22s local export of a zero-error 7.000s 48 kHz stereo lossless PCM WAV (100.0% duration accuracy, 1.0000 spectral similarity; MP3 also supported); main limits are the 40 MB / 3-minute per-file browser cap and minimal independent-developer entity disclosure. | [Profile](https://realtest.org/tools/soundtools.app/#feature-audio-trimmer) · [Report](https://realtest.org/reviews/audio-trimmer/soundtools.app/) |
+| #2 | delkaro.de | `delkaro.de` | **98** (97.5) | — / — | Yes | No/Gated | WAV · Output attached | `0.11s` | 2026-12-07 | DELKARO's browser audio trimmer is permanently free without login, runs zero third-party trackers under a full German Impressum disclosure, and exported a zero-error 7.000s 48 kHz stereo lossless PCM WAV (100.0% accuracy, 1.0000 spectral similarity) in 0.11s with 0 uploaded bytes verified via CDP; trade-offs are its German-only UI and lack of an offline MP3 encoder (candidly disclosed upfront as real-time browser recording for compressed output). | [Profile](https://realtest.org/tools/delkaro.de/#feature-audio-trimmer) · [Report](https://realtest.org/reviews/audio-trimmer/delkaro.de/) |
+| #3 | cocuyo.ai | `cocuyo.ai` | **97** (97.3) | — / — | No | No/Gated | MP3 · Output attached | `0.32s` | 2026-11-30 | Pure browser-side trimmer slices MP3s in 0.32s (7.03s vs 7.0s target, 99.6% duration accuracy, 0.9998 spectral similarity) with zero server upload and zero credit cost; free login required to download. | [Profile](https://realtest.org/tools/cocuyo.ai/#feature-audio-trimmer) · [Report](https://realtest.org/reviews/audio-trimmer/cocuyo.ai/) |
 
 ## Table 50: AI video object swap (`ai-video-object-swap` · Fixture `anchor_video_obj_swap_v1` · 1 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -951,12 +955,26 @@
 | #1 | finevoice.org | `finevoice.org` | **77** (76.5) | — / — | No | No/Gated | MP3 · Output attached | `16.6s` | 2026-12-04 | Fine Voice (finevoice.org) backs its 15 welcome credits with a real card-free instant voice clone (consuming 12 credits) and one-click watermark-free 44.1 kHz native MP3 export, enforcing upfront rights consent and clearly articulating REALTEST-VOICE-CLONE-2026; key trade-offs include a strict 120-character free cap that truncates longer scripts, slower 16.60s 4-stage cloud latency, annual pricing shown only as monthly equivalents, an undisclosed legal entity, and a looping promo countdown banner. | [Profile](https://realtest.org/tools/finevoice.org/#feature-ai-voice-cloning) · [Report](https://realtest.org/reviews/ai-voice-cloning/finevoice.org/) |
 | #2 | miso-one.com | `miso-one.com` | **69** (69.3) | — / — | No | No/Gated | MP3 · Output attached | `30.11s` | 2026-12-04 | Miso One (miso-one.com), a third-party hosted wrapper around open-weights Miso TTS 8B, honors its 15 post-verification welcome credits with 1 real card-free Miso Voice 2.0 clone and one-click watermark-free 44.1 kHz native MP3 export that clearly speaks the verification code; trade-offs include slow 30.11s cloud latency, a 120-character free truncation cap, undisclosed corporate provenance, annual prices shown only as monthly equivalents, a 30-minute countdown banner, and conflicting '0 sign-ups needed' studio copy. | [Profile](https://realtest.org/tools/miso-one.com/#feature-ai-voice-cloning) · [Report](https://realtest.org/reviews/ai-voice-cloning/miso-one.com/) |
 
-## Table 53: Audio format converter (`audio-converter` · Fixture `anchor_audioconv_v1` · 1 Tools)
+## Table 53: Audio format converter (`audio-converter` · Fixture `anchor_audioconv_v1` · 3 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| #1 | ai-video-download.com | `ai-video-download.com` | **91** (91.1) | — / — | Yes | No/Gated | MP3 · Output attached | `6.06s` | 2026-12-06 | AI Video Download's free, no-login, zero-default-tracker web converter transcoded M4A into a high-fidelity 194 kbps stereo MP3 (0.9999 spectral similarity, 100% duration) in 6.06s with 10-file batch support and one-click server purge; main trade-offs are MP3-only lossy output (no WAV/FLAC/OGG targets or bitrate picker) and a 10-minute per-file cap. | [Profile](https://realtest.org/tools/ai-video-download.com/#feature-audio-converter) · [Report](https://realtest.org/reviews/audio-converter/ai-video-download.com/) |
+| #1 | soundtools.app | `soundtools.app` | **97** (97.4) | — / — | Yes | No/Gated | MP3 · Output attached | `2.75s` | 2026-12-07 | Sound Tools' Audio Converter is 100% free, account-free, ad-free, and zero-upload (0 bytes transmitted via CDP), transcoding M4A locally into a 192 kbps stereo MP3 (0.9998 spectral similarity, 100% duration) in 2.75s with 12-file batching, peak metering, and loudness normalization; main limits are the 40 MB / 6-minute per-file browser cap and minimal independent-developer entity disclosure. | [Profile](https://realtest.org/tools/soundtools.app/#feature-audio-converter) · [Report](https://realtest.org/reviews/audio-converter/soundtools.app/) |
+| #2 | audiotranscriber.org | `audiotranscriber.org` | **95** (95.3) | — / — | Yes | No/Gated | MP3 · Output attached | `0.65s` | 2026-12-07 | Audio Transcriber's local M4A-to-MP3 converter is 100% free without login and verified zero-upload via CDP, automatically transcoding M4A into a 44.1 kHz stereo MP3 (0.9998 spectral similarity, 100% duration, selectable 64k/128k/192k tiers) in 0.65s; trade-offs are MP3-only target output (no WAV/FLAC/OGG export), default Clarity/GA4/PVUV trackers, an undisclosed corporate legal entity, and a site-wide countdown promo banner. | [Profile](https://realtest.org/tools/audiotranscriber.org/#feature-audio-converter) · [Report](https://realtest.org/reviews/audio-converter/audiotranscriber.org/) |
+| #3 | ai-video-download.com | `ai-video-download.com` | **91** (91.1) | — / — | Yes | No/Gated | MP3 · Output attached | `6.06s` | 2026-12-06 | AI Video Download's free, no-login, zero-default-tracker web converter transcoded M4A into a high-fidelity 194 kbps stereo MP3 (0.9999 spectral similarity, 100% duration) in 6.06s with 10-file batch support and one-click server purge; main trade-offs are MP3-only lossy output (no WAV/FLAC/OGG targets or bitrate picker) and a 10-minute per-file cap. | [Profile](https://realtest.org/tools/ai-video-download.com/#feature-audio-converter) · [Report](https://realtest.org/reviews/audio-converter/ai-video-download.com/) |
 
-## Table 54: Product Profiles & Verified Pricing Index (537 Products, No Cross-Task Average)
+## Table 54: GLB 3D model viewer (`glb-model-viewer` · Fixture `anchor_glb_v1` · 1 Tools)
+| # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| #1 | imageto3dmodel.io | `imageto3dmodel.io` | **90** (89.7) | — / — | Yes | No/Gated | 78.2 KB binary STL (1,600/1,600 triangles preserved, 1.98×1.4945×1.9 bounding box) · Historical description; output not attached | `0.53s` | 2026-12-07 | Image to 3D Model's standalone Free GLB Viewer is 100% free without login and genuinely zero-upload (0 bytes transmitted via CDP), rendering multi-material PBR shading, color-coded wireframes, and exact bounding-box specs while exporting a 78.2 KB binary STL with 100% face retention in 0.53s; trade-offs are STL-only export (omitting material/UV channels and viewport PNG snapshots) and an undisclosed corporate legal entity. | [Profile](https://realtest.org/tools/imageto3dmodel.io/#feature-glb-model-viewer) · [Report](https://realtest.org/reviews/glb-model-viewer/imageto3dmodel.io/) |
+
+## Table 55: Online PDF text editor (`pdf-editor` · Fixture `anchor_pdfedit_v1` · 3 Tools)
+| # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| #1 | Sejda | `sejda.com` | **95** (95.2) | — / — | Yes | Yes | PDF · Output attached | `1.93s` | 2026-12-07 | Sejda Online PDF Editor states its 3 tasks/hour (<=200 pages/50 MB) free quota upfront, enabling no-login in-place rewriting of underlying PDF vector text and watermark-free 2-page export in 1.93s (100% stale text purged, zero page rasterization), backed by an established Amsterdam vendor with 2-hour auto-deletion and instant file purge; main trade-offs are the 3 tasks/hour free cap and cloud-side PDF reconstruction. | [Profile](https://realtest.org/tools/sejda.com/#feature-pdf-editor) · [Report](https://realtest.org/reviews/pdf-editor/sejda.com/) |
+| #2 | komopdf.com | `komopdf.com` | **87** (86.8) | — / — | Yes | Yes | PDF · Output attached | `0.12s` | 2026-12-07 | komopdf delivers genuine zero-upload (0 bytes transmitted via CDP), ad-free, no-login, unlimited local PDF editing via PDFium WASM, exporting a 2.8 KB watermark-free 2-page vector PDF in 0.12s with complete stale-stream purging on fixed-width edits; limitations are Find & replace's original-box width constraint on longer sentences, uncollected intermediate Form XObjects when using Edit content paragraph mode, and its newer independent-developer provenance. | [Profile](https://realtest.org/tools/komopdf.com/#feature-pdf-editor) · [Report](https://realtest.org/reviews/pdf-editor/komopdf.com/) |
+| #3 | nocoai.co.kr | `nocoai.co.kr` | **47** (47.2) | — / — | Yes | Yes | PDF · Output attached | `0.94s` | 2026-12-07 | NocoDocs (NocoView) offers free, no-login, zero-upload local PDF editing and candidly warns upfront in both the sidebar and save modal that modified pages are flattened into images without text search; our 0.94s local export (106.8 KB) confirmed edited Page 1 was rasterized into an unselectable bitmap (only untouched Page 2 remained vector) after a 10-second /reward ad countdown, making it suitable only for visual/print mockups rather than editable vector PDF workflows. | [Profile](https://realtest.org/tools/nocoai.co.kr/#feature-pdf-editor) · [Report](https://realtest.org/reviews/pdf-editor/nocoai.co.kr/) |
+
+## Table 56: Product Profiles & Verified Pricing Index (538 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -998,7 +1016,7 @@
 | APPLORE | `applore.app` | Free tier + subscription | 1 | image-generator (92/100) | [applore.app](https://realtest.org/tools/applore.app/) |
 | Audioalter | `audioalter.com` | Completely free | 1 | voice-isolator (96/100) | [audioalter.com](https://realtest.org/tools/audioalter.com/) |
 | AudioStrip | `audiostrip.co.uk` | Free tier + subscription | 0 | Pricing & capability edges indexed | [audiostrip.co.uk](https://realtest.org/tools/audiostrip.co.uk/) |
-| Audio Transcriber | `audiotranscriber.org` | Subscription + credits | 1 | audio-extractor (97/100) | [audiotranscriber.org](https://realtest.org/tools/audiotranscriber.org/) |
+| Audio Transcriber | `audiotranscriber.org` | Subscription + credits | 2 | audio-extractor (97/100), audio-converter (95/100) | [audiotranscriber.org](https://realtest.org/tools/audiotranscriber.org/) |
 | Audo AI | `audo.ai` | Free tier + credits | 1 | audio-transcription (89/100) | [audo.ai](https://realtest.org/tools/audo.ai/) |
 | Auphonic | `auphonic.com` | Subscription + credits | 1 | voice-isolator (81/100) | [auphonic.com](https://realtest.org/tools/auphonic.com/) |
 | Autober | `autober.net` | Paid plans only | 0 | Pricing & capability edges indexed | [autober.net](https://realtest.org/tools/autober.net/) |
@@ -1061,7 +1079,7 @@
 | Days in Song | `daysinsong.com` | Free previews; US$14.99 one-time unlock | 0 | Pricing & capability edges indexed | [daysinsong.com](https://realtest.org/tools/daysinsong.com/) |
 | DeepAI | `deepai.org` | Free tier + subscription | 1 | background-remover (65/100) | [deepai.org](https://realtest.org/tools/deepai.org/) |
 | DeftPDF | `deftpdf.com` | Free tier + subscription | 4 | pdf-to-word (97/100), pdf-compress (97/100), pdf-ocr (97/100), pdf-merge-split (91/100) | [deftpdf.com](https://realtest.org/tools/deftpdf.com/) |
-| DELKARO | `delkaro.de` | Free tier + subscription | 1 | pdf-merge-split (99/100) | [delkaro.de](https://realtest.org/tools/delkaro.de/) |
+| DELKARO | `delkaro.de` | Free tier + subscription | 2 | pdf-merge-split (99/100), audio-trimmer (98/100) | [delkaro.de](https://realtest.org/tools/delkaro.de/) |
 | Depositphotos | `depositphotos.com` | Completely free | 2 | image-upscaler (81/100), background-remover (69/100) | [depositphotos.com](https://realtest.org/tools/depositphotos.com/) |
 | DescribeImage.ai | `describeimage.ai` | Free tier + subscription | 1 | image-to-prompt (90/100) | [describeimage.ai](https://realtest.org/tools/describeimage.ai/) |
 | Describe Music | `describemusic.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [describemusic.net](https://realtest.org/tools/describemusic.net/) |
@@ -1166,7 +1184,7 @@
 | Image Size Finder | `imagesizefinder.net` | Completely free | 1 | image-compressor (90/100) | [imagesizefinder.net](https://realtest.org/tools/imagesizefinder.net/) |
 | Reduce Image Size in KB | `imagesizeinkb.com` | Completely free | 1 | image-compressor (76/100) | [imagesizeinkb.com](https://realtest.org/tools/imagesizeinkb.com/) |
 | ImageSVG | `imagesvg.com` | Free tier + subscription | 1 | image-vectorizer (98/100) | [imagesvg.com](https://realtest.org/tools/imagesvg.com/) |
-| Image to 3D Model | `imageto3dmodel.io` | Subscription + credits | 0 | Pricing & capability edges indexed | [imageto3dmodel.io](https://realtest.org/tools/imageto3dmodel.io/) |
+| Image to 3D Model | `imageto3dmodel.io` | Subscription + credits | 1 | glb-model-viewer (90/100) | [imageto3dmodel.io](https://realtest.org/tools/imageto3dmodel.io/) |
 | Image to Image | `imagetoimage.tools` | Subscription + credits | 1 | ai-product-background (62/100) | [imagetoimage.tools](https://realtest.org/tools/imagetoimage.tools/) |
 | Image to Image AI | `imagetoimageai.run` | Subscription + credits | 2 | image-upscaler (77/100), image-to-image (78/100) | [imagetoimageai.run](https://realtest.org/tools/imagetoimageai.run/) |
 | Img2Go | `img2go.com` | Free tier + subscription | 5 | photo-restoration (89/100), image-generator (87/100), background-remover (88/100), image-compressor (80/100), image-upscaler (84/100) | [img2go.com](https://realtest.org/tools/img2go.com/) |
@@ -1193,6 +1211,7 @@
 | Kling 4.0 AI | `kling4.pro` | Subscription + credits | 0 | Pricing & capability edges indexed | [kling4.pro](https://realtest.org/tools/kling4.pro/) |
 | Kling AI | `klingai.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [klingai.com](https://realtest.org/tools/klingai.com/) |
 | KolmoPDF | `kolmopdf.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [kolmopdf.com](https://realtest.org/tools/kolmopdf.com/) |
+| komopdf | `komopdf.com` | Free tier + subscription | 1 | pdf-editor (87/100) | [komopdf.com](https://realtest.org/tools/komopdf.com/) |
 | Kraken.io | `kraken.io` | Free tier + subscription | 1 | image-compressor (47/100) | [kraken.io](https://realtest.org/tools/kraken.io/) |
 | Krea | `krea.ai` | Free tier + subscription | 4 | image-upscaler (71/100), image-generator (93/100), background-remover (84/100), object-remover (91/100) | [krea.ai](https://realtest.org/tools/krea.ai/) |
 | LALAL.AI | `lalal.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [lalal.ai](https://realtest.org/tools/lalal.ai/) |
@@ -1255,7 +1274,7 @@
 | neural.love | `neural.love` | Subscription + credits | 2 | image-upscaler (65/100), image-generator (86/100) | [neural.love](https://realtest.org/tools/neural.love/) |
 | NewOCR | `newocr.com` | Completely free | 1 | pdf-ocr (78/100) | [newocr.com](https://realtest.org/tools/newocr.com/) |
 | Next3D | `next3d.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [next3d.ai](https://realtest.org/tools/next3d.ai/) |
-| NocoDocs (NOCO) | `nocoai.co.kr` | Free, no-signup (ad-supported via Google AdSense; viewer, converter, and AI text check run locally on-device) | 1 | pdf-merge-split (95/100) | [nocoai.co.kr](https://realtest.org/tools/nocoai.co.kr/) |
+| NocoDocs (NOCO) | `nocoai.co.kr` | Free, no-signup (ad-supported via Google AdSense; viewer, converter, and AI text check run locally on-device) | 2 | pdf-merge-split (95/100), pdf-editor (47/100) | [nocoai.co.kr](https://realtest.org/tools/nocoai.co.kr/) |
 | No Scrubs Dance AI | `noscrubsdanceai.com` | Paid plans only | 0 | Pricing & capability edges indexed | [noscrubsdanceai.com](https://realtest.org/tools/noscrubsdanceai.com/) |
 | NoteGPT | `notegpt.io` | Free tier + subscription | 1 | doc-translator (80/100) | [notegpt.io](https://realtest.org/tools/notegpt.io/) |
 | No Trace Share | `notraceshare.com` | Completely free | 1 | remove-exif-data (99/100) | [notraceshare.com](https://realtest.org/tools/notraceshare.com/) |
@@ -1370,7 +1389,7 @@
 | Scribbr | `scribbr.com` | Subscription + credits | 2 | ai-detector (98/100), ai-paraphraser (88/100) | [scribbr.com](https://realtest.org/tools/scribbr.com/) |
 | SeaArt | `seaart.ai` | Free tier + subscription | 4 | background-remover (84/100), image-generator (83/100), image-upscaler (79/100), object-remover (86/100) | [seaart.ai](https://realtest.org/tools/seaart.ai/) |
 | Seedance 2.5 | `seedance25ai.cc` | Free tier + credits | 0 | Pricing & capability edges indexed | [seedance25ai.cc](https://realtest.org/tools/seedance25ai.cc/) |
-| Sejda | `sejda.com` | Subscription + credits | 4 | pdf-ocr (95/100), pdf-merge-split (97/100), pdf-compress (95/100), pdf-to-word (74/100) | [sejda.com](https://realtest.org/tools/sejda.com/) |
+| Sejda | `sejda.com` | Subscription + credits | 5 | pdf-editor (95/100), pdf-ocr (95/100), pdf-merge-split (97/100), pdf-compress (95/100), pdf-to-word (74/100) | [sejda.com](https://realtest.org/tools/sejda.com/) |
 | SharkFoto | `sharkfoto.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [sharkfoto.com](https://realtest.org/tools/sharkfoto.com/) |
 | Sheru Bhai Photo | `sherubhaiphoto.net` | Paid plans only | 0 | Pricing & capability edges indexed | [sherubhaiphoto.net](https://realtest.org/tools/sherubhaiphoto.net/) |
 | ShortPixel | `shortpixel.com` | Subscription + credits | 1 | image-compressor (86/100) | [shortpixel.com](https://realtest.org/tools/shortpixel.com/) |
@@ -1387,7 +1406,7 @@
 | Solvely.ai | `solvely.ai` | Free tier + subscription | 1 | ai-detector (63/100) | [solvely.ai](https://realtest.org/tools/solvely.ai/) |
 | Song Slower | `songslower.com` | Completely free | 1 | audio-pitch-tempo (97/100) | [songslower.com](https://realtest.org/tools/songslower.com/) |
 | Sonix | `sonix.ai` | Free tier + subscription | 1 | audio-transcription (61/100) | [sonix.ai](https://realtest.org/tools/sonix.ai/) |
-| Sound Tools | `soundtools.app` | Completely free | 5 | audio-transcription (74/100), text-to-speech (87/100), voice-isolator (92/100), audio-stem-splitter (92/100), audio-pitch-tempo (98/100) | [soundtools.app](https://realtest.org/tools/soundtools.app/) |
+| Sound Tools | `soundtools.app` | Completely free | 7 | audio-transcription (74/100), text-to-speech (87/100), voice-isolator (92/100), audio-stem-splitter (92/100), audio-pitch-tempo (98/100), audio-trimmer (98/100), audio-converter (97/100) | [soundtools.app](https://realtest.org/tools/soundtools.app/) |
 | Speechify | `speechify.com` | Free tier + subscription | 2 | audio-transcription (86/100), text-to-speech (92/100) | [speechify.com](https://realtest.org/tools/speechify.com/) |
 | SpeedPainter | `speedpainter.org` | Subscription + credits | 1 | image-to-video (79/100) | [speedpainter.org](https://realtest.org/tools/speedpainter.org/) |
 | Splitter.ai | `splitter.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [splitter.ai](https://realtest.org/tools/splitter.ai/) |
