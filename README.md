@@ -45,7 +45,7 @@ configs:
 [![Live Dataset CSV](https://img.shields.io/badge/Live_CSV-realtest.org%2Fapi%2Fbenchmarks.csv-08695d)](https://realtest.org/api/benchmarks.csv)
 [![Ground-Truth Fixtures](https://img.shields.io/badge/Fixtures_%26_Inspector-realtest.org%2Fbenchmark-38bdf8)](https://realtest.org/benchmark/)
 
-**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **366 online utility and AI tool platforms** (within **541 verified product profiles**) across **55 scored active task categories** (**60 registered capability protocols**), comprising **667 released native-artifact benchmark assessments** (snapshot generated `2026-12-07`).
+**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **366 online utility and AI tool platforms** (within **542 verified product profiles**) across **55 scored active task categories** (**60 registered capability protocols**), comprising **667 released native-artifact benchmark assessments** (snapshot generated `2026-12-07`).
 
 Unlike subjective review directories or synthetic API leaderboards, every released record in RealTest is executed on a physical **Mac Mini + Chromium (Ego) browser** from an **ordinary anonymous user perspective** using versioned Ground-Truth master fixtures (`anchor_*_v1`), deterministic Python/OpenXML/DSP file inspectors, network-observed server wait timings, and SHA-256 verified evidence chains.
 
@@ -61,7 +61,7 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 
 ## What's New in `v2026.12` (`2026-12-07` Snapshot)
 
-- **667 Released Native-Artifact Assessments** across **366 benchmarked domains**, **541 verified product profiles**, and **55 scored task categories** (out of **60 active capability protocols**).
+- **667 Released Native-Artifact Assessments** across **366 benchmarked domains**, **542 verified product profiles**, and **55 scored task categories** (out of **60 active capability protocols**).
 - **Latest Verified Native-Artifact Benchmarks**:
   - `audio-trimmer` — [`soundtools.app`](https://realtest.org/reviews/audio-trimmer/soundtools.app/) (**98/100** (`98.1`), tested `2026-12-07`, guest-usable)
   - `audio-trimmer` — [`delkaro.de`](https://realtest.org/reviews/audio-trimmer/delkaro.de/) (**98/100** (`97.5`), tested `2026-12-07`, guest-usable)
@@ -93,7 +93,7 @@ Full scoring contracts and scope disclaimers: **[https://realtest.org/methodolog
 | **Tabular Benchmark Dataset** | CSV (UTF-8, 22 cols) | [`https://realtest.org/api/benchmarks.csv`](https://realtest.org/api/benchmarks.csv) | Flat 667-row table ready for `pandas`, `polars`, R, or HuggingFace `datasets` |
 | **Bilingual Facts Catalogue** | JSON (EN / ZH) | [`https://realtest.org/api/catalog.json`](https://realtest.org/api/catalog.json) | Seven-aspect editorial assessments, structured pricing plans, and SHA-256 asset paths |
 | **Extension Decision Index** | JSON (EN / ZH) | [`https://realtest.org/api/extension-index.json`](https://realtest.org/api/extension-index.json) | Lightweight read-only index powering the Manifest V3 SERP & toolbar decision assistant |
-| **LLM Exhaustive Corpus** | Markdown | [`https://realtest.org/llms-full.txt`](https://realtest.org/llms-full.txt) | Complete Markdown comparison tables across all 55 scored categories & 541 verified product profiles |
+| **LLM Exhaustive Corpus** | Markdown | [`https://realtest.org/llms-full.txt`](https://realtest.org/llms-full.txt) | Complete Markdown comparison tables across all 55 scored categories & 542 verified product profiles |
 | **Fixtures & Local Inspector** | WebAssembly / Canvas | [`https://realtest.org/benchmark/`](https://realtest.org/benchmark/) | Download Ground-Truth master inputs (`/pantry/anchor_*`) or inspect exported files 100% locally |
 
 ---
