@@ -67,7 +67,7 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [Complete Benchmark Corpus (Markdown Tables · All 666 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 55 categories
-- [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
+- [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
 - [Product Directory (538 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (55 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
@@ -82,7 +82,7 @@
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
-- [Official Channels](https://github.com/realtest-org): [GitHub](https://github.com/realtest-org), [GitHub Benchmark Dataset](https://github.com/realtest-org/online-tool-benchmarks), [Hugging Face Dataset](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks), [X (@realtestorg)](https://x.com/realtestorg), [YouTube (@RealTestOrg)](https://www.youtube.com/@RealTestOrg)
+- [Official Channels](https://github.com/realtest-org): [GitHub](https://github.com/realtest-org), [Zenodo DOI (10.5281/zenodo.24921159)](https://doi.org/10.5281/zenodo.24921159), [GitHub Benchmark Dataset](https://github.com/realtest-org/online-tool-benchmarks), [Hugging Face Dataset](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks), [X (@realtestorg)](https://x.com/realtestorg), [YouTube (@RealTestOrg)](https://www.youtube.com/@RealTestOrg)
 
 ---
 

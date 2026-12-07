@@ -38,6 +38,7 @@ configs:
 
 # RealTest.org — Fixed-Fixture Online Tool & AI Utility Benchmark Dataset (v2026.12 · Schema v3.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24921159.svg)](https://doi.org/10.5281/zenodo.24921159)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-10b981.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Open Data Hub](https://img.shields.io/badge/Open_Data_Hub-realtest.org%2Fdata-0f172a)](https://realtest.org/data/)
 [![Live Dataset JSON](https://img.shields.io/badge/Live_JSON-realtest.org%2Fapi%2Fbenchmarks.json-0ea5e9)](https://realtest.org/api/benchmarks.json)
@@ -53,7 +54,8 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 - **Ground-Truth Fixtures & Browser-Local Inspector**: [https://realtest.org/benchmark/](https://realtest.org/benchmark/)
 - **No-Login & Watermark-Free Filter**: [https://realtest.org/free/](https://realtest.org/free/)
 - **Task-Bound Alternatives Matrix**: [https://realtest.org/alternatives/](https://realtest.org/alternatives/)
-- **Official Public Mirrors**: [GitHub (`realtest-org/online-tool-benchmarks`)](https://github.com/realtest-org/online-tool-benchmarks) · [HuggingFace (`realtest-org/online-tool-benchmarks`)](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)
+- **Permanent Academic DOI (CERN Zenodo)**: [`10.5281/zenodo.24921159`](https://doi.org/10.5281/zenodo.24921159) (Concept DOI · Version `v2026.12.07`: [`10.5281/zenodo.24921160`](https://zenodo.org/records/24921160))
+- **Official Public Mirrors**: [Zenodo (`10.5281/zenodo.24921159`)](https://doi.org/10.5281/zenodo.24921159) · [GitHub (`realtest-org/online-tool-benchmarks`)](https://github.com/realtest-org/online-tool-benchmarks) · [HuggingFace (`realtest-org/online-tool-benchmarks`)](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)
 
 ---
 
@@ -188,17 +190,28 @@ print(clean_picks[["category", "domain", "total_score", "tested_at", "report_url
 
 ---
 
-## License & Citation
+## Citation & License
 
 Released under **[Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/)**.
+Permanently archived on **CERN Zenodo** under Concept DOI **[`10.5281/zenodo.24921159`](https://doi.org/10.5281/zenodo.24921159)** (Version `v2026.12.07` DOI: [`10.5281/zenodo.24921160`](https://zenodo.org/records/24921160)).
 When citing or redistributing records from this dataset, please preserve **the specific task category, test date (`tested_at`), and fixture scope (`anchor_id`)**, and do not aggregate task scores into an unverified whole-product average.
 
+**APA / Standard Academic Citation:**
+
+> RealTest.org Lab. (2026). *RealTest.org: Fixed-Fixture Online Tool and AI Utility Benchmark Dataset* (v2026.12, Schema v3.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24921159
+
+**BibTeX:**
+
 ```bibtex
-@misc{realtest2026benchmarks,
-  title        = {RealTest.org: Fixed-Fixture Online Tool and AI Utility Benchmark Dataset},
+@dataset{realtest2026benchmarks,
   author       = {{RealTest.org Lab}},
+  title        = {RealTest.org: Fixed-Fixture Online Tool and AI Utility Benchmark Dataset},
   year         = {2026},
+  publisher    = {Zenodo},
+  version      = {v2026.12},
+  doi          = {10.5281/zenodo.24921159},
+  url          = {https://doi.org/10.5281/zenodo.24921159},
   howpublished = {\url{https://realtest.org/data/}},
-  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-07), 666 native-artifact assessments across 365 platforms and 55 scored categories. Licensed under CC-BY-4.0.}
+  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-07), 666 native-artifact assessments across 365 platforms and 55 scored categories. Concept DOI: 10.5281/zenodo.24921159; v2026.12.07 DOI: 10.5281/zenodo.24921160. Licensed under CC-BY-4.0.}
 }
 ```
