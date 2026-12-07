@@ -65,7 +65,8 @@
     "ai-voice-cloning",
     "audio-converter",
     "glb-model-viewer",
-    "pdf-editor"
+    "pdf-editor",
+    "ai-outfit-changer"
   ],
   "benchmarks": [
     {
