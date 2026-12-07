@@ -21,8 +21,8 @@ tags:
   - ocr
   - image-to-text
   - document-to-mp3
-  - ai-portrait-stylizer
-  - ai-video-object-swap
+  - audio-converter
+  - ai-voice-cloning
   - pdf-conversion
   - image-compression
   - image-upscaling
@@ -44,7 +44,7 @@ configs:
 [![Live Dataset CSV](https://img.shields.io/badge/Live_CSV-realtest.org%2Fapi%2Fbenchmarks.csv-08695d)](https://realtest.org/api/benchmarks.csv)
 [![Ground-Truth Fixtures](https://img.shields.io/badge/Fixtures_%26_Inspector-realtest.org%2Fbenchmark-38bdf8)](https://realtest.org/benchmark/)
 
-**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **346 online utility and AI tool platforms** (within **505 verified product profiles**) across **50 scored active task categories** (**57 registered capability protocols**), comprising **640 released native-artifact benchmark assessments** (snapshot generated `2026-12-04`).
+**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **361 online utility and AI tool platforms** (within **534 verified product profiles**) across **53 scored active task categories** (**59 registered capability protocols**), comprising **656 released native-artifact benchmark assessments** (snapshot generated `2026-12-07`).
 
 Unlike subjective review directories or synthetic API leaderboards, every released record in RealTest is executed on a physical **Mac Mini + Chromium (Ego) browser** from an **ordinary anonymous user perspective** using versioned Ground-Truth master fixtures (`anchor_*_v1`), deterministic Python/OpenXML/DSP file inspectors, network-observed server wait timings, and SHA-256 verified evidence chains.
 
@@ -57,15 +57,18 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 
 ---
 
-## What's New in `v2026.12` (`2026-12-04` Snapshot)
+## What's New in `v2026.12` (`2026-12-07` Snapshot)
 
-- **640 Released Native-Artifact Assessments** across **346 benchmarked domains**, **505 verified product profiles**, and **50 scored task categories** (out of **57 active capability protocols**).
-- **Newly Scored Categories & Recent Additions (`2026-12-02` – `2026-12-04`)**:
-  - **[`ai-portrait-stylizer`](https://realtest.org/tasks/ai-portrait-stylizer/)** (`anchor_portrait_stylize_v1` — [Subject Portrait Input](https://realtest.org/pantry/anchor_portrait_stylize_v1_subject_photo.png) · [Stylization GT](https://realtest.org/pantry/anchor_portrait_stylize_v1_gt.json)): Evaluates AI portrait stylizer and avatar workflows on stylistic transformation, subject composition preservation, output resolution, and free watermark gates. First released benchmark: [`gta6mandy.lol`](https://realtest.org/reviews/ai-portrait-stylizer/gta6mandy.lol/) (**90/100** (`90.4`), tested `2026-12-02`, guest-usable & watermark-free).
-  - **[`ai-video-object-swap`](https://realtest.org/tasks/ai-video-object-swap/)** (`anchor_video_obj_swap_v1` — [Source Video](https://realtest.org/pantry/anchor_video_obj_swap_v1_source.mp4) · [Reference Subject](https://realtest.org/pantry/anchor_video_obj_swap_v1_ref.png) · [Swap GT](https://realtest.org/pantry/anchor_video_obj_swap_v1_gt.json)): Evaluates AI video character and object swap workflows on foreground replacement quality, static background retention, duration/resolution preservation, and free export or credit gates. First released benchmark: [`anypose.art`](https://realtest.org/reviews/ai-video-object-swap/anypose.art/) (**79/100** (`79.4`), tested `2026-12-03`, watermark-free native video export).
-  - **[`image-to-text`](https://realtest.org/tasks/image-to-text/)** (`anchor_img2txt_v1` — [1200×1600 Synthetic Scanned Notice](https://realtest.org/pantry/anchor_img2txt_v1_input.png) · [OCR GT](https://realtest.org/pantry/anchor_img2txt_v1_gt.json)): Evaluates standalone image OCR utilities on full-text word recall, confusable glyph disambiguation (`0/O`, `1/I`, currency `$1,480.50`, reference code `REF-0192-O0I1`), verification token preservation, and clean plain-text export gates. First released benchmark: [`zequnweb.com`](https://realtest.org/reviews/image-to-text/zequnweb.com/) (**96/100**, tested `2026-12-02`, guest-usable & watermark-free).
-  - **[`document-to-mp3`](https://realtest.org/tasks/document-to-mp3/)** (`anchor_doc2mp3_v1` — [Multi-Page PDF Master](https://realtest.org/pantry/anchor_doc2mp3_v1_document.pdf) · [Spoken Audio GT](https://realtest.org/pantry/anchor_doc2mp3_v1_gt.json)): Evaluates PDF/DOCX/TXT-to-spoken-MP3 document readers (strictly distinguished from audio-format transcoders), verifying page-2 end-of-document completeness without silent truncation, spoken duration, sample rate, and free export terms. First released benchmark: [`zamzar.com`](https://realtest.org/reviews/document-to-mp3/zamzar.com/) (**87/100** (`87.1`), tested `2026-12-02`, guest-usable native MP3 export).
-  - **Expanded Task Edges (`2026-12-02` – `2026-12-04`)**: Additional verified native-artifact benchmarks added across `audio-extractor` ([`audiotranscriber.org`](https://realtest.org/reviews/audio-extractor/audiotranscriber.org/), **97/100**), `image-resizer` ([`thumbglance.com`](https://realtest.org/reviews/image-resizer/thumbglance.com/), **94/100**), `photo-text-editor` ([`typepatch.com`](https://realtest.org/reviews/photo-text-editor/typepatch.com/), **85/100**), and `background-remover` ([`photoaid.com`](https://realtest.org/reviews/background-remover/photoaid.com/), **48/100**).
+- **656 Released Native-Artifact Assessments** across **361 benchmarked domains**, **534 verified product profiles**, and **53 scored task categories** (out of **59 active capability protocols**).
+- **Latest Verified Native-Artifact Benchmarks**:
+  - `background-remover` — [`removefree.app`](https://realtest.org/reviews/background-remover/removefree.app/) (**84/100** (`84.2`), tested `2026-12-07`, guest-usable & watermark-free)
+  - `ai-image-extender` — [`uncropai.pro`](https://realtest.org/reviews/ai-image-extender/uncropai.pro/) (**82/100** (`82.3`), tested `2026-12-07`, watermark-free)
+  - `pdf-merge-split` — [`pdf-ready.com`](https://realtest.org/reviews/pdf-merge-split/pdf-ready.com/) (**98/100** (`97.9`), tested `2026-12-06`, guest-usable & watermark-free)
+  - `audio-extractor` — [`ai-video-download.com`](https://realtest.org/reviews/audio-extractor/ai-video-download.com/) (**93/100** (`92.8`), tested `2026-12-06`, guest-usable & watermark-free)
+  - `video-compressor` — [`videocompress.io`](https://realtest.org/reviews/video-compressor/videocompress.io/) (**93/100** (`92.7`), tested `2026-12-06`, guest-usable & watermark-free)
+  - `image-generator` — [`freeaigenerator.ai`](https://realtest.org/reviews/image-generator/freeaigenerator.ai/) (**92/100** (`92.2`), tested `2026-12-06`, guest-usable & watermark-free)
+  - `audio-converter` — [`ai-video-download.com`](https://realtest.org/reviews/audio-converter/ai-video-download.com/) (**91/100** (`91.1`), tested `2026-12-06`, guest-usable & watermark-free)
+  - `audio-extractor` — [`reclip.io`](https://realtest.org/reviews/audio-extractor/reclip.io/) (**84/100** (`83.6`), tested `2026-12-06`, watermark-free)
 
 ---
 
@@ -84,37 +87,37 @@ Full scoring contracts and scope disclaimers: **[https://realtest.org/methodolog
 
 | Resource | Format | URL | Description |
 | --- | --- | --- | --- |
-| **Open Benchmark Dataset** | JSON (Schema v3.0) | [`https://realtest.org/api/benchmarks.json`](https://realtest.org/api/benchmarks.json) | All 640 released benchmark records across 346 domains with nested deterministic quality metrics & SVG badge URLs |
-| **Tabular Benchmark Dataset** | CSV (UTF-8, 22 cols) | [`https://realtest.org/api/benchmarks.csv`](https://realtest.org/api/benchmarks.csv) | Flat 640-row table ready for `pandas`, `polars`, R, or HuggingFace `datasets` |
+| **Open Benchmark Dataset** | JSON (Schema v3.0) | [`https://realtest.org/api/benchmarks.json`](https://realtest.org/api/benchmarks.json) | All 656 released benchmark records across 361 domains with nested deterministic quality metrics & SVG badge URLs |
+| **Tabular Benchmark Dataset** | CSV (UTF-8, 22 cols) | [`https://realtest.org/api/benchmarks.csv`](https://realtest.org/api/benchmarks.csv) | Flat 656-row table ready for `pandas`, `polars`, R, or HuggingFace `datasets` |
 | **Bilingual Facts Catalogue** | JSON (EN / ZH) | [`https://realtest.org/api/catalog.json`](https://realtest.org/api/catalog.json) | Seven-aspect editorial assessments, structured pricing plans, and SHA-256 asset paths |
 | **Extension Decision Index** | JSON (EN / ZH) | [`https://realtest.org/api/extension-index.json`](https://realtest.org/api/extension-index.json) | Lightweight read-only index powering the Manifest V3 SERP & toolbar decision assistant |
-| **LLM Exhaustive Corpus** | Markdown | [`https://realtest.org/llms-full.txt`](https://realtest.org/llms-full.txt) | Complete Markdown comparison tables across all 50 scored categories & 505 verified product profiles |
+| **LLM Exhaustive Corpus** | Markdown | [`https://realtest.org/llms-full.txt`](https://realtest.org/llms-full.txt) | Complete Markdown comparison tables across all 53 scored categories & 534 verified product profiles |
 | **Fixtures & Local Inspector** | WebAssembly / Canvas | [`https://realtest.org/benchmark/`](https://realtest.org/benchmark/) | Download Ground-Truth master inputs (`/pantry/anchor_*`) or inspect exported files 100% locally |
 
 ---
 
 ## Top 12 Core Benchmark Topics & Ground-Truth Master Fixtures
 
-Explore all 50 scored categories at **[https://realtest.org/tasks/](https://realtest.org/tasks/)** and download all canonical Ground-Truth masters at **[https://realtest.org/benchmark/](https://realtest.org/benchmark/)**:
+Explore all 53 scored categories at **[https://realtest.org/tasks/](https://realtest.org/tasks/)** and download all canonical Ground-Truth masters at **[https://realtest.org/benchmark/](https://realtest.org/benchmark/)**:
 
 | # | Category ID | Task Benchmark Hub | Released Reports | No-Login & Watermark-Free | Canonical Fixture ID | Ground-Truth Master & Inspector Deep Links |
 | --- | --- | --- | :---: | :---: | --- | --- |
-| 1 | `background-remover` | [Background Removal](https://realtest.org/tasks/background-remover/) | **73** | 46 | `anchor_bgremove_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [2048px Input](https://realtest.org/pantry/anchor_bgremove_v1_image.png) · [Alpha GT](https://realtest.org/pantry/anchor_bgremove_v1_alpha_gt.png) |
-| 2 | `image-generator` | [Image Generation](https://realtest.org/tasks/image-generator/) | **56** | 6 | `anchor_t2i_v1` | [5-Constraint Prompt](https://realtest.org/benchmark/#copyT2iPromptBtn) · [Reference Crop](https://realtest.org/pantry/gt_crops/t2i_green.png) |
-| 3 | `image-compressor` | [Image Compression](https://realtest.org/tasks/image-compressor/) | **50** | 42 | `anchor_compress_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [4.14 MB PNG Master](https://realtest.org/pantry/anchor_compress_v1_image.png) |
-| 4 | `image-upscaler` | [Image Upscaling](https://realtest.org/tasks/image-upscaler/) | **46** | 13 | `anchor_upscale_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [512px Input](https://realtest.org/pantry/anchor_upscale_v1_image.png) · [2048px GT](https://realtest.org/pantry/anchor_upscale_v1_gt_2048.png) |
-| 5 | `pdf-compress` | [PDF Compression](https://realtest.org/tasks/pdf-compress/) | **42** | 34 | `anchor_pdfcompress_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [Master PDF](https://realtest.org/pantry/anchor_pdfcompress_v1_document.pdf) · [GT Spec](https://realtest.org/pantry/anchor_pdfcompress_v1_gt.json) |
-| 6 | `pdf-to-word` | [PDF to Word](https://realtest.org/tasks/pdf-to-word/) | **40** | 31 | `anchor_pdf2word_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [2-Page Table PDF](https://realtest.org/pantry/anchor_pdf2word_v1_document.pdf) · [OpenXML GT](https://realtest.org/pantry/anchor_pdf2word_v1_gt.json) |
-| 7 | `pdf-merge-split` | [PDF Merge & Split](https://realtest.org/tasks/pdf-merge-split/) | **36** | 30 | `anchor_pdfmerge_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [Part 1 PDF](https://realtest.org/pantry/anchor_pdfmerge_v1_part1_main.pdf) · [Part 2 PDF](https://realtest.org/pantry/anchor_pdfmerge_v1_part2_appendix.pdf) |
-| 8 | `object-remover` | [Object Removal](https://realtest.org/tasks/object-remover/) | **30** | 8 | `anchor_inpaint_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [Occluded Input](https://realtest.org/pantry/anchor_inpaint_v1_image.png) · [Mask](https://realtest.org/pantry/anchor_inpaint_v1_mask.png) · [Clean GT](https://realtest.org/pantry/anchor_inpaint_v1_gt_2048.png) |
+| 1 | `background-remover` | [Background removal](https://realtest.org/tasks/background-remover/) | **74** | 52 | `anchor_bgremove_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [2048px Input](https://realtest.org/pantry/anchor_bgremove_v1_image.png) · [Alpha GT](https://realtest.org/pantry/anchor_bgremove_v1_alpha_gt.png) |
+| 2 | `image-generator` | [Image generation](https://realtest.org/tasks/image-generator/) | **57** | 10 | `anchor_t2i_v1` | [5-Constraint Prompt](https://realtest.org/benchmark/#copyT2iPromptBtn) · [Reference Crop](https://realtest.org/pantry/gt_crops/t2i_green.png) |
+| 3 | `image-compressor` | [Image compression](https://realtest.org/tasks/image-compressor/) | **50** | 43 | `anchor_compress_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [4.14 MB PNG Master](https://realtest.org/pantry/anchor_compress_v1_image.png) |
+| 4 | `image-upscaler` | [Image upscaling](https://realtest.org/tasks/image-upscaler/) | **47** | 24 | `anchor_upscale_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [512px Input](https://realtest.org/pantry/anchor_upscale_v1_image.png) · [2048px GT](https://realtest.org/pantry/anchor_upscale_v1_gt_2048.png) |
+| 5 | `pdf-compress` | [PDF compression](https://realtest.org/tasks/pdf-compress/) | **42** | 36 | `anchor_pdfcompress_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [Master PDF](https://realtest.org/pantry/anchor_pdfcompress_v1_document.pdf) · [GT Spec](https://realtest.org/pantry/anchor_pdfcompress_v1_gt.json) |
+| 6 | `pdf-to-word` | [PDF to Word](https://realtest.org/tasks/pdf-to-word/) | **40** | 35 | `anchor_pdf2word_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [2-Page Table PDF](https://realtest.org/pantry/anchor_pdf2word_v1_document.pdf) · [OpenXML GT](https://realtest.org/pantry/anchor_pdf2word_v1_gt.json) |
+| 7 | `pdf-merge-split` | [PDF merge & split](https://realtest.org/tasks/pdf-merge-split/) | **39** | 34 | `anchor_pdfmerge_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [Part 1 PDF](https://realtest.org/pantry/anchor_pdfmerge_v1_part1_main.pdf) · [Part 2 PDF](https://realtest.org/pantry/anchor_pdfmerge_v1_part2_appendix.pdf) |
+| 8 | `object-remover` | [Object removal](https://realtest.org/tasks/object-remover/) | **30** | 18 | `anchor_inpaint_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [Occluded Input](https://realtest.org/pantry/anchor_inpaint_v1_image.png) · [Mask](https://realtest.org/pantry/anchor_inpaint_v1_mask.png) · [Clean GT](https://realtest.org/pantry/anchor_inpaint_v1_gt_2048.png) |
 | 9 | `pdf-ocr` | [Scanned PDF OCR](https://realtest.org/tasks/pdf-ocr/) | **24** | 19 | `anchor_pdfocr_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [Scanned PDF](https://realtest.org/pantry/anchor_pdfocr_v1_document.pdf) · [OCR GT](https://realtest.org/pantry/anchor_pdfocr_v1_gt.json) |
-| 10 | `audio-transcription` | [Audio Transcription](https://realtest.org/tasks/audio-transcription/) | **21** | 6 | `anchor_transcribe_v1` | [Benchmark Hub](https://realtest.org/benchmark/) · [Speech MP3](https://realtest.org/pantry/anchor_transcribe_v1_audio.mp3) · [Transcript GT](https://realtest.org/pantry/anchor_transcribe_v1_gt.json) |
-| 11 | `video-compressor` | [Video Compression](https://realtest.org/tasks/video-compressor/) | **18** | 8 | `anchor_videocompress_v1` | [Benchmark Hub](https://realtest.org/benchmark/) · [1080p MP4 Master](https://realtest.org/pantry/anchor_videocompress_v1_video.mp4) · [GT Spec](https://realtest.org/pantry/anchor_videocompress_v1_gt.json) |
-| 12 | `ai-paraphraser` | [AI Paraphrasing & Rewriting](https://realtest.org/tasks/ai-paraphraser/) | **17** | 7 | `anchor_paraphrase_v1` | [Benchmark Hub](https://realtest.org/benchmark/) · [Input Text](https://realtest.org/pantry/anchor_paraphrase_v1_input.txt) · [GT Spec](https://realtest.org/pantry/anchor_paraphrase_v1_gt.json) |
+| 10 | `audio-transcription` | [Audio transcription](https://realtest.org/tasks/audio-transcription/) | **22** | 7 | `anchor_transcribe_v1` | [Benchmark Hub](https://realtest.org/benchmark/) · [Speech MP3](https://realtest.org/pantry/anchor_transcribe_v1_audio.mp3) · [Transcript GT](https://realtest.org/pantry/anchor_transcribe_v1_gt.json) |
+| 11 | `video-compressor` | [Video compression](https://realtest.org/tasks/video-compressor/) | **19** | 10 | `anchor_videocompress_v1` | [Benchmark Hub](https://realtest.org/benchmark/) · [1080p MP4 Master](https://realtest.org/pantry/anchor_videocompress_v1_video.mp4) · [GT Spec](https://realtest.org/pantry/anchor_videocompress_v1_gt.json) |
+| 12 | `ai-paraphraser` | [AI paraphrasing & rewriting](https://realtest.org/tasks/ai-paraphraser/) | **17** | 8 | `anchor_paraphrase_v1` | [Benchmark Hub](https://realtest.org/benchmark/) · [Input Text](https://realtest.org/pantry/anchor_paraphrase_v1_input.txt) · [GT Spec](https://realtest.org/pantry/anchor_paraphrase_v1_gt.json) |
 
 ---
 
-## Schema & Field Reference (640 Released Benchmark Records)
+## Schema & Field Reference (656 Released Benchmark Records)
 
 Each entry in `benchmarks.json` (`benchmarks[]`) and row in `benchmarks.csv` describes **one verified `(category, domain)` benchmark assessment**:
 
@@ -122,7 +125,7 @@ Each entry in `benchmarks.json` (`benchmarks[]`) and row in `benchmarks.csv` des
 
 | JSON Field (`benchmarks.json`) | CSV Column (`benchmarks.csv`) | Type | Description |
 | --- | --- | --- | --- |
-| `category` | `category` | `string` | Canonical task slug (e.g., `background-remover`, `pdf-to-word`, `image-to-text`, `document-to-mp3`). |
+| `category` | `category` | `string` | Canonical task slug (e.g., `background-remover`, `pdf-to-word`, `audio-converter`, `ai-voice-cloning`). |
 | `rank` | `rank` | `integer` | 1-based rank within the specific `category` sorted by `total_score` (does not imply cross-tier equivalence). |
 | `domain` | `domain` | `string` | Canonical apex/subdomain of the evaluated product (e.g., `photopea.com`). |
 | `name` | `name` | `string` | Evaluated product or feature title at test time. |
@@ -196,6 +199,6 @@ When citing or redistributing records from this dataset, please preserve **the s
   author       = {{RealTest.org Lab}},
   year         = {2026},
   howpublished = {\url{https://realtest.org/data/}},
-  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-04), 640 native-artifact assessments across 346 platforms and 50 scored categories. Licensed under CC-BY-4.0.}
+  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-07), 656 native-artifact assessments across 361 platforms and 53 scored categories. Licensed under CC-BY-4.0.}
 }
 ```
