@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-07, RealTest indexes **546 verified product profiles**, **55 active task categories**, and **668 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-08, RealTest indexes **547 verified product profiles**, **55 active task categories**, and **668 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -69,7 +69,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 668 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 55 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (546 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (55 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (547 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (55 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -78,7 +78,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 668 released reports and 546 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 668 released reports and 547 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -86,7 +86,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (668 Released Assessments Across 55 Categories & 546 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (668 Released Assessments Across 55 Categories & 547 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 74 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -976,7 +976,7 @@
 | #2 | komopdf.com | `komopdf.com` | **87** (86.8) | — / — | Yes | Yes | PDF · Output attached | `0.12s` | 2026-12-07 | komopdf delivers genuine zero-upload (0 bytes transmitted via CDP), ad-free, no-login, unlimited local PDF editing via PDFium WASM, exporting a 2.8 KB watermark-free 2-page vector PDF in 0.12s with complete stale-stream purging on fixed-width edits; limitations are Find & replace's original-box width constraint on longer sentences, uncollected intermediate Form XObjects when using Edit content paragraph mode, and its newer independent-developer provenance. | [Profile](https://realtest.org/tools/komopdf.com/#feature-pdf-editor) · [Report](https://realtest.org/reviews/pdf-editor/komopdf.com/) |
 | #3 | nocoai.co.kr | `nocoai.co.kr` | **47** (47.2) | — / — | Yes | Yes | PDF · Output attached | `0.94s` | 2026-12-07 | NocoDocs (NocoView) offers free, no-login, zero-upload local PDF editing and candidly warns upfront in both the sidebar and save modal that modified pages are flattened into images without text search; our 0.94s local export (106.8 KB) confirmed edited Page 1 was rasterized into an unselectable bitmap (only untouched Page 2 remained vector) after a 10-second /reward ad countdown, making it suitable only for visual/print mockups rather than editable vector PDF workflows. | [Profile](https://realtest.org/tools/nocoai.co.kr/#feature-pdf-editor) · [Report](https://realtest.org/reviews/pdf-editor/nocoai.co.kr/) |
 
-## Table 56: Product Profiles & Verified Pricing Index (546 Products, No Cross-Task Average)
+## Table 56: Product Profiles & Verified Pricing Index (547 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1006,6 +1006,7 @@
 | Aiseesoft | `aiseesoft.com` | Completely free | 4 | image-upscaler (83/100), background-remover (84/100), image-compressor (87/100), object-remover (72/100) | [aiseesoft.com](https://realtest.org/tools/aiseesoft.com/) |
 | AI Trend Club | `aitrendclub.com` | Subscription + credits | 1 | image-generator (97/100) | [aitrendclub.com](https://realtest.org/tools/aitrendclub.com/) |
 | AI Trend Video | `aitrendvideo.net` | Paid plans only | 0 | Pricing & capability edges indexed | [aitrendvideo.net](https://realtest.org/tools/aitrendvideo.net/) |
+| AI Try On | `aitryon.net` | Built-in example & local preview free without login; live try-on requires Google sign-in at 1 credit/run (no credit packs or subscriptions currently sold; sign-up credit grant not stated upfront) | 0 | Pricing & capability edges indexed | [aitryon.net](https://realtest.org/tools/aitryon.net/) |
 | AIVideoFree | `aivideofree.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [aivideofree.com](https://realtest.org/tools/aivideofree.com/) |
 | Amberscript | `amberscript.com` | Free tier + subscription | 1 | audio-transcription (86/100) | [amberscript.com](https://realtest.org/tools/amberscript.com/) |
 | Animate Picture | `animatepicture.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [animatepicture.app](https://realtest.org/tools/animatepicture.app/) |

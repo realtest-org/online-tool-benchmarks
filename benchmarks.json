@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
   "total_platforms": 367,
@@ -66,7 +66,8 @@
     "audio-converter",
     "glb-model-viewer",
     "pdf-editor",
-    "ai-outfit-changer"
+    "ai-outfit-changer",
+    "video-watermark-remover"
   ],
   "benchmarks": [
     {
