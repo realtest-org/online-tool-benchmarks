@@ -67,7 +67,8 @@
     "glb-model-viewer",
     "pdf-editor",
     "ai-outfit-changer",
-    "video-watermark-remover"
+    "video-watermark-remover",
+    "pixel-art-converter"
   ],
   "benchmarks": [
     {

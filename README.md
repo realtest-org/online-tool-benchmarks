@@ -45,7 +45,7 @@ configs:
 [![Live Dataset CSV](https://img.shields.io/badge/Live_CSV-realtest.org%2Fapi%2Fbenchmarks.csv-08695d)](https://realtest.org/api/benchmarks.csv)
 [![Ground-Truth Fixtures](https://img.shields.io/badge/Fixtures_%26_Inspector-realtest.org%2Fbenchmark-38bdf8)](https://realtest.org/benchmark/)
 
-**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **368 online utility and AI tool platforms** (within **548 verified product profiles**) across **55 scored active task categories** (**62 registered capability protocols**), comprising **670 released native-artifact benchmark assessments** (snapshot generated `2026-12-08`).
+**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **368 online utility and AI tool platforms** (within **548 verified product profiles**) across **55 scored active task categories** (**63 registered capability protocols**), comprising **670 released native-artifact benchmark assessments** (snapshot generated `2026-12-08`).
 
 Unlike subjective review directories or synthetic API leaderboards, every released record in RealTest is executed on a physical **Mac Mini + Chromium (Ego) browser** from an **ordinary anonymous user perspective** using versioned Ground-Truth master fixtures (`anchor_*_v1`), deterministic Python/OpenXML/DSP file inspectors, network-observed server wait timings, and SHA-256 verified evidence chains.
 
@@ -61,7 +61,7 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 
 ## What's New in `v2026.12` (`2026-12-08` Snapshot)
 
-- **670 Released Native-Artifact Assessments** across **368 benchmarked domains**, **548 verified product profiles**, and **55 scored task categories** (out of **62 active capability protocols**).
+- **670 Released Native-Artifact Assessments** across **368 benchmarked domains**, **548 verified product profiles**, and **55 scored task categories** (out of **63 active capability protocols**).
 - **Latest Verified Native-Artifact Benchmarks**:
   - `image-resizer` — [`filenest-pages.pages.dev`](https://realtest.org/reviews/image-resizer/filenest-pages.pages.dev/) (**94/100** (`93.5`), tested `2026-12-08`, guest-usable & watermark-free)
   - `image-compressor` — [`filenest-pages.pages.dev`](https://realtest.org/reviews/image-compressor/filenest-pages.pages.dev/) (**91/100** (`91`), tested `2026-12-08`, guest-usable & watermark-free)
