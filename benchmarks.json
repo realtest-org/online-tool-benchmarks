@@ -3,8 +3,8 @@
   "generated_at": "2026-12-09",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 370,
-  "total_benchmarks": 677,
+  "total_platforms": 372,
+  "total_benchmarks": 681,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -3574,6 +3574,41 @@
     {
       "category": "image-compressor",
       "rank": 27,
+      "domain": "magoduck.com",
+      "name": "MAGODUCK",
+      "tested_url": "https://magoduck.com/image-compressor/",
+      "tested_at": "2026-12-09",
+      "anchor_id": "anchor_compress_v1",
+      "total_score": 88.5,
+      "honesty_score": 92,
+      "capability_score": 87,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2,048x2,048 native lossless PNG (3,899.6 KB, 100% pixel-identical, watermark-free)",
+      "server_speed_s": 0.37,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 99.99,
+        "ssim": 1,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": 5.76,
+        "compression_ratio": 1.06,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-compressor/magoduck.com/",
+      "panorama_url": "https://realtest.org/tools/magoduck.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-compressor/magoduck.com.svg"
+    },
+    {
+      "category": "image-compressor",
+      "rank": 28,
       "domain": "ai.nero.com",
       "name": "Nero AI Image Compressor",
       "tested_url": "https://ai.nero.com/image-compressor",
@@ -3608,7 +3643,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 28,
+      "rank": 29,
       "domain": "imagecompressor.com",
       "name": "Optimizilla (ImageCompressor.com)",
       "tested_url": "https://imagecompressor.com/",
@@ -3643,7 +3678,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 29,
+      "rank": 30,
       "domain": "myonlineimages.top",
       "name": "MyOnlineImages",
       "tested_url": "https://myonlineimages.top/tools/image-compressor/",
@@ -3678,7 +3713,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 30,
+      "rank": 31,
       "domain": "xconvert.com",
       "name": "XConvert Compress PNG",
       "tested_url": "https://www.xconvert.com/compress-png",
@@ -3713,7 +3748,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 31,
+      "rank": 32,
       "domain": "aiseesoft.com",
       "name": "Aiseesoft Free Image Compressor Online",
       "tested_url": "https://www.aiseesoft.com/free-image-compressor/",
@@ -3748,7 +3783,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 32,
+      "rank": 33,
       "domain": "compressor.io",
       "name": "Compressor.io",
       "tested_url": "https://compressor.io/",
@@ -3783,7 +3818,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 33,
+      "rank": 34,
       "domain": "shortpixel.com",
       "name": "ShortPixel Online Image Compressor",
       "tested_url": "https://shortpixel.com/online-image-compression",
@@ -3818,7 +3853,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 34,
+      "rank": 35,
       "domain": "freefileconvert.com",
       "name": "FreeFileConvert",
       "tested_url": "https://freefileconvert.com/compress-image",
@@ -3853,7 +3888,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 35,
+      "rank": 36,
       "domain": "aconvert.com",
       "name": "Aconvert",
       "tested_url": "https://www.aconvert.com/image/compress/",
@@ -3888,7 +3923,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 36,
+      "rank": 37,
       "domain": "resizepixel.com",
       "name": "ResizePixel Image Compressor",
       "tested_url": "https://www.resizepixel.com/reduce-image-in-kb/",
@@ -3923,7 +3958,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 37,
+      "rank": 38,
       "domain": "idpouch.app",
       "name": "IDPouch",
       "tested_url": "https://idpouch.app/tools/compress-id-photo/",
@@ -3958,7 +3993,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 38,
+      "rank": 39,
       "domain": "compress2go.com",
       "name": "Compress2Go (Compress Image)",
       "tested_url": "https://www.compress2go.com/compress-image",
@@ -3993,7 +4028,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 39,
+      "rank": 40,
       "domain": "freeconvert.com",
       "name": "FreeConvert Image Compressor",
       "tested_url": "https://www.freeconvert.com/image-compressor",
@@ -4028,7 +4063,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 40,
+      "rank": 41,
       "domain": "birme.net",
       "name": "BIRME",
       "tested_url": "https://www.birme.net/",
@@ -4063,7 +4098,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 41,
+      "rank": 42,
       "domain": "compressnow.com",
       "name": "CompressNow",
       "tested_url": "https://compressnow.com/",
@@ -4098,7 +4133,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 42,
+      "rank": 43,
       "domain": "bulkresizephotos.com",
       "name": "Bulk Resize Photos",
       "tested_url": "https://bulkresizephotos.com/",
@@ -4133,7 +4168,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 43,
+      "rank": 44,
       "domain": "tinywow.com",
       "name": "TinyWow Compress Image Size",
       "tested_url": "https://tinywow.com/image/compress",
@@ -4168,7 +4203,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 44,
+      "rank": 45,
       "domain": "11zon.com",
       "name": "11zon Image Compressor",
       "tested_url": "https://imagecompressor.11zon.com/en/image-compressor/",
@@ -4203,7 +4238,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 45,
+      "rank": 46,
       "domain": "img2go.com",
       "name": "IMG2GO Compress Image",
       "tested_url": "https://www.img2go.com/compress-image",
@@ -4238,7 +4273,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 46,
+      "rank": 47,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/compress-image",
@@ -4273,7 +4308,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 47,
+      "rank": 48,
       "domain": "meimengai.cn",
       "name": "Meimeng AI",
       "tested_url": "https://www.meimengai.cn/image-compression/",
@@ -4308,7 +4343,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 48,
+      "rank": 49,
       "domain": "imagesizeinkb.com",
       "name": "Reduce Image Size in KB",
       "tested_url": "https://imagesizeinkb.com/",
@@ -4343,7 +4378,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 49,
+      "rank": 50,
       "domain": "picwish.com",
       "name": "PicWish Image Compressor",
       "tested_url": "https://picwish.com/compress-image",
@@ -4378,7 +4413,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 50,
+      "rank": 51,
       "domain": "handonweb.com",
       "name": "Hand On Web Image Compressor",
       "tested_url": "https://www.handonweb.com/tools/image-compressor",
@@ -4413,7 +4448,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 51,
+      "rank": 52,
       "domain": "fotor.com",
       "name": "Fotor Free Image Compressor",
       "tested_url": "https://www.fotor.com/features/image-compressor/",
@@ -4448,7 +4483,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 52,
+      "rank": 53,
       "domain": "kraken.io",
       "name": "Kraken.io Web Interface",
       "tested_url": "https://kraken.io/web-interface",
@@ -13584,6 +13619,41 @@
     {
       "category": "pdf-merge-split",
       "rank": 19,
+      "domain": "bizntools.com",
+      "name": "BiznTools",
+      "tested_url": "https://bizntools.com/documents/merge-pdf",
+      "tested_at": "2026-12-09",
+      "anchor_id": "anchor_pdfmerge_v1",
+      "total_score": 97,
+      "honesty_score": 90,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Complete 3-page native vector merged PDF (316.0 KB, watermark-free)",
+      "server_speed_s": 0.64,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": 100,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/pdf-merge-split/bizntools.com/",
+      "panorama_url": "https://realtest.org/tools/bizntools.com/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-merge-split/bizntools.com.svg"
+    },
+    {
+      "category": "pdf-merge-split",
+      "rank": 20,
       "domain": "yuque.ai",
       "name": "YUQUE",
       "tested_url": "https://yuque.ai/tools/merge-pdf/",
@@ -13618,7 +13688,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 20,
+      "rank": 21,
       "domain": "foxit.com",
       "name": "Foxit",
       "tested_url": "https://www.foxit.com/merge-pdf/",
@@ -13653,7 +13723,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 21,
+      "rank": 22,
       "domain": "cleverpdf.com",
       "name": "CleverPDF",
       "tested_url": "https://www.cleverpdf.com/combine-pdf",
@@ -13688,7 +13758,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 22,
+      "rank": 23,
       "domain": "docfly.com",
       "name": "DocFly",
       "tested_url": "https://www.docfly.com/merge-pdf",
@@ -13723,7 +13793,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 23,
+      "rank": 24,
       "domain": "openclawhirehuman.com",
       "name": "ClearPDF",
       "tested_url": "https://www.openclawhirehuman.com/tools/merge-pdf",
@@ -13758,7 +13828,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 24,
+      "rank": 25,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/merge-pdf",
@@ -13793,7 +13863,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 25,
+      "rank": 26,
       "domain": "tinywow.com",
       "name": "TinyWow",
       "tested_url": "https://tinywow.com/pdf/merge",
@@ -13828,7 +13898,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 26,
+      "rank": 27,
       "domain": "nocoai.co.kr",
       "name": "NocoDocs (NOCO)",
       "tested_url": "https://nocoai.co.kr/NocoDocs/zh-hans/convert",
@@ -13863,7 +13933,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 27,
+      "rank": 28,
       "domain": "xodo.com",
       "name": "Xodo",
       "tested_url": "https://xodo.com/merge-pdf",
@@ -13898,7 +13968,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 28,
+      "rank": 29,
       "domain": "11zon.com",
       "name": "11zon",
       "tested_url": "https://bigpdf.11zon.com/en/merge-pdf/",
@@ -13933,7 +14003,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 29,
+      "rank": 30,
       "domain": "avepdf.com",
       "name": "AvePDF",
       "tested_url": "https://avepdf.com/merge-pdf",
@@ -13968,7 +14038,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 30,
+      "rank": 31,
       "domain": "pdfcandy.com",
       "name": "PDF Candy",
       "tested_url": "https://pdfcandy.com/merge-pdf.html",
@@ -14003,7 +14073,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 31,
+      "rank": 32,
       "domain": "xconvert.com",
       "name": "XConvert",
       "tested_url": "https://www.xconvert.com/merge-pdf",
@@ -14038,7 +14108,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 32,
+      "rank": 33,
       "domain": "freepdfconvert.com",
       "name": "FreePDFConvert Merge PDF",
       "tested_url": "https://www.freepdfconvert.com/merge-pdf",
@@ -14073,7 +14143,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 33,
+      "rank": 34,
       "domain": "smallpdf.com",
       "name": "Smallpdf",
       "tested_url": "https://smallpdf.com/merge-pdf",
@@ -14108,7 +14178,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 34,
+      "rank": 35,
       "domain": "pdfescape.com",
       "name": "PDFescape",
       "tested_url": "https://www.pdfescape.com/merge-pdf/",
@@ -14143,7 +14213,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 35,
+      "rank": 36,
       "domain": "copychecker.com",
       "name": "CopyChecker",
       "tested_url": "https://copychecker.com/merge-pdf",
@@ -14178,7 +14248,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 36,
+      "rank": 37,
       "domain": "workintool.com",
       "name": "WorkinTool",
       "tested_url": "https://www.workintool.com/pdf-converter/merge-pdf.html",
@@ -14213,7 +14283,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 37,
+      "rank": 38,
       "domain": "deftpdf.com",
       "name": "DeftPDF",
       "tested_url": "https://deftpdf.com/merge-pdf",
@@ -14248,7 +14318,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 38,
+      "rank": 39,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/merge-pdf",
@@ -14283,7 +14353,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 39,
+      "rank": 40,
       "domain": "hipdf.com",
       "name": "HiPDF",
       "tested_url": "https://www.hipdf.com/merge-pdf",
@@ -14318,7 +14388,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 40,
+      "rank": 41,
       "domain": "sodapdf.com",
       "name": "Soda PDF",
       "tested_url": "https://www.sodapdf.com/pdf-merge/",
@@ -14353,7 +14423,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 41,
+      "rank": 42,
       "domain": "luminpdf.com",
       "name": "Lumin PDF",
       "tested_url": "https://www.luminpdf.com/pdf-editor/merge-pdf",
@@ -21354,6 +21424,41 @@
     {
       "category": "image-resizer",
       "rank": 10,
+      "domain": "bizntools.com",
+      "name": "BiznTools",
+      "tested_url": "https://bizntools.com/images/image-resizer",
+      "tested_at": "2026-12-09",
+      "anchor_id": "anchor_imgrsz_v1",
+      "total_score": 93.9,
+      "honesty_score": 90,
+      "capability_score": 95.5,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1,200x800 watermark-free native lossless PNG (59.6 KB, 100% dimension match)",
+      "server_speed_s": 0.34,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 41.84,
+        "ssim": 0.9986,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-resizer/bizntools.com/",
+      "panorama_url": "https://realtest.org/tools/bizntools.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-resizer/bizntools.com.svg"
+    },
+    {
+      "category": "image-resizer",
+      "rank": 11,
       "domain": "socialecho.net",
       "name": "SocialEcho (Image Resizer)",
       "tested_url": "https://www.socialecho.net/free-tools/image-resizer/",
@@ -21388,7 +21493,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 11,
+      "rank": 12,
       "domain": "ads.brevo.com",
       "name": "Ad Studio by Brevo",
       "tested_url": "https://ads.brevo.com/tools/instagram-image-resizer",
@@ -21423,7 +21528,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 12,
+      "rank": 13,
       "domain": "filenest-pages.pages.dev",
       "name": "FileNest WorkTools",
       "tested_url": "https://filenest-pages.pages.dev/en/tools/image-resizer",
@@ -21458,7 +21563,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 13,
+      "rank": 14,
       "domain": "myonlineimages.top",
       "name": "MyOnlineImages",
       "tested_url": "https://myonlineimages.top/tools/image-resizer/",
@@ -21493,7 +21598,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 14,
+      "rank": 15,
       "domain": "imgmov.com",
       "name": "imgmov",
       "tested_url": "https://imgmov.com/zh/resize-image-for-ai-video",
@@ -21949,6 +22054,41 @@
     {
       "category": "image-to-pdf",
       "rank": 7,
+      "domain": "bizntools.com",
+      "name": "BiznTools",
+      "tested_url": "https://bizntools.com/documents/jpg-to-pdf",
+      "tested_at": "2026-12-09",
+      "anchor_id": "anchor_img2pdf_v1",
+      "total_score": 97,
+      "honesty_score": 90,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1,600x1,200 native pixels 100% preserved (1-page A4 digital PDF, 61.5 KB, watermark-free)",
+      "server_speed_s": 0.21,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-to-pdf/bizntools.com/",
+      "panorama_url": "https://realtest.org/tools/bizntools.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-to-pdf/bizntools.com.svg"
+    },
+    {
+      "category": "image-to-pdf",
+      "rank": 8,
       "domain": "pdfsealbox.com",
       "name": "PDF SealBox",
       "tested_url": "https://pdfsealbox.com/images-to-pdf/",
