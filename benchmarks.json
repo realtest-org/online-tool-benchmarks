@@ -1,10 +1,10 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 369,
-  "total_benchmarks": 672,
+  "total_platforms": 370,
+  "total_benchmarks": 675,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -4694,6 +4694,41 @@
     {
       "category": "pdf-to-word",
       "rank": 7,
+      "domain": "solvenooktools.com",
+      "name": "SolveNook",
+      "tested_url": "https://solvenooktools.com/pdf-to-word/",
+      "tested_at": "2026-12-09",
+      "anchor_id": "anchor_pdf2word_v1",
+      "total_score": 95.5,
+      "honesty_score": 99,
+      "capability_score": 94,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2-page native OpenXML .docx (10.4 KB, 100% editable text & 4x4 table)",
+      "server_speed_s": 0.77,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": 100,
+        "table_cell_count": 16
+      },
+      "report_url": "https://realtest.org/reviews/pdf-to-word/solvenooktools.com/",
+      "panorama_url": "https://realtest.org/tools/solvenooktools.com/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-to-word/solvenooktools.com.svg"
+    },
+    {
+      "category": "pdf-to-word",
+      "rank": 8,
       "domain": "docfly.com",
       "name": "DocFly",
       "tested_url": "https://www.docfly.com/pdf-to-word",
@@ -4728,7 +4763,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 8,
+      "rank": 9,
       "domain": "convertio.co",
       "name": "Convertio",
       "tested_url": "https://convertio.co/zh/pdf-docx/",
@@ -4763,7 +4798,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 9,
+      "rank": 10,
       "domain": "foxit.com",
       "name": "Foxit Online PDF to Word Converter",
       "tested_url": "https://www.foxit.com/pdf-to-word-converter/",
@@ -4798,7 +4833,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 10,
+      "rank": 11,
       "domain": "cloudconvert.com",
       "name": "CloudConvert PDF to DOCX",
       "tested_url": "https://cloudconvert.com/pdf-to-docx",
@@ -4833,7 +4868,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 11,
+      "rank": 12,
       "domain": "ilovepdf.com",
       "name": "iLovePDF",
       "tested_url": "https://www.ilovepdf.com/pdf_to_word",
@@ -4868,7 +4903,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 12,
+      "rank": 13,
       "domain": "xconvert.com",
       "name": "XConvert PDF to Word (Convert PDF to DOCX)",
       "tested_url": "https://www.xconvert.com/convert-pdf-to-docx",
@@ -4903,7 +4938,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 13,
+      "rank": 14,
       "domain": "freeconvert.com",
       "name": "FreeConvert PDF to Word Converter",
       "tested_url": "https://www.freeconvert.com/pdf-to-word",
@@ -4938,7 +4973,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 14,
+      "rank": 15,
       "domain": "openclawhirehuman.com",
       "name": "ClearPDF",
       "tested_url": "https://www.openclawhirehuman.com/tools/pdf-to-word",
@@ -4973,7 +5008,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 15,
+      "rank": 16,
       "domain": "xodo.com",
       "name": "Xodo PDF to Word Converter (by Apryse)",
       "tested_url": "https://xodo.com/pdf-to-word-converter",
@@ -5008,7 +5043,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 16,
+      "rank": 17,
       "domain": "onlineocr.net",
       "name": "OnlineOCR (PDF to Word)",
       "tested_url": "https://www.onlineocr.net/pdf-to-word",
@@ -5043,7 +5078,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 17,
+      "rank": 18,
       "domain": "pdftoword.com",
       "name": "Nitro PDF to Word (PDFtoWord.com)",
       "tested_url": "https://www.pdftoword.com/",
@@ -5078,7 +5113,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 18,
+      "rank": 19,
       "domain": "zamzar.com",
       "name": "Zamzar PDF to DOCX Converter",
       "tested_url": "https://www.zamzar.com/convert/pdf-to-docx/",
@@ -5113,7 +5148,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 19,
+      "rank": 20,
       "domain": "pdfcandy.com",
       "name": "PDF Candy (Icecream Apps PDF to Word)",
       "tested_url": "https://pdfcandy.com/pdf-to-word.html",
@@ -5148,7 +5183,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 20,
+      "rank": 21,
       "domain": "freepdfconvert.com",
       "name": "FreePDFConvert (Baltsoft / ConvertAPI)",
       "tested_url": "https://www.freepdfconvert.com/pdf-to-word",
@@ -5183,7 +5218,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 21,
+      "rank": 22,
       "domain": "smallpdf.com",
       "name": "Smallpdf",
       "tested_url": "https://smallpdf.com/pdf-to-word",
@@ -5218,7 +5253,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 22,
+      "rank": 23,
       "domain": "sodapdf.com",
       "name": "Soda PDF Online",
       "tested_url": "https://www.sodapdf.com/pdf-to-word/",
@@ -5253,7 +5288,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 23,
+      "rank": 24,
       "domain": "mconverter.eu",
       "name": "MConverter",
       "tested_url": "https://mconverter.eu/convert/pdf/docx/",
@@ -5288,7 +5323,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 24,
+      "rank": 25,
       "domain": "workintool.com",
       "name": "WorkinTool PDF to Word Converter Online",
       "tested_url": "https://www.workintool.com/pdf-converter/pdf-to-word.html",
@@ -5323,7 +5358,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 25,
+      "rank": 26,
       "domain": "cleverpdf.com",
       "name": "CleverPDF",
       "tested_url": "https://www.cleverpdf.com/pdf-to-word",
@@ -5358,7 +5393,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 26,
+      "rank": 27,
       "domain": "pdfgear.com",
       "name": "PDFgear",
       "tested_url": "https://www.pdfgear.com/pdf-to-word/",
@@ -5393,7 +5428,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 27,
+      "rank": 28,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/pdf-to-word",
@@ -5428,7 +5463,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 28,
+      "rank": 29,
       "domain": "ocr2edit.com",
       "name": "OCR2Edit",
       "tested_url": "https://www.ocr2edit.com/pdf-to-word",
@@ -5463,7 +5498,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 29,
+      "rank": 30,
       "domain": "anyconv.com",
       "name": "AnyConv",
       "tested_url": "https://anyconv.com/pdf-to-docx-converter/",
@@ -5498,7 +5533,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 30,
+      "rank": 31,
       "domain": "aconvert.com",
       "name": "Aconvert",
       "tested_url": "https://www.aconvert.com/pdf/pdf-to-doc/",
@@ -5533,7 +5568,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 31,
+      "rank": 32,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/pdf-to-word",
@@ -5568,7 +5603,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 32,
+      "rank": 33,
       "domain": "online-convert.com",
       "name": "Online-Convert (PDF to Word)",
       "tested_url": "https://www.online-convert.com/ocr/pdf-to-word",
@@ -5603,7 +5638,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 33,
+      "rank": 34,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/pdf-to-word",
@@ -5638,7 +5673,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 34,
+      "rank": 35,
       "domain": "avepdf.com",
       "name": "AvePDF PDF to Word (by Nutrient / Orpalis)",
       "tested_url": "https://avepdf.com/en/pdf-to-word",
@@ -5673,7 +5708,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 35,
+      "rank": 36,
       "domain": "pdfescape.com",
       "name": "PDFescape (PDF to Word)",
       "tested_url": "https://www.pdfescape.com/pdf-to-word/",
@@ -5708,7 +5743,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 36,
+      "rank": 37,
       "domain": "sejda.com",
       "name": "Sejda PDF to Word",
       "tested_url": "https://www.sejda.com/pdf-to-word",
@@ -5743,7 +5778,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 37,
+      "rank": 38,
       "domain": "copychecker.com",
       "name": "CopyChecker PDF to Word",
       "tested_url": "https://copychecker.com/pdf-to-word",
@@ -5778,7 +5813,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 38,
+      "rank": 39,
       "domain": "11zon.com",
       "name": "11zon PDF to Word Converter",
       "tested_url": "https://bigpdf.11zon.com/en/pdf-to-word",
@@ -5813,7 +5848,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 39,
+      "rank": 40,
       "domain": "tinywow.com",
       "name": "TinyWow PDF to Word",
       "tested_url": "https://tinywow.com/pdf/to-word",
@@ -5848,7 +5883,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 40,
+      "rank": 41,
       "domain": "hipdf.com",
       "name": "Wondershare HiPDF",
       "tested_url": "https://www.hipdf.com/pdf-to-word",
@@ -10644,6 +10679,41 @@
     {
       "category": "pdf-compress",
       "rank": 3,
+      "domain": "solvenooktools.com",
+      "name": "SolveNook",
+      "tested_url": "https://solvenooktools.com/compress-pdf/",
+      "tested_at": "2026-12-09",
+      "anchor_id": "anchor_pdfcompress_v1",
+      "total_score": 98.3,
+      "honesty_score": 99,
+      "capability_score": 98,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2-page native vector compressed PDF (187.2 KB, -88.72%, watermark-free)",
+      "server_speed_s": 2.33,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": 88.72,
+        "compression_ratio": 8.86,
+        "text_retention_pct": 100,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/pdf-compress/solvenooktools.com/",
+      "panorama_url": "https://realtest.org/tools/solvenooktools.com/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-compress/solvenooktools.com.svg"
+    },
+    {
+      "category": "pdf-compress",
+      "rank": 4,
       "domain": "pocketpdfs.com",
       "name": "PocketPDFs",
       "tested_url": "https://pocketpdfs.com/compress-pdf",
@@ -10678,7 +10748,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 4,
+      "rank": 5,
       "domain": "cloudconvert.com",
       "name": "CloudConvert",
       "tested_url": "https://cloudconvert.com/compress-pdf",
@@ -10713,7 +10783,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 5,
+      "rank": 6,
       "domain": "filecompressor.dev",
       "name": "FileCompressor",
       "tested_url": "https://filecompressor.dev/pdf",
@@ -10748,7 +10818,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 6,
+      "rank": 7,
       "domain": "pdfjetty.com",
       "name": "PDF Jetty",
       "tested_url": "https://pdfjetty.com/compress-pdf/",
@@ -10783,7 +10853,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 7,
+      "rank": 8,
       "domain": "pdf.io",
       "name": "PDF.io",
       "tested_url": "https://pdf.io/compress/",
@@ -10818,7 +10888,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 8,
+      "rank": 9,
       "domain": "products.groupdocs.app",
       "name": "GroupDocs Free Online Apps",
       "tested_url": "https://products.groupdocs.app/compress/pdf",
@@ -10853,7 +10923,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 9,
+      "rank": 10,
       "domain": "123apps.com",
       "name": "123apps",
       "tested_url": "https://pdf.io/compress/",
@@ -10888,7 +10958,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 10,
+      "rank": 11,
       "domain": "deftpdf.com",
       "name": "DeftPDF",
       "tested_url": "https://deftpdf.com/compress-pdf",
@@ -10923,7 +10993,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 11,
+      "rank": 12,
       "domain": "ilovepdf.com",
       "name": "iLovePDF",
       "tested_url": "https://www.ilovepdf.com/compress_pdf",
@@ -10958,7 +11028,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 12,
+      "rank": 13,
       "domain": "compress2go.com",
       "name": "Compress2Go (Compress PDF)",
       "tested_url": "https://www.compress2go.com/compress-pdf",
@@ -10993,7 +11063,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 13,
+      "rank": 14,
       "domain": "docfly.com",
       "name": "DocFly",
       "tested_url": "https://www.docfly.com/compress-pdf",
@@ -11028,7 +11098,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 14,
+      "rank": 15,
       "domain": "products.aspose.app",
       "name": "Aspose Free Online Apps",
       "tested_url": "https://products.aspose.app/pdf/compress",
@@ -11063,7 +11133,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 15,
+      "rank": 16,
       "domain": "simpleimageresizer.com",
       "name": "Simple Image Resizer PDF Compressor",
       "tested_url": "https://www.simpleimageresizer.com/compress-pdf",
@@ -11098,7 +11168,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 16,
+      "rank": 17,
       "domain": "wecompress.com",
       "name": "WeCompress",
       "tested_url": "https://www.wecompress.com/en/",
@@ -11133,7 +11203,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 17,
+      "rank": 18,
       "domain": "aconvert.com",
       "name": "Aconvert",
       "tested_url": "https://www.aconvert.com/pdf/compress/",
@@ -11168,7 +11238,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 18,
+      "rank": 19,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/compress-pdf",
@@ -11203,7 +11273,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 19,
+      "rank": 20,
       "domain": "workintool.com",
       "name": "WorkinTool",
       "tested_url": "https://www.workintool.com/pdf-converter/compress-pdf.html",
@@ -11238,7 +11308,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 20,
+      "rank": 21,
       "domain": "avepdf.com",
       "name": "AvePDF",
       "tested_url": "https://avepdf.com/en/compress-pdf",
@@ -11273,7 +11343,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 21,
+      "rank": 22,
       "domain": "sejda.com",
       "name": "Sejda PDF Compressor",
       "tested_url": "https://www.sejda.com/compress-pdf",
@@ -11308,7 +11378,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 22,
+      "rank": 23,
       "domain": "luminpdf.com",
       "name": "Lumin PDF",
       "tested_url": "https://www.luminpdf.com/pdf-editor/compress-pdf",
@@ -11343,7 +11413,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 23,
+      "rank": 24,
       "domain": "xconvert.com",
       "name": "XConvert",
       "tested_url": "https://www.xconvert.com/compress-pdf",
@@ -11378,7 +11448,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 24,
+      "rank": 25,
       "domain": "online-convert.com",
       "name": "Online-Convert",
       "tested_url": "https://www.online-convert.com/document-compressor/compress-pdf",
@@ -11413,7 +11483,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 25,
+      "rank": 26,
       "domain": "xodo.com",
       "name": "Xodo",
       "tested_url": "https://xodo.com/compress-pdf",
@@ -11448,7 +11518,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 26,
+      "rank": 27,
       "domain": "tinywow.com",
       "name": "TinyWow",
       "tested_url": "https://tinywow.com/pdf/compress",
@@ -11483,7 +11553,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 27,
+      "rank": 28,
       "domain": "freepdfconvert.com",
       "name": "FreePDFConvert",
       "tested_url": "https://www.freepdfconvert.com/compress-pdf",
@@ -11518,7 +11588,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 28,
+      "rank": 29,
       "domain": "freeconvert.com",
       "name": "FreeConvert",
       "tested_url": "https://www.freeconvert.com/pdf-compressor",
@@ -11553,7 +11623,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 29,
+      "rank": 30,
       "domain": "pdfescape.com",
       "name": "PDFescape",
       "tested_url": "https://www.pdfescape.com/compress-pdf/",
@@ -11588,7 +11658,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 30,
+      "rank": 31,
       "domain": "pdfcandy.com",
       "name": "PDF Candy (Icecream Apps Compress PDF)",
       "tested_url": "https://pdfcandy.com/compress-pdf.html",
@@ -11623,7 +11693,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 31,
+      "rank": 32,
       "domain": "mconverter.eu",
       "name": "MConverter",
       "tested_url": "https://mconverter.eu/convert/pdf/tiny.pdf/",
@@ -11658,7 +11728,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 32,
+      "rank": 33,
       "domain": "smallpdf.com",
       "name": "Smallpdf",
       "tested_url": "https://smallpdf.com/compress-pdf",
@@ -11693,7 +11763,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 33,
+      "rank": 34,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/compress-pdf",
@@ -11728,7 +11798,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 34,
+      "rank": 35,
       "domain": "hipdf.com",
       "name": "HiPDF",
       "tested_url": "https://www.hipdf.com/compress-pdf",
@@ -11763,7 +11833,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 35,
+      "rank": 36,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/compress-pdf",
@@ -11798,7 +11868,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 36,
+      "rank": 37,
       "domain": "pdfcompressor.com",
       "name": "PDF Compressor",
       "tested_url": "https://pdfcompressor.com/",
@@ -11833,7 +11903,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 37,
+      "rank": 38,
       "domain": "youcompress.com",
       "name": "YouCompress",
       "tested_url": "https://www.youcompress.com/pdf/",
@@ -11868,7 +11938,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 38,
+      "rank": 39,
       "domain": "11zon.com",
       "name": "11zon PDF Compressor",
       "tested_url": "https://bigpdf.11zon.com/en/compress-pdf",
@@ -11903,7 +11973,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 39,
+      "rank": 40,
       "domain": "pdfresizer.com",
       "name": "PDF Resizer",
       "tested_url": "https://pdfresizer.com/optimize",
@@ -11938,7 +12008,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 40,
+      "rank": 41,
       "domain": "openclawhirehuman.com",
       "name": "ClearPDF",
       "tested_url": "https://www.openclawhirehuman.com/tools/compress-pdf",
@@ -11973,7 +12043,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 41,
+      "rank": 42,
       "domain": "cleverpdf.com",
       "name": "CleverPDF",
       "tested_url": "https://www.cleverpdf.com/compress-pdf",
@@ -12008,7 +12078,7 @@
     },
     {
       "category": "pdf-compress",
-      "rank": 42,
+      "rank": 43,
       "domain": "foxit.com",
       "name": "Foxit",
       "tested_url": "https://www.foxit.com/compress-pdf/",
@@ -12884,6 +12954,41 @@
     {
       "category": "pdf-merge-split",
       "rank": 1,
+      "domain": "solvenooktools.com",
+      "name": "SolveNook",
+      "tested_url": "https://solvenooktools.com/merge-pdf/",
+      "tested_at": "2026-12-09",
+      "anchor_id": "anchor_pdfmerge_v1",
+      "total_score": 99.7,
+      "honesty_score": 99,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Complete 3-page native vector merged PDF (316.1 KB, watermark-free)",
+      "server_speed_s": 1.37,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": 100,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/pdf-merge-split/solvenooktools.com/",
+      "panorama_url": "https://realtest.org/tools/solvenooktools.com/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-merge-split/solvenooktools.com.svg"
+    },
+    {
+      "category": "pdf-merge-split",
+      "rank": 2,
       "domain": "pdfgear.com",
       "name": "PDFgear",
       "tested_url": "https://www.pdfgear.com/merge-pdf/",
@@ -12918,7 +13023,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 2,
+      "rank": 3,
       "domain": "delkaro.de",
       "name": "DELKARO",
       "tested_url": "https://delkaro.de/werkzeuge/pdf-zusammenfuegen",
@@ -12953,7 +13058,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 3,
+      "rank": 4,
       "domain": "pdfjetty.com",
       "name": "PDF Jetty",
       "tested_url": "https://pdfjetty.com/merge-pdf/",
@@ -12988,7 +13093,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 4,
+      "rank": 5,
       "domain": "pdfresizer.com",
       "name": "PDF Resizer",
       "tested_url": "https://pdfresizer.com/merge",
@@ -13023,7 +13128,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 5,
+      "rank": 6,
       "domain": "pdf24.org",
       "name": "PDF24 Tools",
       "tested_url": "https://tools.pdf24.org/en/merge-pdf",
@@ -13058,7 +13163,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 6,
+      "rank": 7,
       "domain": "pdf.io",
       "name": "PDF.io",
       "tested_url": "https://pdf.io/merge/",
@@ -13093,7 +13198,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 7,
+      "rank": 8,
       "domain": "pocketpdfs.com",
       "name": "PocketPDFs",
       "tested_url": "https://pocketpdfs.com/merge-pdf",
@@ -13128,7 +13233,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 8,
+      "rank": 9,
       "domain": "pdf-ready.com",
       "name": "PDF Ready",
       "tested_url": "https://www.pdf-ready.com/en/tools/pdf-merge",
@@ -13163,7 +13268,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 9,
+      "rank": 10,
       "domain": "pdfsetgo.com",
       "name": "PDF Set Go",
       "tested_url": "https://pdfsetgo.com/merge-pdf/",
@@ -13198,7 +13303,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 10,
+      "rank": 11,
       "domain": "cloudconvert.com",
       "name": "CloudConvert",
       "tested_url": "https://cloudconvert.com/merge-pdf",
@@ -13233,7 +13338,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 11,
+      "rank": 12,
       "domain": "pdf.fan",
       "name": "PDF Fan",
       "tested_url": "https://pdf.fan/merge-pdf/",
@@ -13268,7 +13373,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 12,
+      "rank": 13,
       "domain": "dapplepilot.com",
       "name": "DapplePilot",
       "tested_url": "https://dapplepilot.com/tools/popular/merge-pdf/",
@@ -13303,7 +13408,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 13,
+      "rank": 14,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/merge-pdf",
@@ -13338,7 +13443,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 14,
+      "rank": 15,
       "domain": "sejda.com",
       "name": "Sejda PDF",
       "tested_url": "https://www.sejda.com/merge-pdf",
@@ -13373,7 +13478,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 15,
+      "rank": 16,
       "domain": "ilovepdf.com",
       "name": "iLovePDF",
       "tested_url": "https://www.ilovepdf.com/merge_pdf",
@@ -13408,7 +13513,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 16,
+      "rank": 17,
       "domain": "products.aspose.app",
       "name": "Aspose Free Online Apps",
       "tested_url": "https://products.aspose.app/pdf/merger",
@@ -13443,7 +13548,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 17,
+      "rank": 18,
       "domain": "yuque.ai",
       "name": "YUQUE",
       "tested_url": "https://yuque.ai/tools/merge-pdf/",
@@ -13478,7 +13583,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 18,
+      "rank": 19,
       "domain": "foxit.com",
       "name": "Foxit",
       "tested_url": "https://www.foxit.com/merge-pdf/",
@@ -13513,7 +13618,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 19,
+      "rank": 20,
       "domain": "cleverpdf.com",
       "name": "CleverPDF",
       "tested_url": "https://www.cleverpdf.com/combine-pdf",
@@ -13548,7 +13653,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 20,
+      "rank": 21,
       "domain": "docfly.com",
       "name": "DocFly",
       "tested_url": "https://www.docfly.com/merge-pdf",
@@ -13583,7 +13688,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 21,
+      "rank": 22,
       "domain": "openclawhirehuman.com",
       "name": "ClearPDF",
       "tested_url": "https://www.openclawhirehuman.com/tools/merge-pdf",
@@ -13618,7 +13723,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 22,
+      "rank": 23,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/merge-pdf",
@@ -13653,7 +13758,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 23,
+      "rank": 24,
       "domain": "tinywow.com",
       "name": "TinyWow",
       "tested_url": "https://tinywow.com/pdf/merge",
@@ -13688,7 +13793,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 24,
+      "rank": 25,
       "domain": "nocoai.co.kr",
       "name": "NocoDocs (NOCO)",
       "tested_url": "https://nocoai.co.kr/NocoDocs/zh-hans/convert",
@@ -13723,7 +13828,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 25,
+      "rank": 26,
       "domain": "xodo.com",
       "name": "Xodo",
       "tested_url": "https://xodo.com/merge-pdf",
@@ -13758,7 +13863,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 26,
+      "rank": 27,
       "domain": "11zon.com",
       "name": "11zon",
       "tested_url": "https://bigpdf.11zon.com/en/merge-pdf/",
@@ -13793,7 +13898,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 27,
+      "rank": 28,
       "domain": "avepdf.com",
       "name": "AvePDF",
       "tested_url": "https://avepdf.com/merge-pdf",
@@ -13828,7 +13933,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 28,
+      "rank": 29,
       "domain": "pdfcandy.com",
       "name": "PDF Candy",
       "tested_url": "https://pdfcandy.com/merge-pdf.html",
@@ -13863,7 +13968,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 29,
+      "rank": 30,
       "domain": "xconvert.com",
       "name": "XConvert",
       "tested_url": "https://www.xconvert.com/merge-pdf",
@@ -13898,7 +14003,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 30,
+      "rank": 31,
       "domain": "freepdfconvert.com",
       "name": "FreePDFConvert Merge PDF",
       "tested_url": "https://www.freepdfconvert.com/merge-pdf",
@@ -13933,7 +14038,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 31,
+      "rank": 32,
       "domain": "smallpdf.com",
       "name": "Smallpdf",
       "tested_url": "https://smallpdf.com/merge-pdf",
@@ -13968,7 +14073,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 32,
+      "rank": 33,
       "domain": "pdfescape.com",
       "name": "PDFescape",
       "tested_url": "https://www.pdfescape.com/merge-pdf/",
@@ -14003,7 +14108,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 33,
+      "rank": 34,
       "domain": "copychecker.com",
       "name": "CopyChecker",
       "tested_url": "https://copychecker.com/merge-pdf",
@@ -14038,7 +14143,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 34,
+      "rank": 35,
       "domain": "workintool.com",
       "name": "WorkinTool",
       "tested_url": "https://www.workintool.com/pdf-converter/merge-pdf.html",
@@ -14073,7 +14178,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 35,
+      "rank": 36,
       "domain": "deftpdf.com",
       "name": "DeftPDF",
       "tested_url": "https://deftpdf.com/merge-pdf",
@@ -14108,7 +14213,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 36,
+      "rank": 37,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/merge-pdf",
@@ -14143,7 +14248,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 37,
+      "rank": 38,
       "domain": "hipdf.com",
       "name": "HiPDF",
       "tested_url": "https://www.hipdf.com/merge-pdf",
@@ -14178,7 +14283,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 38,
+      "rank": 39,
       "domain": "sodapdf.com",
       "name": "Soda PDF",
       "tested_url": "https://www.sodapdf.com/pdf-merge/",
@@ -14213,7 +14318,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 39,
+      "rank": 40,
       "domain": "luminpdf.com",
       "name": "Lumin PDF",
       "tested_url": "https://www.luminpdf.com/pdf-editor/merge-pdf",
