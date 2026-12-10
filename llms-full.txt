@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-10, RealTest indexes **570 verified product profiles**, **59 active task categories**, and **700 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-10, RealTest indexes **571 verified product profiles**, **59 active task categories**, and **701 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -55,7 +55,7 @@
 - [Remove EXIF data](https://realtest.org/tasks/remove-exif-data/): Compare EXIF and GPS metadata removal completeness, residual sensitive tag checks, pixel resolution retention, and no-login local processing (3 released, 3 no-login & watermark-free; top: notraceshare.com (99/100), exifremover.com (96/100), metadataremover.ai (90/100))
 - [Image to prompt](https://realtest.org/tasks/image-to-prompt/): Compare image-to-prompt reverse engineering tools on core visual element recall, style and lighting cue coverage, prompt specificity, and free export or daily quota gates (3 released, 0 no-login & watermark-free; top: aipromptfree.com (92/100), describeimage.ai (90/100), describepicture.org (82/100))
 - [Subtitle translator](https://realtest.org/tasks/subtitle-translator/): Compare SRT/VTT subtitle translators on cue timestamp alignment, numerical/token translation fidelity, segment retention, and free export gates (1 released, 1 no-login & watermark-free; top: subtitlewise.com (96/100))
-- [AI Room Redesign](https://realtest.org/tasks/ai-room-redesign/): Compare AI room redesign and virtual staging tools on architectural perspective preservation (structure_corr), genuine interior restyling delta, output resolution retention, and free watermark or credit gates (2 released, 0 no-login & watermark-free; top: roomdesign-ai.online (89/100), airoomredesign.net (50/100))
+- [AI Room Redesign](https://realtest.org/tasks/ai-room-redesign/): Compare AI room redesign and virtual staging tools on architectural perspective preservation (structure_corr), genuine interior restyling delta, output resolution retention, and free watermark or credit gates (3 released, 1 no-login & watermark-free; top: roomdesign-ai.online (89/100), airoomdesign.co (52/100), airoomredesign.net (50/100))
 - [Manga & comic image translator](https://realtest.org/tasks/manga-comic-translator/): Compare manga and comic image translators on speech-bubble OCR/inpainting & English typesetting clarity, non-bubble line-art/screentone retention, output resolution preservation, and free export or credit gates (1 released, 0 no-login & watermark-free; top: mangatranslate.com (84/100))
 - [Audio Trimmer](https://realtest.org/tasks/audio-trimmer/): Compare audio trimmers on segment cut duration accuracy (4.0s–11.0s, 7.0s target), spectral fidelity, sample rate and stereo channel retention, and free export format or duration gates (3 released, 2 no-login & watermark-free; top: soundtools.app (98/100), delkaro.de (98/100), cocuyo.ai (97/100))
 - [AI video object swap](https://realtest.org/tasks/ai-video-object-swap/): Compare AI video object & character swap tools on foreground replacement quality, background retention, duration & resolution preservation, and free watermark or credit gates (1 released, 0 no-login & watermark-free; top: anypose.art (79/100))
@@ -71,10 +71,10 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 700 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 59 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 701 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 59 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (570 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (59 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (571 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (59 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -83,7 +83,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 700 released reports and 570 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 701 released reports and 571 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -91,7 +91,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (700 Released Assessments Across 59 Categories & 570 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (701 Released Assessments Across 59 Categories & 571 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 75 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -952,11 +952,12 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | subtitlewise.com | `subtitlewise.com` | **96** (95.8) | — / — | Yes | Yes | SRT · Output attached | `1.09s` | 2026-11-27 | 100% free and registration-free, batch-translating our 6-cue SRT master into Simplified Chinese in 1.09s with 100.0% cue, timing, financial figure, and token retention and clean 560 B native export; weighed down slightly by Google AdSense ad friction and unannounced routing of cue lines to Google Translate's public GET endpoint. | [Profile](https://realtest.org/tools/subtitlewise.com/#feature-subtitle-translator) · [Report](https://realtest.org/reviews/subtitle-translator/subtitlewise.com/) |
 
-## Table 47: AI Room Redesign (`ai-room-redesign` · Fixture `anchor_room_redesign_v1` · 2 Tools)
+## Table 47: AI Room Redesign (`ai-room-redesign` · Fixture `anchor_room_redesign_v1` · 3 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | roomdesign-ai.online | `roomdesign-ai.online` | **89** (89.4) | — / — | No | Yes | 1254 × 1254 · PNG | `31.72s` | 2026-11-29 | AI Room Design (roomdesign-ai.online) grants 2 free trial designs (30-day validity, easy email-OTP sign-in) with no subscription, exporting a 1,254x1,254 unwatermarked native PNG in 31.72s that faithfully preserves windows and perspective (structure_corr=0.4401) while restyling decor cleanly; non-expiring packs start at $9.99/60 designs. | [Profile](https://realtest.org/tools/roomdesign-ai.online/#feature-ai-room-redesign) · [Report](https://realtest.org/reviews/ai-room-redesign/roomdesign-ai.online/) |
-| #2 | airoomredesign.net | `airoomredesign.net` | **50** (49.7) | — / — | No | Yes | 1672 × 941 · PNG | `56.47s` | 2026-11-28 | AI Room Redesign (airoomredesign.net) offers 2 card-free Google sign-up credits with clear credit metering and watermark-free 1,672x941 PNG downloads (56.47s), delivering natural Japandi staging and lighting; drawbacks include mandatory login, no explicit cloud purge timeline, and a default 16:9 output aspect that shifts 1:1 room geometry (structure_corr=0.0385). | [Profile](https://realtest.org/tools/airoomredesign.net/#feature-ai-room-redesign) · [Report](https://realtest.org/reviews/ai-room-redesign/airoomredesign.net/) |
+| #2 | airoomdesign.co | `airoomdesign.co` | **52** (51.6) | — / — | Yes | Yes | JPEG · Output attached | `33.55s` | 2026-12-10 | AI Room Design excels in no-signup usability, pricing clarity, and 2K (2,048×2,048) unwatermarked native delivery, transparently disclosing its Nano Banana 2 / KIE stack, exact annual totals, and 7-day retention (with provenance/privacy deductions for undisclosed corporate entity and default GA4/Clarity trackers), but its 33.55s async wait is slow and Nano Banana 2 redrew window mullions with minor perspective drift, weakening strict geometric alignment. | [Profile](https://realtest.org/tools/airoomdesign.co/#feature-ai-room-redesign) · [Report](https://realtest.org/reviews/ai-room-redesign/airoomdesign.co/) |
+| #3 | airoomredesign.net | `airoomredesign.net` | **50** (49.7) | — / — | No | Yes | 1672 × 941 · PNG | `56.47s` | 2026-11-28 | AI Room Redesign (airoomredesign.net) offers 2 card-free Google sign-up credits with clear credit metering and watermark-free 1,672x941 PNG downloads (56.47s), delivering natural Japandi staging and lighting; drawbacks include mandatory login, no explicit cloud purge timeline, and a default 16:9 output aspect that shifts 1:1 room geometry (structure_corr=0.0385). | [Profile](https://realtest.org/tools/airoomredesign.net/#feature-ai-room-redesign) · [Report](https://realtest.org/reviews/ai-room-redesign/airoomredesign.net/) |
 
 ## Table 48: Manga & comic image translator (`manga-comic-translator` · Fixture `anchor_manga_v1` · 1 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1029,7 +1030,7 @@
 | #2 | pixvael.com | `pixvael.com` | **88** (88.1) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.34s` | 2026-12-10 | Pixvael stands out with 100% free transparency (35/35), zero-friction no-login UX (30/30), zero-upload browser-local privacy (14/15), versatile 1px/Full/2× lossless nearest-neighbor PNG exports (20/20), and 0.34s local rendering (15/15), delivering authentic 16-color PICO-8 quantization with Floyd-Steinberg dithering and 100% tile crispness (51/65 quality). Its main limitations are a compact three-preset palette menu (Full color, PICO-8, Game Boy without custom palette import), undisclosed corporate entity (14/20 provenance), and default GA4 analytics. | [Profile](https://realtest.org/tools/pixvael.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/pixvael.com/) |
 | #3 | asciiwave.com | `asciiwave.com` | **81** (81.2) | — / — | Yes | Yes | 768 × 768 · PNG | `0.02s` | 2026-12-09 | Asciiwave excels on free transparency (35/35), clean no-login UX (29/30), lossless unwatermarked PNG specs (20/20), and instant browser-local rendering (0.02s, 15/15) with zero uploads. Its main limitation for sprite-style pixel art is that Pixel mode averages continuous per-cell colors (497 effective colors) and draws fixed 1px dark gridlines between cells (50.0% crispness) without a discrete palette-quantization toggle, holding quality to 42/65 alongside undisclosed corporate entity and default GA4 telemetry. | [Profile](https://realtest.org/tools/asciiwave.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/asciiwave.com/) |
 
-## Table 60: Product Profiles & Verified Pricing Index (570 Products, No Cross-Task Average)
+## Table 60: Product Profiles & Verified Pricing Index (571 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1058,6 +1059,7 @@
 | AIRapMaker | `airapmaker.net` | Paid plans only | 0 | Pricing & capability edges indexed | [airapmaker.net](https://realtest.org/tools/airapmaker.net/) |
 | Rapframe | `airapvideos.net` | Paid one-time credit packs ($9.90 for 99 credits, no subscription) | 0 | Pricing & capability edges indexed | [airapvideos.net](https://realtest.org/tools/airapvideos.net/) |
 | Airender | `airender.app` | Free tier + subscription | 0 | Pricing & capability edges indexed | [airender.app](https://realtest.org/tools/airender.app/) |
+| AI Room Design | `airoomdesign.co` | Subscription + credits | 1 | ai-room-redesign (52/100) | [airoomdesign.co](https://realtest.org/tools/airoomdesign.co/) |
 | AI Room Redesign | `airoomredesign.net` | Subscription + credits | 1 | ai-room-redesign (50/100) | [airoomredesign.net](https://realtest.org/tools/airoomredesign.net/) |
 | Aiseesoft | `aiseesoft.com` | Completely free | 4 | image-upscaler (83/100), background-remover (84/100), image-compressor (87/100), object-remover (72/100) | [aiseesoft.com](https://realtest.org/tools/aiseesoft.com/) |
 | AI Trend Club | `aitrendclub.com` | Subscription + credits | 1 | image-generator (97/100) | [aitrendclub.com](https://realtest.org/tools/aitrendclub.com/) |
