@@ -1,13 +1,13 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-10, RealTest indexes **564 verified product profiles**, **58 active task categories**, and **694 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-10, RealTest indexes **565 verified product profiles**, **59 active task categories**, and **696 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
 - **Current Pricing Separated from Historical Benchmarks**: Product profiles carry structured pricing plans verified against archived official captures without altering historical benchmark scores or test dates.
 - **Traceable Native Evidence**: Every released score binds to a versioned Ground-Truth fixture (`anchor_*_v1`), a native exported artifact, network-observed server wait time, and a seven-aspect editorial assessment.
 
-## Task Benchmark Hubs (58 Active Categories)
+## Task Benchmark Hubs (59 Active Categories)
 
 - [Background removal](https://realtest.org/tasks/background-remover/): Remove backgrounds. Compare edges, exports and pricing (75 released, 48 no-login & watermark-free; top: canva.com (95/100), photopea.com (93/100), Clipdrop (91/100))
 - [Image compression](https://realtest.org/tasks/image-compressor/): Compare file size, visual quality and export formats (54 released, 46 no-login & watermark-free; top: Squoosh (97/100), JPEG-Optimizer (95/100), picresize.com (95/100))
@@ -66,13 +66,15 @@
 - [GLB 3D model viewer](https://realtest.org/tasks/glb-model-viewer/): Compare online GLB 3D model viewers on loading the multi-material PBR calibration sculpture (anchor_glb_v1; 962 vertices, 1,600 faces): geometry preservation, render/mesh export integrity (STL/OBJ/GLB/PNG), browser-local zero-upload privacy, and free export gates (1 released, 1 no-login & watermark-free; top: imageto3dmodel.io (90/100))
 - [Online PDF text editor](https://realtest.org/tasks/pdf-editor/): Compare online PDF text editors on in-place editing of the 2-page vector quotation master (anchor_pdfedit_v1): target edit completion, genuine stale-text purging vs white-box masking, unmodified table & page-2 retention, and free watermark-free export gates (4 released, 4 no-login & watermark-free; top: pdfable.app (96/100), Sejda (95/100), komopdf.com (87/100))
 - [AI outfit changer](https://realtest.org/tasks/ai-outfit-changer/): Compare AI outfit changer and virtual try-on tools on the 1024x1024 portrait and terracotta-red plaid jacket reference master (anchor_outfit_v1): face & backdrop identity preservation, target garment match accuracy, resolution retention, and free watermark-free export or credit paywall gates (1 released, 0 no-login & watermark-free; top: aioutfitchanger.app (86/100))
-- [Image to pixel art](https://realtest.org/tasks/pixel-art-converter/): Compare online image-to-pixel-art converters on the 1024x1024 coastal lighthouse sunset master (anchor_pixelart_v1): pixel-grid crispness, bounded palette quantization (effective_palette_colors), structural fidelity (structure_corr), client-side privacy, and free watermark-free PNG/WebP export limits (2 released, 2 no-login & watermark-free; top: beadsketch.art (93/100), asciiwave.com (81/100))
+- [Video watermark remover](https://realtest.org/tasks/video-watermark-remover/): Compare online video watermark removers on cleaning the 720p 3.0s dual-overlay master (anchor_video_watermark_v1, corner logo + bottom text banner): in-mask PSNR restoration, background & motion retention (SSIM), resolution/duration preservation, and free export gates (1 released, 1 no-login & watermark-free; top: 123apps.com (94/100))
+- [Image to pixel art](https://realtest.org/tasks/pixel-art-converter/): Compare online image-to-pixel-art converters on the 1024x1024 coastal lighthouse sunset master (anchor_pixelart_v1): pixel-grid crispness, bounded palette quantization (effective_palette_colors), structural fidelity (structure_corr), client-side privacy, and free watermark-free PNG/WebP export limits (3 released, 3 no-login & watermark-free; top: beadsketch.art (93/100), pixvael.com (88/100), asciiwave.com (81/100))
 
 ## Key Entry Points & Machine-Readable Datasets
-- [Complete Benchmark Corpus (Markdown Tables · All 694 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 58 categories
+- [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
+- [Complete Benchmark Corpus (Markdown Tables · All 696 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 59 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (564 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (58 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (565 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (59 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -81,7 +83,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 694 released reports and 564 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 696 released reports and 565 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -89,7 +91,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (694 Released Assessments Across 58 Categories & 564 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (696 Released Assessments Across 59 Categories & 565 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 75 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1011,18 +1013,24 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | aioutfitchanger.app | `aioutfitchanger.app` | **86** (86.2) | — / — | No | Yes | 1254 × 1254 · PNG | `50.73s` | 2026-12-09 | AI Outfit Changer honors its 10 free signup credits with a watermark-free 1254x1254 PNG export achieving top scores for identity/backdrop retention (0.9834) and terracotta plaid jacket fidelity (0.9606), backed by clear one-time credit packs and R2/SeeAPI privacy disclosures; key trade-offs are slow 50.73s async latency, mandatory sign-in with a 1-image free trial, and no disclosed corporate entity. | [Profile](https://realtest.org/tools/aioutfitchanger.app/#feature-ai-outfit-changer) · [Report](https://realtest.org/reviews/ai-outfit-changer/aioutfitchanger.app/) |
 
-## Table 58: Image to pixel art (`pixel-art-converter` · Fixture `anchor_pixelart_v1` · 2 Tools)
+## Table 58: Video watermark remover (`video-watermark-remover` · Fixture `anchor_video_watermark_v1` · 1 Tools)
+| # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| #1 | 123apps.com | `123apps.com` | **94** (93.8) | — / — | Yes | Yes | MP4 · Output attached | `1.41s` | 2026-12-10 | 123apps delivers a fast, zero-signup video logo remover combining multi-box selection, 1.41s cloud rendering (15/15), unwatermarked 720p MP4 export with audio (20/20), and transparent $6/mo single-tier pricing (34/35 pricing, 29/30 UX restraint, 16/20 provenance, 14/15 privacy). Its main trade-offs are that it relies on spatial FFmpeg delogo boundary interpolation rather than generative AI temporal inpainting (leaving mild streaks over busy grid textures, 59.2/65 quality), requires manual box placement, and caps free exports at 720p (1080p requires Premium). | [Profile](https://realtest.org/tools/123apps.com/#feature-video-watermark-remover) · [Report](https://realtest.org/reviews/video-watermark-remover/123apps.com/) |
+
+## Table 59: Image to pixel art (`pixel-art-converter` · Fixture `anchor_pixelart_v1` · 3 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | beadsketch.art | `beadsketch.art` | **93** (93.3) | — / — | Yes | Yes | 512 × 512 · PNG | `0.03s` | 2026-12-09 | BeadSketch delivers a standout pixel-art workflow—100% free, no login, ad-free, and browser-local with zero uploads—rendering a crisp 512×512 (64×64 at 8×) exact 16-color unwatermarked PNG with 100.0% tile crispness in 0.03s (pricing 35/35, UX 30/30, specs 20/20, speed 15/15, quality 58/65). Minor trade-offs are slight color-speckle artifacts from default Floyd–Steinberg dithering in smooth skies (easily toggled to flat blocks side by side), an 80×80 grid ceiling, and cookieless analytics scripts still loading after declining cookies. | [Profile](https://realtest.org/tools/beadsketch.art/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/beadsketch.art/) |
-| #2 | asciiwave.com | `asciiwave.com` | **81** (81.2) | — / — | Yes | Yes | 768 × 768 · PNG | `0.02s` | 2026-12-09 | Asciiwave excels on free transparency (35/35), clean no-login UX (29/30), lossless unwatermarked PNG specs (20/20), and instant browser-local rendering (0.02s, 15/15) with zero uploads. Its main limitation for sprite-style pixel art is that Pixel mode averages continuous per-cell colors (497 effective colors) and draws fixed 1px dark gridlines between cells (50.0% crispness) without a discrete palette-quantization toggle, holding quality to 42/65 alongside undisclosed corporate entity and default GA4 telemetry. | [Profile](https://realtest.org/tools/asciiwave.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/asciiwave.com/) |
+| #2 | pixvael.com | `pixvael.com` | **88** (88.1) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.34s` | 2026-12-10 | Pixvael stands out with 100% free transparency (35/35), zero-friction no-login UX (30/30), zero-upload browser-local privacy (14/15), versatile 1px/Full/2× lossless nearest-neighbor PNG exports (20/20), and 0.34s local rendering (15/15), delivering authentic 16-color PICO-8 quantization with Floyd-Steinberg dithering and 100% tile crispness (51/65 quality). Its main limitations are a compact three-preset palette menu (Full color, PICO-8, Game Boy without custom palette import), undisclosed corporate entity (14/20 provenance), and default GA4 analytics. | [Profile](https://realtest.org/tools/pixvael.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/pixvael.com/) |
+| #3 | asciiwave.com | `asciiwave.com` | **81** (81.2) | — / — | Yes | Yes | 768 × 768 · PNG | `0.02s` | 2026-12-09 | Asciiwave excels on free transparency (35/35), clean no-login UX (29/30), lossless unwatermarked PNG specs (20/20), and instant browser-local rendering (0.02s, 15/15) with zero uploads. Its main limitation for sprite-style pixel art is that Pixel mode averages continuous per-cell colors (497 effective colors) and draws fixed 1px dark gridlines between cells (50.0% crispness) without a discrete palette-quantization toggle, holding quality to 42/65 alongside undisclosed corporate entity and default GA4 telemetry. | [Profile](https://realtest.org/tools/asciiwave.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/asciiwave.com/) |
 
-## Table 59: Product Profiles & Verified Pricing Index (564 Products, No Cross-Task Average)
+## Table 60: Product Profiles & Verified Pricing Index (565 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
 | 11zon | `11zon.com` | Completely free | 4 | pdf-merge-split (95/100), image-compressor (81/100), pdf-compress (75/100), pdf-to-word (72/100) | [11zon.com](https://realtest.org/tools/11zon.com/) |
-| 123apps | `123apps.com` | Free tier + subscription | 3 | pdf-to-word (97/100), pdf-compress (97/100), video-compressor (76/100) | [123apps.com](https://realtest.org/tools/123apps.com/) |
+| 123apps | `123apps.com` | Free tier + subscription | 4 | pdf-to-word (97/100), pdf-compress (97/100), video-compressor (76/100), video-watermark-remover (94/100) | [123apps.com](https://realtest.org/tools/123apps.com/) |
 | Aconvert | `aconvert.com` | Completely free | 4 | image-compressor (86/100), pdf-to-word (79/100), pdf-compress (96/100), video-compressor (85/100) | [aconvert.com](https://realtest.org/tools/aconvert.com/) |
 | Adobe | `adobe.com` | Free tier + subscription | 4 | background-remover (77/100), image-generator (90/100), object-remover (89/100), image-upscaler (88/100) | [adobe.com](https://realtest.org/tools/adobe.com/) |
 | Ad Studio by Brevo | `ads.brevo.com` | 3 free one-time generations (no card required); paid plans from $19/month ($180/year billed annually) | 1 | image-resizer (94/100) | [ads.brevo.com](https://realtest.org/tools/ads.brevo.com/) |
@@ -1403,6 +1411,7 @@
 | Pixelied | `pixelied.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [pixelied.com](https://realtest.org/tools/pixelied.com/) |
 | Pixlr | `pixlr.com` | Subscription + credits | 6 | photo-restoration (69/100), image-generator (92/100), ai-product-background (69/100), object-remover (90/100), image-upscaler (88/100), background-remover (68/100) | [pixlr.com](https://realtest.org/tools/pixlr.com/) |
 | Pixmage | `pixmage.org` | Free tier + credits | 1 | background-remover (82/100) | [pixmage.org](https://realtest.org/tools/pixmage.org/) |
+| Pixvael | `pixvael.com` | Completely free | 1 | pixel-art-converter (88/100) | [pixvael.com](https://realtest.org/tools/pixvael.com/) |
 | PixVerse | `pixverse.ai` | Free tier + subscription | 1 | ai-video-motion-transfer (78/100) | [pixverse.ai](https://realtest.org/tools/pixverse.ai/) |
 | Pixwit | `pixwit.ai` | Subscription + credits | 2 | image-generator (78/100), ai-video-creation (86/100) | [pixwit.ai](https://realtest.org/tools/pixwit.ai/) |
 | Playground | `playground.com` | Free tier + subscription | 2 | background-remover (83/100), image-generator (90/100) | [playground.com](https://realtest.org/tools/playground.com/) |
