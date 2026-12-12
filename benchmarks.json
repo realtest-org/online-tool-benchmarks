@@ -3,8 +3,8 @@
   "generated_at": "2026-12-12",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 400,
-  "total_benchmarks": 716,
+  "total_platforms": 401,
+  "total_benchmarks": 717,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -10504,6 +10504,41 @@
     {
       "category": "image-generator",
       "rank": 48,
+      "domain": "generowanieobrazow.com",
+      "name": "generowanieobrazow.com",
+      "tested_url": "https://generowanieobrazow.com/",
+      "tested_at": "2026-12-12",
+      "anchor_id": "anchor_t2i_v1",
+      "total_score": 80.6,
+      "honesty_score": 82,
+      "capability_score": 80,
+      "guest_usable": false,
+      "watermark_free": true,
+      "free_output_resolution": "2048 × 2048 PNG (unwatermarked, Seedream 5.0 Flash Standard 2K, 10 free signup credits)",
+      "server_speed_s": 20.15,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": 25,
+        "count_binding_score": 20,
+        "anatomy_score": 12,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-generator/generowanieobrazow.com/",
+      "panorama_url": "https://realtest.org/tools/generowanieobrazow.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-generator/generowanieobrazow.com.svg"
+    },
+    {
+      "category": "image-generator",
+      "rank": 49,
       "domain": "letsenhance.io",
       "name": "Let's Enhance (AI Image Generator)",
       "tested_url": "https://letsenhance.io/image-generation",
@@ -10538,7 +10573,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 49,
+      "rank": 50,
       "domain": "aiimagegenerator.org",
       "name": "AI Image Generator",
       "tested_url": "https://www.aiimagegenerator.org/",
@@ -10573,7 +10608,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 50,
+      "rank": 51,
       "domain": "fabbo.ai",
       "name": "Fabbo",
       "tested_url": "https://fabbo.ai/ai-image-generator",
@@ -10608,7 +10643,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 51,
+      "rank": 52,
       "domain": "01router.com",
       "name": "01Router",
       "tested_url": "https://01router.com/playground",
@@ -10643,7 +10678,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 52,
+      "rank": 53,
       "domain": "pixwit.ai",
       "name": "Pixwit",
       "tested_url": "https://pixwit.ai/ai-image-generator",
@@ -10678,7 +10713,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 53,
+      "rank": 54,
       "domain": "imgai.ai",
       "name": "ImgAI",
       "tested_url": "https://imgai.ai/ai-image-generator",
@@ -10713,7 +10748,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 54,
+      "rank": 55,
       "domain": "tatany.app",
       "name": "Tatany",
       "tested_url": "https://tatany.app/ai-tattoo-generator",
@@ -10748,7 +10783,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 55,
+      "rank": 56,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Image Generator",
       "tested_url": "https://www.media.io/ai/text-to-image",
@@ -10783,7 +10818,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 56,
+      "rank": 57,
       "domain": "raphael.app",
       "name": "Raphael AI (AI Image Generator)",
       "tested_url": "https://raphael.app/",
@@ -10818,7 +10853,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 57,
+      "rank": 58,
       "domain": "zeemo.ai",
       "name": "Zeemo",
       "tested_url": "https://zeemo.ai/ai/image-generator",
@@ -10853,7 +10888,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 58,
+      "rank": 59,
       "domain": "magicstudio.com",
       "name": "Magic Studio (AI Art Generator)",
       "tested_url": "https://magicstudio.com/zh/ai-art-generator/",
