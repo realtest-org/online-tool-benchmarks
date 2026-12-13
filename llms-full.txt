@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-13, RealTest indexes **599 verified product profiles**, **60 active task categories**, and **720 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-13, RealTest indexes **604 verified product profiles**, **60 active task categories**, and **720 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -75,7 +75,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 720 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 60 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (599 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (60 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (604 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (60 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -84,7 +84,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 720 released reports and 599 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 720 released reports and 604 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -92,7 +92,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (720 Released Assessments Across 60 Categories & 599 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (720 Released Assessments Across 60 Categories & 604 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 76 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1054,7 +1054,7 @@
 | #2 | pixvael.com | `pixvael.com` | **88** (88.1) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.34s` | 2026-12-10 | Pixvael stands out with 100% free transparency (35/35), zero-friction no-login UX (30/30), zero-upload browser-local privacy (14/15), versatile 1px/Full/2× lossless nearest-neighbor PNG exports (20/20), and 0.34s local rendering (15/15), delivering authentic 16-color PICO-8 quantization with Floyd-Steinberg dithering and 100% tile crispness (51/65 quality). Its main limitations are a compact three-preset palette menu (Full color, PICO-8, Game Boy without custom palette import), undisclosed corporate entity (14/20 provenance), and default GA4 analytics. | [Profile](https://realtest.org/tools/pixvael.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/pixvael.com/) |
 | #3 | asciiwave.com | `asciiwave.com` | **81** (81.2) | — / — | Yes | Yes | 768 × 768 · PNG | `0.02s` | 2026-12-09 | Asciiwave excels on free transparency (35/35), clean no-login UX (29/30), lossless unwatermarked PNG specs (20/20), and instant browser-local rendering (0.02s, 15/15) with zero uploads. Its main limitation for sprite-style pixel art is that Pixel mode averages continuous per-cell colors (497 effective colors) and draws fixed 1px dark gridlines between cells (50.0% crispness) without a discrete palette-quantization toggle, holding quality to 42/65 alongside undisclosed corporate entity and default GA4 telemetry. | [Profile](https://realtest.org/tools/asciiwave.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/asciiwave.com/) |
 
-## Table 61: Product Profiles & Verified Pricing Index (599 Products, No Cross-Task Average)
+## Table 61: Product Profiles & Verified Pricing Index (604 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1078,6 +1078,7 @@
 | AI Image Generator | `aiimagegenerator.org` | Completely free | 1 | image-generator (79/100) | [aiimagegenerator.org](https://realtest.org/tools/aiimagegenerator.org/) |
 | AI Image to Video | `aiimagetovideo.video` | Subs $9.99–$99.99/mo (annual 2 mos free); one-time packs $12.99–$199.99 | 0 | Pricing & capability edges indexed | [aiimagetovideo.video](https://realtest.org/tools/aiimagetovideo.video/) |
 | AI Label Remover | `ailabelremover.me` | Completely free, no sign-up, browser-local processing (no paid tiers or credit walls) | 1 | remove-exif-data (97/100) | [ailabelremover.me](https://realtest.org/tools/ailabelremover.me/) |
+| AI Mashup Maker | `aimashupmaker.com` | Free no-signup previews; unlocking full WAV export requires Google sign-in and paid credits ($4.99 once, $14.99/5 packs, or $4.99 first-mo / $9.90/mo plans) | 0 | Pricing & capability edges indexed | [aimashupmaker.com](https://realtest.org/tools/aimashupmaker.com/) |
 | AI Music Gen | `aimusicgen.me` | Free tier + subscription | 0 | Pricing & capability edges indexed | [aimusicgen.me](https://realtest.org/tools/aimusicgen.me/) |
 | AI Outfit Changer | `aioutfitchanger.app` | Banner advertises 10 free signup credits (30-day validity, 1 image); one-time credit packs US$9.90–$39.90 (10 credits/image, no subscription) | 1 | ai-outfit-changer (86/100) | [aioutfitchanger.app](https://realtest.org/tools/aioutfitchanger.app/) |
 | AI Producer Tag | `aiproducertag.com` | Free no-login tier (3 AI MP3 tags/day + 4 local audio tools); one-time $6.90 Starter Pack (30 never-expiring credits, 24-bit WAV + commercial license) | 2 | audio-pitch-tempo (94/100), audio-trimmer (95/100) | [aiproducertag.com](https://realtest.org/tools/aiproducertag.com/) |
@@ -1188,6 +1189,7 @@
 | docsmall | `docsmall.com` | Completely free | 1 | image-compressor (92/100) | [docsmall.com](https://realtest.org/tools/docsmall.com/) |
 | DocTranslator | `doctranslator.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [doctranslator.com](https://realtest.org/tools/doctranslator.com/) |
 | DomoAI | `domoai.app` | Free tier + subscription | 1 | photo-restoration (81/100) | [domoai.app](https://realtest.org/tools/domoai.app/) |
+| DomoAI (domoai.lol) | `domoai.lol` | 100 welcome credits on sign-up; $9–$49/mo ($90–$490/yr) | 0 | Pricing & capability edges indexed | [domoai.lol](https://realtest.org/tools/domoai.lol/) |
 | Dubbing AI | `dubbingai.io` | Free tier + subscription | 0 | Pricing & capability edges indexed | [dubbingai.io](https://realtest.org/tools/dubbingai.io/) |
 | DubbingNow | `dubbingnow.com` | Free tier + subscription | 1 | ai-dubbing (94/100) | [dubbingnow.com](https://realtest.org/tools/dubbingnow.com/) |
 | Dubverse | `dubverse.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [dubverse.ai](https://realtest.org/tools/dubverse.ai/) |
@@ -1288,10 +1290,12 @@
 | Image SEO for AI | `imageseoforai.com` | Completely free | 1 | image-compressor (93/100) | [imageseoforai.com](https://realtest.org/tools/imageseoforai.com/) |
 | Image Size Finder | `imagesizefinder.net` | Completely free | 1 | image-compressor (90/100) | [imagesizefinder.net](https://realtest.org/tools/imagesizefinder.net/) |
 | Reduce Image Size in KB | `imagesizeinkb.com` | Completely free | 1 | image-compressor (76/100) | [imagesizeinkb.com](https://realtest.org/tools/imagesizeinkb.com/) |
+| imagesv2.ai | `imagesv2.ai` | 3 free signup credits (no card) + 13 free tools; subscriptions from $8.4/mo ($49.9/yr), non-expiring packs from $9.9 | 0 | Pricing & capability edges indexed | [imagesv2.ai](https://realtest.org/tools/imagesv2.ai/) |
 | ImageSVG | `imagesvg.com` | Free tier + subscription | 1 | image-vectorizer (98/100) | [imagesvg.com](https://realtest.org/tools/imagesvg.com/) |
 | Image to 3D Model | `imageto3dmodel.io` | Subscription + credits | 1 | glb-model-viewer (90/100) | [imageto3dmodel.io](https://realtest.org/tools/imageto3dmodel.io/) |
 | Image to Image | `imagetoimage.tools` | Subscription + credits | 1 | ai-product-background (62/100) | [imagetoimage.tools](https://realtest.org/tools/imagetoimage.tools/) |
 | Image to Image AI | `imagetoimageai.run` | Subscription + credits | 2 | image-upscaler (77/100), image-to-image (78/100) | [imagetoimageai.run](https://realtest.org/tools/imagetoimageai.run/) |
+| Image to Video AI | `imagetovideoai.pro` | Free tier + subscription | 0 | Pricing & capability edges indexed | [imagetovideoai.pro](https://realtest.org/tools/imagetovideoai.pro/) |
 | Img2Go | `img2go.com` | Free tier + subscription | 5 | photo-restoration (89/100), image-generator (87/100), background-remover (88/100), image-compressor (80/100), image-upscaler (84/100) | [img2go.com](https://realtest.org/tools/img2go.com/) |
 | Img2Img | `img2img-ai.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [img2img-ai.com](https://realtest.org/tools/img2img-ai.com/) |
 | ImgAI | `imgai.ai` | Subscription + credits | 1 | image-generator (76/100) | [imgai.ai](https://realtest.org/tools/imgai.ai/) |
@@ -1639,6 +1643,7 @@
 | WordAi | `wordai.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [wordai.com](https://realtest.org/tools/wordai.com/) |
 | Wordtune | `wordtune.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [wordtune.com](https://realtest.org/tools/wordtune.com/) |
 | WorkinTool | `workintool.com` | Completely free | 3 | pdf-compress (96/100), pdf-merge-split (91/100), pdf-to-word (85/100) | [workintool.com](https://realtest.org/tools/workintool.com/) |
+| WorldGen (worldgen.lol) | `worldgen.lol` | Free welcome credits on sign-up; subscriptions $19–$199/mo ($190–$1,990/yr) | 0 | Pricing & capability edges indexed | [worldgen.lol](https://realtest.org/tools/worldgen.lol/) |
 | WriteHuman | `writehuman.ai` | Free tier + subscription | 2 | ai-paraphraser (83/100), ai-detector (97/100) | [writehuman.ai](https://realtest.org/tools/writehuman.ai/) |
 | WXSTACK | `wxstack.cn` | Guest no-login 20 one-time trial credits + task credits / membership (paid pricing gated behind WeChat Mini Program sign-in) | 1 | image-upscaler (74/100) | [wxstack.cn](https://realtest.org/tools/wxstack.cn/) |
 | XConvert | `xconvert.com` | Free tier + subscription | 5 | pdf-compress (94/100), pdf-merge-split (94/100), image-compressor (88/100), pdf-to-word (93/100), video-compressor (83/100) | [xconvert.com](https://realtest.org/tools/xconvert.com/) |
