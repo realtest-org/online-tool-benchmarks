@@ -3,8 +3,8 @@
   "generated_at": "2026-12-13",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 407,
-  "total_benchmarks": 723,
+  "total_platforms": 408,
+  "total_benchmarks": 724,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -22089,6 +22089,41 @@
     {
       "category": "image-resizer",
       "rank": 5,
+      "domain": "makehalftone.com",
+      "name": "MakeHalftone",
+      "tested_url": "https://makehalftone.com/resize-image/",
+      "tested_at": "2026-12-13",
+      "anchor_id": "anchor_imgrsz_v1",
+      "total_score": 95.4,
+      "honesty_score": 95,
+      "capability_score": 95.5,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1,200x800 watermark-free native lossless PNG (59.6 KB / 61,006 B, exact requested pixels)",
+      "server_speed_s": 0.11,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 41.84,
+        "ssim": 0.9986,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-resizer/makehalftone.com/",
+      "panorama_url": "https://realtest.org/tools/makehalftone.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-resizer/makehalftone.com.svg"
+    },
+    {
+      "category": "image-resizer",
+      "rank": 6,
       "domain": "cocuyo.ai",
       "name": "Cocuyo",
       "tested_url": "https://cocuyo.ai/en/tools/resize-image/",
@@ -22123,7 +22158,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 6,
+      "rank": 7,
       "domain": "monipix.com",
       "name": "Monipix",
       "tested_url": "https://monipix.com/tools/image-resizer",
@@ -22158,7 +22193,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 7,
+      "rank": 8,
       "domain": "fujindeai.com",
       "name": "FujinAI",
       "tested_url": "https://www.fujindeai.com/tools/resize-image",
@@ -22193,7 +22228,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 8,
+      "rank": 9,
       "domain": "thumbglance.com",
       "name": "ThumbGlance",
       "tested_url": "https://thumbglance.com/youtube-thumbnail-resizer",
@@ -22228,7 +22263,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 9,
+      "rank": 10,
       "domain": "beampetal.com",
       "name": "BeamPetal",
       "tested_url": "https://beampetal.com/tools/product-image-resizer",
@@ -22263,7 +22298,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 10,
+      "rank": 11,
       "domain": "bizntools.com",
       "name": "BiznTools",
       "tested_url": "https://bizntools.com/images/image-resizer",
@@ -22298,7 +22333,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 11,
+      "rank": 12,
       "domain": "socialecho.net",
       "name": "SocialEcho (Image Resizer)",
       "tested_url": "https://www.socialecho.net/free-tools/image-resizer/",
@@ -22333,7 +22368,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 12,
+      "rank": 13,
       "domain": "ads.brevo.com",
       "name": "Ad Studio by Brevo",
       "tested_url": "https://ads.brevo.com/tools/instagram-image-resizer",
@@ -22368,7 +22403,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 13,
+      "rank": 14,
       "domain": "filenest-pages.pages.dev",
       "name": "FileNest WorkTools",
       "tested_url": "https://filenest-pages.pages.dev/en/tools/image-resizer",
@@ -22403,7 +22438,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 14,
+      "rank": 15,
       "domain": "myonlineimages.top",
       "name": "MyOnlineImages",
       "tested_url": "https://myonlineimages.top/tools/image-resizer/",
@@ -22438,7 +22473,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 15,
+      "rank": 16,
       "domain": "readystudio.co",
       "name": "Ready Studio",
       "tested_url": "https://www.readystudio.co/everyday#edit-photo",
@@ -22473,7 +22508,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 16,
+      "rank": 17,
       "domain": "imgmov.com",
       "name": "imgmov",
       "tested_url": "https://imgmov.com/zh/resize-image-for-ai-video",
