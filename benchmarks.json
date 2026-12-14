@@ -3,8 +3,8 @@
   "generated_at": "2026-12-14",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 413,
-  "total_benchmarks": 730,
+  "total_platforms": 414,
+  "total_benchmarks": 732,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -16139,6 +16139,41 @@
     {
       "category": "audio-transcription",
       "rank": 8,
+      "domain": "transcribenest.com",
+      "name": "TranscribeNest",
+      "tested_url": "https://transcribenest.com/",
+      "tested_at": "2026-12-14",
+      "anchor_id": "anchor_transcribe_v1",
+      "total_score": 80,
+      "honesty_score": 91,
+      "capability_score": 75.3,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Native 784 B .SRT subtitle file (9 millisecond-timestamped cues, 64 words), alongside guest TXT, timestamped TXT, DOCX, VTT, and JSON exports",
+      "server_speed_s": 8.16,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/audio-transcription/transcribenest.com/",
+      "panorama_url": "https://realtest.org/tools/transcribenest.com/",
+      "badge_svg_url": "https://realtest.org/badges/audio-transcription/transcribenest.com.svg"
+    },
+    {
+      "category": "audio-transcription",
+      "rank": 9,
       "domain": "voicemaker.in",
       "name": "Voicemaker",
       "tested_url": "https://voicemaker.in/speech-to-text",
@@ -16173,7 +16208,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 9,
+      "rank": 10,
       "domain": "clipscript.app",
       "name": "ClipScript",
       "tested_url": "https://clipscript.app/audio-to-text",
@@ -16208,7 +16243,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 10,
+      "rank": 11,
       "domain": "transtotext.com",
       "name": "TransToText",
       "tested_url": "https://transtotext.com/",
@@ -16243,7 +16278,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 11,
+      "rank": 12,
       "domain": "notta.ai",
       "name": "Notta",
       "tested_url": "https://www.notta.ai/en/tools/audio-to-text-converter",
@@ -16278,7 +16313,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 12,
+      "rank": 13,
       "domain": "whisper-ai.app",
       "name": "Whisper AI",
       "tested_url": "https://whisper-ai.app/speech-to-text",
@@ -16313,7 +16348,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 13,
+      "rank": 14,
       "domain": "cocuyo.ai",
       "name": "Cocuyo",
       "tested_url": "https://cocuyo.ai/en/tools/transcribe-audio-to-text/",
@@ -16348,7 +16383,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 14,
+      "rank": 15,
       "domain": "soundtools.app",
       "name": "Sound Tools",
       "tested_url": "https://soundtools.app/speech-to-text/",
@@ -16383,7 +16418,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 15,
+      "rank": 16,
       "domain": "descript.com",
       "name": "Descript",
       "tested_url": "https://www.descript.com/transcription",
@@ -16418,7 +16453,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 16,
+      "rank": 17,
       "domain": "moises.ai",
       "name": "Moises (AI Audio Transcription)",
       "tested_url": "https://moises.ai/features/ai-audio-transcription/",
@@ -16453,7 +16488,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 17,
+      "rank": 18,
       "domain": "audioconvert.app",
       "name": "Audio Convert",
       "tested_url": "https://audioconvert.app/speech-to-text",
@@ -16488,7 +16523,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 18,
+      "rank": 19,
       "domain": "turboscribe.ai",
       "name": "TurboScribe",
       "tested_url": "https://turboscribe.ai/dashboard",
@@ -16523,7 +16558,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 19,
+      "rank": 20,
       "domain": "vidbreak.com",
       "name": "VidBreak",
       "tested_url": "https://vidbreak.com/video-to-text",
@@ -16558,7 +16593,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 20,
+      "rank": 21,
       "domain": "cleanvoice.ai",
       "name": "Cleanvoice AI",
       "tested_url": "https://app.cleanvoice.ai/beta",
@@ -16593,7 +16628,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 21,
+      "rank": 22,
       "domain": "voysum.com",
       "name": "Voysum",
       "tested_url": "https://voysum.com/audio-to-text",
@@ -16628,7 +16663,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 22,
+      "rank": 23,
       "domain": "youtubetranscriptgenerator.org",
       "name": "Transparrot Transcript (YouTube Transcript Generator)",
       "tested_url": "https://youtubetranscriptgenerator.org/transcript-generator",
@@ -16663,7 +16698,7 @@
     },
     {
       "category": "audio-transcription",
-      "rank": 23,
+      "rank": 24,
       "domain": "sonix.ai",
       "name": "Sonix",
       "tested_url": "https://sonix.ai/features/automated-transcription",
@@ -24014,6 +24049,41 @@
     {
       "category": "audio-extractor",
       "rank": 1,
+      "domain": "transcribenest.com",
+      "name": "TranscribeNest",
+      "tested_url": "https://transcribenest.com/video-to-mp3",
+      "tested_at": "2026-12-14",
+      "anchor_id": "anchor_audioextract_v1",
+      "total_score": 97.6,
+      "honesty_score": 92,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "44,100 Hz · 2ch · 324 kbps MP3 (237.9 KB, 6.01s; selectable 128/192/320 kbps)",
+      "server_speed_s": 0.43,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/audio-extractor/transcribenest.com/",
+      "panorama_url": "https://realtest.org/tools/transcribenest.com/",
+      "badge_svg_url": "https://realtest.org/badges/audio-extractor/transcribenest.com.svg"
+    },
+    {
+      "category": "audio-extractor",
+      "rank": 2,
       "domain": "cocuyo.ai",
       "name": "Cocuyo",
       "tested_url": "https://cocuyo.ai/en/tools/extract-audio-from-video/",
@@ -24048,7 +24118,7 @@
     },
     {
       "category": "audio-extractor",
-      "rank": 2,
+      "rank": 3,
       "domain": "audiotranscriber.org",
       "name": "Audio Transcriber",
       "tested_url": "https://audiotranscriber.org/video-to-mp3",
@@ -24083,7 +24153,7 @@
     },
     {
       "category": "audio-extractor",
-      "rank": 3,
+      "rank": 4,
       "domain": "restream.io",
       "name": "Restream",
       "tested_url": "https://restream.io/tools/audio-extractor",
@@ -24118,7 +24188,7 @@
     },
     {
       "category": "audio-extractor",
-      "rank": 4,
+      "rank": 5,
       "domain": "whisperwebfree.com",
       "name": "Whisper Web",
       "tested_url": "https://whisperwebfree.com/mp4-to-mp3",
@@ -24153,7 +24223,7 @@
     },
     {
       "category": "audio-extractor",
-      "rank": 5,
+      "rank": 6,
       "domain": "removebackgroundmusic.com",
       "name": "RemoveBackgroundMusic",
       "tested_url": "https://removebackgroundmusic.com/extract-audio-from-video",
@@ -24188,7 +24258,7 @@
     },
     {
       "category": "audio-extractor",
-      "rank": 6,
+      "rank": 7,
       "domain": "ai-video-download.com",
       "name": "AI Video Download",
       "tested_url": "https://ai-video-download.com/",
@@ -24223,7 +24293,7 @@
     },
     {
       "category": "audio-extractor",
-      "rank": 7,
+      "rank": 8,
       "domain": "reclip.io",
       "name": "Reclip",
       "tested_url": "https://www.reclip.io/tools/mp4-to-mp3",
