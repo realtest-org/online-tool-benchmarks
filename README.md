@@ -45,7 +45,7 @@ configs:
 [![Live Dataset CSV](https://img.shields.io/badge/Live_CSV-realtest.org%2Fapi%2Fbenchmarks.csv-08695d)](https://realtest.org/api/benchmarks.csv)
 [![Ground-Truth Fixtures](https://img.shields.io/badge/Fixtures_%26_Inspector-realtest.org%2Fbenchmark-38bdf8)](https://realtest.org/benchmark/)
 
-**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **414 online utility and AI tool platforms** (within **621 verified product profiles**) across **60 scored active task categories** (**63 registered capability protocols**), comprising **732 released native-artifact benchmark assessments** (snapshot generated `2026-12-14`).
+**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **415 online utility and AI tool platforms** (within **622 verified product profiles**) across **60 scored active task categories** (**63 registered capability protocols**), comprising **733 released native-artifact benchmark assessments** (snapshot generated `2026-12-14`).
 
 Unlike subjective review directories or synthetic API leaderboards, every released record in RealTest is executed on a physical **Mac Mini + Chromium (Ego) browser** from an **ordinary anonymous user perspective** using versioned Ground-Truth master fixtures (`anchor_*_v1`), deterministic Python/OpenXML/DSP file inspectors, network-observed server wait timings, and SHA-256 verified evidence chains.
 
@@ -61,7 +61,7 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 
 ## What's New in `v2026.12` (`2026-12-14` Snapshot)
 
-- **732 Released Native-Artifact Assessments** across **414 benchmarked domains**, **621 verified product profiles**, and **60 scored task categories** (out of **63 active capability protocols**).
+- **733 Released Native-Artifact Assessments** across **415 benchmarked domains**, **622 verified product profiles**, and **60 scored task categories** (out of **63 active capability protocols**).
 - **Latest Verified Native-Artifact Benchmarks**:
   - `audio-extractor` — [`transcribenest.com`](https://realtest.org/reviews/audio-extractor/transcribenest.com/) (**98/100** (`97.6`), tested `2026-12-14`, guest-usable & watermark-free)
   - `remove-exif-data` — [`bytescrub.com`](https://realtest.org/reviews/remove-exif-data/bytescrub.com/) (**97/100** (`97.3`), tested `2026-12-14`, guest-usable & watermark-free)
@@ -70,7 +70,7 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
   - `glb-model-viewer` — [`meshsprout.com`](https://realtest.org/reviews/glb-model-viewer/meshsprout.com/) (**86/100** (`86.4`), tested `2026-12-14`, guest-usable & watermark-free)
   - `audio-transcription` — [`transcribenest.com`](https://realtest.org/reviews/audio-transcription/transcribenest.com/) (**80/100** (`80`), tested `2026-12-14`, guest-usable & watermark-free)
   - `image-compressor` — [`resizebatch.com`](https://realtest.org/reviews/image-compressor/resizebatch.com/) (**69/100** (`69.1`), tested `2026-12-14`, guest-usable & watermark-free)
-  - `ai-room-redesign` — [`aiarchgenerator.com`](https://realtest.org/reviews/ai-room-redesign/aiarchgenerator.com/) (**41/100** (`41`), tested `2026-12-14`, guest-usable)
+  - `background-remover` — [`bgproof.com`](https://realtest.org/reviews/background-remover/bgproof.com/) (**60/100** (`60.2`), tested `2026-12-14`, guest-usable & watermark-free)
 
 ---
 
@@ -89,11 +89,11 @@ Full scoring contracts and scope disclaimers: **[https://realtest.org/methodolog
 
 | Resource | Format | URL | Description |
 | --- | --- | --- | --- |
-| **Open Benchmark Dataset** | JSON (Schema v3.0) | [`https://realtest.org/api/benchmarks.json`](https://realtest.org/api/benchmarks.json) | All 732 released benchmark records across 414 domains with nested deterministic quality metrics & SVG badge URLs |
-| **Tabular Benchmark Dataset** | CSV (UTF-8, 22 cols) | [`https://realtest.org/api/benchmarks.csv`](https://realtest.org/api/benchmarks.csv) | Flat 732-row table ready for `pandas`, `polars`, R, or HuggingFace `datasets` |
+| **Open Benchmark Dataset** | JSON (Schema v3.0) | [`https://realtest.org/api/benchmarks.json`](https://realtest.org/api/benchmarks.json) | All 733 released benchmark records across 415 domains with nested deterministic quality metrics & SVG badge URLs |
+| **Tabular Benchmark Dataset** | CSV (UTF-8, 22 cols) | [`https://realtest.org/api/benchmarks.csv`](https://realtest.org/api/benchmarks.csv) | Flat 733-row table ready for `pandas`, `polars`, R, or HuggingFace `datasets` |
 | **Bilingual Facts Catalogue** | JSON (EN / ZH) | [`https://realtest.org/api/catalog.json`](https://realtest.org/api/catalog.json) | Seven-aspect editorial assessments, structured pricing plans, and SHA-256 asset paths |
 | **Extension Decision Index** | JSON (EN / ZH) | [`https://realtest.org/api/extension-index.json`](https://realtest.org/api/extension-index.json) | Lightweight read-only index powering the Manifest V3 SERP & toolbar decision assistant |
-| **LLM Exhaustive Corpus** | Markdown | [`https://realtest.org/llms-full.txt`](https://realtest.org/llms-full.txt) | Complete Markdown comparison tables across all 60 scored categories & 621 verified product profiles |
+| **LLM Exhaustive Corpus** | Markdown | [`https://realtest.org/llms-full.txt`](https://realtest.org/llms-full.txt) | Complete Markdown comparison tables across all 60 scored categories & 622 verified product profiles |
 | **Fixtures & Local Inspector** | WebAssembly / Canvas | [`https://realtest.org/benchmark/`](https://realtest.org/benchmark/) | Download Ground-Truth master inputs (`/pantry/anchor_*`) or inspect exported files 100% locally |
 
 ---
@@ -104,7 +104,7 @@ Explore all 60 scored categories at **[https://realtest.org/tasks/](https://real
 
 | # | Category ID | Task Benchmark Hub | Released Reports | No-Login & Watermark-Free | Canonical Fixture ID | Ground-Truth Master & Inspector Deep Links |
 | --- | --- | --- | :---: | :---: | --- | --- |
-| 1 | `background-remover` | [Background removal](https://realtest.org/tasks/background-remover/) | **76** | 54 | `anchor_bgremove_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [2048px Input](https://realtest.org/pantry/anchor_bgremove_v1_image.png) · [Alpha GT](https://realtest.org/pantry/anchor_bgremove_v1_alpha_gt.png) |
+| 1 | `background-remover` | [Background removal](https://realtest.org/tasks/background-remover/) | **77** | 55 | `anchor_bgremove_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [2048px Input](https://realtest.org/pantry/anchor_bgremove_v1_image.png) · [Alpha GT](https://realtest.org/pantry/anchor_bgremove_v1_alpha_gt.png) |
 | 2 | `image-generator` | [Image generation](https://realtest.org/tasks/image-generator/) | **59** | 11 | `anchor_t2i_v1` | [5-Constraint Prompt](https://realtest.org/benchmark/#copyT2iPromptBtn) · [Reference Crop](https://realtest.org/pantry/gt_crops/t2i_green.png) |
 | 3 | `image-compressor` | [Image compression](https://realtest.org/tasks/image-compressor/) | **57** | 50 | `anchor_compress_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [4.14 MB PNG Master](https://realtest.org/pantry/anchor_compress_v1_image.png) |
 | 4 | `image-upscaler` | [Image upscaling](https://realtest.org/tasks/image-upscaler/) | **47** | 24 | `anchor_upscale_v1` | [Inspector](https://realtest.org/benchmark/#live-scorer) · [512px Input](https://realtest.org/pantry/anchor_upscale_v1_image.png) · [2048px GT](https://realtest.org/pantry/anchor_upscale_v1_gt_2048.png) |
@@ -119,7 +119,7 @@ Explore all 60 scored categories at **[https://realtest.org/tasks/](https://real
 
 ---
 
-## Schema & Field Reference (732 Released Benchmark Records)
+## Schema & Field Reference (733 Released Benchmark Records)
 
 Each entry in `benchmarks.json` (`benchmarks[]`) and row in `benchmarks.csv` describes **one verified `(category, domain)` benchmark assessment**:
 
@@ -212,6 +212,6 @@ When citing or redistributing records from this dataset, please preserve **the s
   doi          = {10.5281/zenodo.24921159},
   url          = {https://doi.org/10.5281/zenodo.24921159},
   howpublished = {\url{https://realtest.org/data/}},
-  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-14), 732 native-artifact assessments across 414 platforms and 60 scored categories. Concept DOI: 10.5281/zenodo.24921159; v2026.12.07 DOI: 10.5281/zenodo.24921160. Licensed under CC-BY-4.0.}
+  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-14), 733 native-artifact assessments across 415 platforms and 60 scored categories. Concept DOI: 10.5281/zenodo.24921159; v2026.12.07 DOI: 10.5281/zenodo.24921160. Licensed under CC-BY-4.0.}
 }
 ```

@@ -3,8 +3,8 @@
   "generated_at": "2026-12-14",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 414,
-  "total_benchmarks": 732,
+  "total_platforms": 415,
+  "total_benchmarks": 733,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -2384,6 +2384,41 @@
     {
       "category": "background-remover",
       "rank": 67,
+      "domain": "bgproof.com",
+      "name": "BGProof",
+      "tested_url": "https://bgproof.com/",
+      "tested_at": "2026-12-14",
+      "anchor_id": "anchor_bgremove_v1",
+      "total_score": 60.2,
+      "honesty_score": 98,
+      "capability_score": 44,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2,048×2,048 true-Alpha RGBA PNG (4.18 MB, watermark-free, 100% pixel retention; 4,096px desktop / 1,024px mobile cap)",
+      "server_speed_s": 4.74,
+      "metrics": {
+        "mad_band": 0.458,
+        "sad_k": 1050.443,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/background-remover/bgproof.com/",
+      "panorama_url": "https://realtest.org/tools/bgproof.com/",
+      "badge_svg_url": "https://realtest.org/badges/background-remover/bgproof.com.svg"
+    },
+    {
+      "category": "background-remover",
+      "rank": 68,
       "domain": "erase.bg",
       "name": "Erase.bg",
       "tested_url": "https://www.erase.bg/",
@@ -2418,7 +2453,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 68,
+      "rank": 69,
       "domain": "inpixio.com",
       "name": "inPixio Remove Background",
       "tested_url": "https://www.inpixio.com/remove-background/",
@@ -2453,7 +2488,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 69,
+      "rank": 70,
       "domain": "tools.alinkgram.com",
       "name": "ALink Tools",
       "tested_url": "https://tools.alinkgram.com/remove-background/",
@@ -2488,7 +2523,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 70,
+      "rank": 71,
       "domain": "tidykit.io",
       "name": "Tidykit",
       "tested_url": "https://tidykit.io/zh/remove-background",
@@ -2523,7 +2558,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 71,
+      "rank": 72,
       "domain": "readystudio.co",
       "name": "Ready Studio",
       "tested_url": "https://www.readystudio.co/everyday/luxury-product-background-remover",
@@ -2558,7 +2593,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 72,
+      "rank": 73,
       "domain": "pfpmaker.com",
       "name": "PFPMaker",
       "tested_url": "https://ai.pfpmaker.com/pfpmaker-editor/remove-background",
@@ -2593,7 +2628,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 73,
+      "rank": 74,
       "domain": "upscalepics.com",
       "name": "Upscalepics (Background Remover)",
       "tested_url": "https://upscalepics.com/editor?product=BackGroundRemover",
@@ -2628,7 +2663,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 74,
+      "rank": 75,
       "domain": "socialecho.net",
       "name": "SocialEcho (Background Remover)",
       "tested_url": "https://www.socialecho.net/free-tools/background-remover/",
@@ -2663,7 +2698,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 75,
+      "rank": 76,
       "domain": "photoaid.com",
       "name": "PhotoAiD",
       "tested_url": "https://photoaid.com/en/tools/remove-background",
@@ -2698,7 +2733,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 76,
+      "rank": 77,
       "domain": "simplified.com",
       "name": "Simplified",
       "tested_url": "https://simplified.com/ai-photo-editor",
