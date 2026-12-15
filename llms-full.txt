@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-14, RealTest indexes **622 verified product profiles**, **60 active task categories**, and **733 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-14, RealTest indexes **624 verified product profiles**, **60 active task categories**, and **733 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -75,7 +75,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 733 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 60 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (622 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (60 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (624 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (60 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -84,7 +84,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 733 released reports and 622 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 733 released reports and 624 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -92,7 +92,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (733 Released Assessments Across 60 Categories & 622 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (733 Released Assessments Across 60 Categories & 624 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 77 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1067,7 +1067,7 @@
 | #2 | pixvael.com | `pixvael.com` | **88** (88.1) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.34s` | 2026-12-10 | Pixvael stands out with 100% free transparency (35/35), zero-friction no-login UX (30/30), zero-upload browser-local privacy (14/15), versatile 1px/Full/2× lossless nearest-neighbor PNG exports (20/20), and 0.34s local rendering (15/15), delivering authentic 16-color PICO-8 quantization with Floyd-Steinberg dithering and 100% tile crispness (51/65 quality). Its main limitations are a compact three-preset palette menu (Full color, PICO-8, Game Boy without custom palette import), undisclosed corporate entity (14/20 provenance), and default GA4 analytics. | [Profile](https://realtest.org/tools/pixvael.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/pixvael.com/) |
 | #3 | asciiwave.com | `asciiwave.com` | **81** (81.2) | — / — | Yes | Yes | 768 × 768 · PNG | `0.02s` | 2026-12-09 | Asciiwave excels on free transparency (35/35), clean no-login UX (29/30), lossless unwatermarked PNG specs (20/20), and instant browser-local rendering (0.02s, 15/15) with zero uploads. Its main limitation for sprite-style pixel art is that Pixel mode averages continuous per-cell colors (497 effective colors) and draws fixed 1px dark gridlines between cells (50.0% crispness) without a discrete palette-quantization toggle, holding quality to 42/65 alongside undisclosed corporate entity and default GA4 telemetry. | [Profile](https://realtest.org/tools/asciiwave.com/#feature-pixel-art-converter) · [Report](https://realtest.org/reviews/pixel-art-converter/asciiwave.com/) |
 
-## Table 61: Product Profiles & Verified Pricing Index (622 Products, No Cross-Task Average)
+## Table 61: Product Profiles & Verified Pricing Index (624 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1413,6 +1413,7 @@
 | MyOnlineImages | `myonlineimages.top` | Completely free | 3 | image-compressor (88/100), image-resizer (93/100), image-to-pdf (98/100) | [myonlineimages.top](https://realtest.org/tools/myonlineimages.top/) |
 | MyStyleLens | `mystylelens.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [mystylelens.com](https://realtest.org/tools/mystylelens.com/) |
 | NanoAPI | `nanoapi.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [nanoapi.ai](https://realtest.org/tools/nanoapi.ai/) |
+| Nano Banana Pro | `nanobananai.pro` | Hybrid subscriptions & one-time credit packs (homepage claims Free Trial Available, but /pricing omits any free tier or trial credit count) | 0 | Pricing & capability edges indexed | [nanobananai.pro](https://realtest.org/tools/nanobananai.pro/) |
 | Nanonets | `nanonets.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [nanonets.com](https://realtest.org/tools/nanonets.com/) |
 | NaturalReader | `naturalreaders.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [naturalreaders.com](https://realtest.org/tools/naturalreaders.com/) |
 | Netus AI | `netus.ai` | Free tier + subscription | 3 | ai-paraphraser (83/100), ai-detector (47/100), ai-summarizer (68/100) | [netus.ai](https://realtest.org/tools/netus.ai/) |
@@ -1474,6 +1475,7 @@
 | PetPicto | `petpicto.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [petpicto.com](https://realtest.org/tools/petpicto.com/) |
 | PFPMaker | `pfpmaker.com` | Subscription + credits | 1 | background-remover (56/100) | [pfpmaker.com](https://realtest.org/tools/pfpmaker.com/) |
 | PhotoAiD | `photoaid.com` | Completely free | 2 | background-remover (48/100), photo-colorizer (64/100) | [photoaid.com](https://realtest.org/tools/photoaid.com/) |
+| Photo to Art | `photointoart.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [photointoart.com](https://realtest.org/tools/photointoart.com/) |
 | Photopea | `photopea.com` | Free tier + subscription | 3 | background-remover (93/100), image-compressor (94/100), image-vectorizer (99/100) | [photopea.com](https://realtest.org/tools/photopea.com/) |
 | Photoroom | `photoroom.com` | Free tier + subscription | 5 | background-remover (86/100), image-generator (86/100), object-remover (88/100), image-upscaler (87/100), ai-product-background (81/100) | [photoroom.com](https://realtest.org/tools/photoroom.com/) |
 | PhotoScissors | `photoscissors.com` | Free tier + credits | 1 | background-remover (85/100) | [photoscissors.com](https://realtest.org/tools/photoscissors.com/) |

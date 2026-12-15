@@ -68,7 +68,8 @@
     "pdf-editor",
     "ai-outfit-changer",
     "video-watermark-remover",
-    "pixel-art-converter"
+    "pixel-art-converter",
+    "unicode-text-styler"
   ],
   "benchmarks": [
     {
