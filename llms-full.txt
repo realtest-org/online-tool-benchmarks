@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-16, RealTest indexes **637 verified product profiles**, **61 active task categories**, and **740 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-16, RealTest indexes **640 verified product profiles**, **61 active task categories**, and **741 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -32,7 +32,7 @@
 - [AI video & audio dubbing](https://realtest.org/tasks/ai-dubbing/): Compare cross-lingual video dubbing fidelity, speech synthesis naturalness, temporal alignment, duration retention and free export watermark gates (3 released, 0 no-login & watermark-free; top: maestra.ai (96/100), dubbingnow.com (94/100), kapwing.com (94/100))
 - [Subtitle generator](https://realtest.org/tasks/subtitle-generator/): Compare video subtitle generation alignment accuracy, word error rate (WER), timestamp overlap, SRT/VTT formatting and free export limits (10 released, 2 no-login & watermark-free; top: clipscript.app (84/100), happyscribe.com (84/100), clideo.com (79/100))
 - [Audio & text translation](https://realtest.org/tasks/audio-translation/): Compare cross-lingual speech and text translation accuracy, keyword recall, format validity and free tier limits (1 released, 0 no-login & watermark-free; top: clideo.com (80/100))
-- [Music stem splitter](https://realtest.org/tasks/audio-stem-splitter/): Compare music stem separation quality, stem isolation fidelity, acoustic quality and free export limits (7 released, 2 no-login & watermark-free; top: vocalremover.me (97/100), voice.ai (97/100), mvsep.com (94/100))
+- [Music stem splitter](https://realtest.org/tasks/audio-stem-splitter/): Compare music stem separation quality, stem isolation fidelity, acoustic quality and free export limits (8 released, 2 no-login & watermark-free; top: vocalremover.me (97/100), voice.ai (97/100), mvsep.com (94/100))
 - [AI image to video](https://realtest.org/tasks/image-to-video/): Compare AI image-to-video dynamic generation quality, temporal motion smoothness, resolution retention, duration and free watermark gates (7 released, 0 no-login & watermark-free; top: mage.space (90/100), stivio.ai (86/100), poseloop.app (85/100))
 - [Audio pitch & tempo changer](https://realtest.org/tasks/audio-pitch-tempo/): Compare audio pitch shift and tempo scaling quality, tonal fidelity, duration ratio accuracy and free export tier limits (11 released, 9 no-login & watermark-free; top: vocalremoveronline.com (98/100), peelmix.com (98/100), soundtools.app (98/100))
 - [Translate PDF Document](https://realtest.org/tasks/doc-translator/): Compare multilingual PDF document translation fidelity, table layout retention, multi-page continuity and free tier limits (6 released, 1 no-login & watermark-free; top: slidespeak.co (90/100), matecat.com (86/100), immersivetranslate.com (85/100))
@@ -73,10 +73,10 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 740 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 61 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 741 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 61 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (637 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (61 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (640 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (61 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -85,7 +85,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 740 released reports and 637 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 741 released reports and 640 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -93,7 +93,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (740 Released Assessments Across 61 Categories & 637 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (741 Released Assessments Across 61 Categories & 640 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 77 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -777,7 +777,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | clideo.com | `clideo.com` | **80** (80.3) | — / — | No | No/Gated | SRT · Output attached | `4.1s` | 2026-11-12 | Clideo completed cloud speech recognition and Spanish translation in 4.10s on the 10s benchmark audio, allowing free accounts to directly export standard compliant .SRT subtitle files with 60.0% keyword recall. | [Profile](https://realtest.org/tools/clideo.com/#feature-audio-translation) · [Report](https://realtest.org/reviews/audio-translation/clideo.com/) |
 
-## Table 24: Music stem splitter (`audio-stem-splitter` · Fixture `anchor_stem_v1` · 7 Tools)
+## Table 24: Music stem splitter (`audio-stem-splitter` · Fixture `anchor_stem_v1` · 8 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | vocalremover.me | `vocalremover.me` | **97** (97.1) | — / — | Yes | Yes | WAV · Output attached | `20.11s` | 2026-11-15 | Stemivo (vocalremover.me) is a browser-based, client-side WebAI audio stem isolation utility. In our standard mixed-music benchmark (mixed_track.mp3, 15.0s), it demonstrated outstanding performance: requiring no login or payment, it downloads a lightweight ~13 MB model on first use and completes local neural inference on-device in 20.11 seconds with zero audio bytes uploaded to remote servers. It cleanly isolated vocal and instrumental stems, exporting a native 48000 Hz 16-bit lossless WAV deliverable (2.8 MB) with excellent acoustic clarity and zero advertising interruptions. | [Profile](https://realtest.org/tools/vocalremover.me/#feature-audio-stem-splitter) · [Report](https://realtest.org/reviews/audio-stem-splitter/vocalremover.me/) |
@@ -787,6 +787,7 @@
 | #5 | voicemaker.in | `voicemaker.in` | **93** (92.8) | — / — | Yes | No/Gated | WAV · Output attached | `36.24s` | 2026-11-22 | Works directly in guest mode without sign-in to separate vocals and accompaniment, exporting uncompressed 44.1kHz 16-bit PCM WAV stems for free in 36.24s server wait with no watermarks or truncation; free sign-in further unlocks 3 daily 6-stem jobs. | [Profile](https://realtest.org/tools/voicemaker.in/#feature-audio-stem-splitter) · [Report](https://realtest.org/reviews/audio-stem-splitter/voicemaker.in/) |
 | #6 | soundtools.app | `soundtools.app` | **92** (91.5) | — / — | Yes | Yes | WAV · Output attached | `106.32s` | 2026-11-20 | Sound Tools (soundtools.app) scored 91.5/100 overall (Honesty 92.5, Capability 91) in our 2026-11-20 audio-stem-splitter benchmark across all seven aspects: (1) Pricing is 100% free without login or watermarks up to 10 min / 100 MB; (2) Interaction upfront discloses the 166 MB first-run model and provides a 4-stem mixer, though Download all as ZIP timed out at 60s requiring 4 individual WAV clicks; (3) Provenance credits independent developer zf with support@soundtools.app; (4) Privacy is verified via CDP with zero audio uploads; (5) Separation cleanly outputs all 4 stems (Drums, Bass, Other, Vocals) preserving exact 15.0s length; (6) Deliverable specs provide uncompressed 16-bit 44.1kHz stereo PCM WAVs (2.58 MB per stem); (7) Client-side processing took 106.32s including initial model download and inference, slower than cloud GPUs. | [Profile](https://realtest.org/tools/soundtools.app/#feature-audio-stem-splitter) · [Report](https://realtest.org/reviews/audio-stem-splitter/soundtools.app/) |
 | #7 | moises.ai | `moises.ai` | **91** (91.4) | — / — | No | No/Gated | ZIP · Output attached | `29.14s` | 2026-11-17 | Moises Play separates the benchmark track into 4 clean stems in 29.14s and exports a watermark-free 44.1kHz stereo MP3 ZIP for free (Capability 95/100, Transparency 83/100), gated only by login, the 5-track monthly cap, and post-login checkout pricing (2026-11-17). | [Profile](https://realtest.org/tools/moises.ai/#feature-audio-stem-splitter) · [Report](https://realtest.org/reviews/audio-stem-splitter/moises.ai/) |
+| #8 | sfxscene.com | `sfxscene.com` | **85** (85) | — / — | No | No/Gated | WAV · Output attached | `46.47s` | 2026-12-16 | SFXScene delivers strong three-way separation (Dialogue, Sound effects, Music) and lossless 44.1 kHz 16-bit WAV downloads for just 1 of its 3 free starter credits, with transparent upfront credit holds and zero ads; trade-offs include mandatory Auth0 sign-in, a slow 46.47s async cloud turnaround, undisclosed operator/privacy policy pages, and paid top-ups not yet open. | [Profile](https://realtest.org/tools/sfxscene.com/#feature-audio-stem-splitter) · [Report](https://realtest.org/reviews/audio-stem-splitter/sfxscene.com/) |
 
 ## Table 25: AI image to video (`image-to-video` · Fixture `anchor_img2video_v1` · 7 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1079,7 +1080,7 @@
 | #1 | cursivify.com | `cursivify.com` | **96** (95.9) | — / — | Yes | Yes | TXT · Output attached | `0.02s` | 2026-12-15 | Cursivify (cursivify.com) is an exceptionally clean, ad-free browser-local Unicode text styler: 100% free without login, completing locally in 0.02s with a 10,000-character limit and instant per-style PNG export, while accurately mapping 100% of all 17 historic Mathematical Script Letterlike hole-trap letters (zero tofu blocks, 100% NFKD roundtrip, zero promo injection). Minor caveats are an undisclosed corporate entity, personal-use-only Terms, and Microsoft Clarity loading prior to cookie consent. | [Profile](https://realtest.org/tools/cursivify.com/#feature-unicode-text-styler) · [Report](https://realtest.org/reviews/unicode-text-styler/cursivify.com/) |
 | #2 | conversordeletrasbonitas.org | `conversordeletrasbonitas.org` | **92** (92.3) | — / — | Yes | Yes | TXT · Output attached | `0.03s` | 2026-12-15 | LetrasPro (conversordeletrasbonitas.org) delivers strong core Unicode styling: 100% free without login, generating 259 compatibility-labeled styles locally in 0.03s with zero backend uploads, and its SANS ITALIC copy output achieved 100% letter & hole-letter coverage, 100% NFKD round-trip fidelity, zero invalid codepoints, and zero promo injection. Main trade-offs are intrusive Google AdSense anchor/sidebar ads with ad tracking cookies and an undisclosed corporate legal entity. | [Profile](https://realtest.org/tools/conversordeletrasbonitas.org/#feature-unicode-text-styler) · [Report](https://realtest.org/reviews/unicode-text-styler/conversordeletrasbonitas.org/) |
 
-## Table 62: Product Profiles & Verified Pricing Index (637 Products, No Cross-Task Average)
+## Table 62: Product Profiles & Verified Pricing Index (640 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1575,6 +1576,7 @@
 | SeedAudio | `seedaudio.now` | Subscription + credits | 1 | text-to-speech (59/100) | [seedaudio.now](https://realtest.org/tools/seedaudio.now/) |
 | Sejda | `sejda.com` | Subscription + credits | 5 | pdf-editor (95/100), pdf-ocr (95/100), pdf-merge-split (97/100), pdf-compress (95/100), pdf-to-word (74/100) | [sejda.com](https://realtest.org/tools/sejda.com/) |
 | SeparateVocals | `separatevocals.com` | Free browser-local Standard mode (up to 5 min, no sign-up, zero-upload 16-bit WAV) + Enhanced HD cloud stems (2 free min on sign-up; Weekly US$4.90/wk, Monthly US$14.99/mo, or non-expiring Pay As You Go from US$4.90/60 min) | 1 | voice-isolator (96/100) | [separatevocals.com](https://realtest.org/tools/separatevocals.com/) |
+| SFXScene | `sfxscene.com` | Subscription + credits | 1 | audio-stem-splitter (85/100) | [sfxscene.com](https://realtest.org/tools/sfxscene.com/) |
 | SharkFoto | `sharkfoto.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [sharkfoto.com](https://realtest.org/tools/sharkfoto.com/) |
 | Sheru Bhai Photo | `sherubhaiphoto.net` | Paid plans only | 0 | Pricing & capability edges indexed | [sherubhaiphoto.net](https://realtest.org/tools/sherubhaiphoto.net/) |
 | ShortPixel | `shortpixel.com` | Subscription + credits | 1 | image-compressor (86/100) | [shortpixel.com](https://realtest.org/tools/shortpixel.com/) |
@@ -1630,6 +1632,8 @@
 | TranscribeNest | `transcribenest.com` | Free tier (60 min/calendar month, 10 min/file, 3 files/day) + non-expiring pay-as-you-go ($1.99 single-file finish, $6/10h, $12/30h) + Pro subscription ($15/mo or $96/yr for 60h per rolling 30 days) | 2 | audio-transcription (80/100), audio-extractor (98/100) | [transcribenest.com](https://realtest.org/tools/transcribenest.com/) |
 | TransToText | `transtotext.com` | 3 free tasks/day without login (≤30 min); Pro $8/mo | 1 | audio-transcription (77/100) | [transtotext.com](https://realtest.org/tools/transtotext.com/) |
 | TRELLIS 2 | `trellis2.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [trellis2.com](https://realtest.org/tools/trellis2.com/) |
+| TrendSwap | `trendswap.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [trendswap.app](https://realtest.org/tools/trendswap.app/) |
+| TryBuzzcut | `trybuzzcut.com` | 1 free no-signup guard preview (standard res) + no-subscription never-expiring one-time credit packs ($2.99 / $6.99 / $14.99) | 0 | Pricing & capability edges indexed | [trybuzzcut.com](https://realtest.org/tools/trybuzzcut.com/) |
 | ttsMP3 | `ttsmp3.com` | Free tier + subscription | 1 | text-to-speech (90/100) | [ttsmp3.com](https://realtest.org/tools/ttsmp3.com/) |
 | TunedGift | `tunedgift.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [tunedgift.com](https://realtest.org/tools/tunedgift.com/) |
 | Tunenoodle | `tunenoodle.com` | Subscription + credits | 1 | audio-pitch-tempo (96/100) | [tunenoodle.com](https://realtest.org/tools/tunenoodle.com/) |
