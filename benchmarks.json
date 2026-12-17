@@ -3,8 +3,8 @@
   "generated_at": "2026-12-17",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 432,
-  "total_benchmarks": 753,
+  "total_platforms": 434,
+  "total_benchmarks": 755,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -7040,6 +7040,41 @@
     {
       "category": "image-upscaler",
       "rank": 21,
+      "domain": "pictohd.com",
+      "name": "PicToHD",
+      "tested_url": "https://pictohd.com/",
+      "tested_at": "2026-12-17",
+      "anchor_id": "anchor_upscale_v1",
+      "total_score": 86.7,
+      "honesty_score": 93,
+      "capability_score": 84,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2048x2048 unwatermarked lossless native PNG (4.0x free local upscale, 6.60 MiB)",
+      "server_speed_s": 22.96,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 27.18,
+        "ssim": 0.8892,
+        "edge_corr": 0.6615,
+        "hf_ratio": 0.5618,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-upscaler/pictohd.com/",
+      "panorama_url": "https://realtest.org/tools/pictohd.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-upscaler/pictohd.com.svg"
+    },
+    {
+      "category": "image-upscaler",
+      "rank": 22,
       "domain": "lightxeditor.com",
       "name": "LightX AI Image Upscaler",
       "tested_url": "https://www.lightxeditor.com/photo-editing/ai-image-upscaler/",
@@ -7074,7 +7109,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 22,
+      "rank": 23,
       "domain": "monipix.com",
       "name": "Monipix",
       "tested_url": "https://monipix.com/tools/image-upscaler",
@@ -7109,7 +7144,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 23,
+      "rank": 24,
       "domain": "myenhancer.com",
       "name": "MyEnhancer (Image Upscaler)",
       "tested_url": "https://myenhancer.com/image-upscaler",
@@ -7144,7 +7179,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 24,
+      "rank": 25,
       "domain": "imgupscaler.com",
       "name": "ImgUpscaler (AI Image Upscaler)",
       "tested_url": "https://imgupscaler.com/",
@@ -7179,7 +7214,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 25,
+      "rank": 26,
       "domain": "img2go.com",
       "name": "Img2Go Upscale Image",
       "tested_url": "https://www.img2go.com/upscale-image",
@@ -7214,7 +7249,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 26,
+      "rank": 27,
       "domain": "ai.nero.com",
       "name": "Nero AI Image Upscaler",
       "tested_url": "https://ai.nero.com/image-upscaler",
@@ -7249,7 +7284,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 27,
+      "rank": 28,
       "domain": "aiseesoft.com",
       "name": "Aiseesoft Free AI Image Upscaler Online",
       "tested_url": "https://www.aiseesoft.com/image-upscaler/",
@@ -7284,7 +7319,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 28,
+      "rank": 29,
       "domain": "picwish.com",
       "name": "PicWish (AI Photo Enhancer)",
       "tested_url": "https://picwish.com/photo-enhancer",
@@ -7319,7 +7354,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 29,
+      "rank": 30,
       "domain": "utilorca.com",
       "name": "Utilorca (Image Upscaler)",
       "tested_url": "https://utilorca.com/image-upscaler/",
@@ -7354,7 +7389,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 30,
+      "rank": 31,
       "domain": "depositphotos.com",
       "name": "Depositphotos (Free Image Upscaler)",
       "tested_url": "https://depositphotos.com/upscaler.html",
@@ -7389,7 +7424,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 31,
+      "rank": 32,
       "domain": "fotor.com",
       "name": "Fotor (AI Image Upscaler)",
       "tested_url": "https://www.fotor.com/image-upscaler/",
@@ -7424,7 +7459,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 32,
+      "rank": 33,
       "domain": "dewatermark.ai",
       "name": "DeWatermark Image Enhancer (AI Upscaler)",
       "tested_url": "https://dewatermark.ai/enhance",
@@ -7459,7 +7494,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 33,
+      "rank": 34,
       "domain": "upscalepics.com",
       "name": "Upscalepics (Image Upscaler)",
       "tested_url": "https://upscalepics.com/editor",
@@ -7494,7 +7529,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 34,
+      "rank": 35,
       "domain": "seaart.ai",
       "name": "SeaArt (AI Image Upscaler)",
       "tested_url": "https://www.seaart.ai/ai-tools/image-upscaler",
@@ -7529,7 +7564,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 35,
+      "rank": 36,
       "domain": "watermarkly.com",
       "name": "Watermarkly",
       "tested_url": "https://watermarkly.com/upscale-image/",
@@ -7564,7 +7599,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 36,
+      "rank": 37,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Image Upscaler",
       "tested_url": "https://www.media.io/ai/ai-tools/image-enhancer/image-upscaler",
@@ -7599,7 +7634,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 37,
+      "rank": 38,
       "domain": "leonardo.ai",
       "name": "Leonardo.Ai (Universal Upscaler · Pro Precise)",
       "tested_url": "https://app.leonardo.ai/universal-upscaler",
@@ -7634,7 +7669,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 38,
+      "rank": 39,
       "domain": "imagetoimageai.run",
       "name": "Image to Image AI",
       "tested_url": "https://imagetoimageai.run/ai-image-upscaler/",
@@ -7669,7 +7704,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 39,
+      "rank": 40,
       "domain": "snapedit.app",
       "name": "SnapEdit (AI Photo Enhancer)",
       "tested_url": "https://snapedit.app/enhance",
@@ -7704,7 +7739,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 40,
+      "rank": 41,
       "domain": "letsenhance.io",
       "name": "Let's Enhance (Prime 4x Upscaler)",
       "tested_url": "https://letsenhance.io/",
@@ -7739,7 +7774,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 41,
+      "rank": 42,
       "domain": "wxstack.cn",
       "name": "WXSTACK",
       "tested_url": "https://wxstack.cn/app/tools/ai-image-upscale",
@@ -7774,7 +7809,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 42,
+      "rank": 43,
       "domain": "krea.ai",
       "name": "Krea AI (Krea Enhance)",
       "tested_url": "https://www.krea.ai/apps/enhance",
@@ -7809,7 +7844,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 43,
+      "rank": 44,
       "domain": "aiease.ai",
       "name": "AI Ease",
       "tested_url": "https://www.aiease.ai/photo-enhancer/",
@@ -7844,7 +7879,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 44,
+      "rank": 45,
       "domain": "myedit.online",
       "name": "CyberLink MyEdit AI Image Upscaler",
       "tested_url": "https://myedit.online/en/photo-editor/image-upscaler",
@@ -7879,7 +7914,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 45,
+      "rank": 46,
       "domain": "icons8.com",
       "name": "Icons8 Smart Upscaler",
       "tested_url": "https://icons8.com/upscaler",
@@ -7914,7 +7949,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 46,
+      "rank": 47,
       "domain": "neural.love",
       "name": "neural.love",
       "tested_url": "https://neural.love/images",
@@ -7949,7 +7984,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 47,
+      "rank": 48,
       "domain": "fabbo.ai",
       "name": "Fabbo",
       "tested_url": "https://fabbo.ai/ai-image-upscaler",
@@ -19920,6 +19955,41 @@
     {
       "category": "image-vectorizer",
       "rank": 5,
+      "domain": "visualformat.tools",
+      "name": "VisualFormat",
+      "tested_url": "https://visualformat.tools/jpg-to-svg",
+      "tested_at": "2026-12-17",
+      "anchor_id": "anchor_vectorize_v1",
+      "total_score": 97.2,
+      "honesty_score": 93,
+      "capability_score": 99,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "800x800 pure editable SVG (328.6 KB, 2,037 vector paths)",
+      "server_speed_s": 0.33,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-vectorizer/visualformat.tools/",
+      "panorama_url": "https://realtest.org/tools/visualformat.tools/",
+      "badge_svg_url": "https://realtest.org/badges/image-vectorizer/visualformat.tools.svg"
+    },
+    {
+      "category": "image-vectorizer",
+      "rank": 6,
       "domain": "yix.ai",
       "name": "YIX",
       "tested_url": "https://yix.ai/chatgpt-image-to-svg",
@@ -19954,7 +20024,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 6,
+      "rank": 7,
       "domain": "aifontgenerator.net",
       "name": "AIFontGen",
       "tested_url": "https://aifontgenerator.net/tools/image-to-svg",
@@ -19989,7 +20059,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 7,
+      "rank": 8,
       "domain": "visioncortex.org",
       "name": "VisionCortex VTracer",
       "tested_url": "https://www.visioncortex.org/vtracer/",
@@ -20024,7 +20094,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 8,
+      "rank": 9,
       "domain": "tidykit.io",
       "name": "Tidykit",
       "tested_url": "https://tidykit.io/zh/logo-to-vector",
@@ -20059,7 +20129,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 9,
+      "rank": 10,
       "domain": "vectorizer.com",
       "name": "Vectorizer.com (Image Vectorizer)",
       "tested_url": "https://vectorizer.com/",
@@ -20094,7 +20164,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 10,
+      "rank": 11,
       "domain": "imagetosvg.app",
       "name": "ImageToSVG",
       "tested_url": "https://imagetosvg.app/",
@@ -20129,7 +20199,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 11,
+      "rank": 12,
       "domain": "autotracer.org",
       "name": "Autotracer",
       "tested_url": "https://www.autotracer.org/",
@@ -20164,7 +20234,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 12,
+      "rank": 13,
       "domain": "vectormaker.co",
       "name": "Vectormaker",
       "tested_url": "https://vectormaker.co/",
@@ -20199,7 +20269,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 13,
+      "rank": 14,
       "domain": "svgtrace.com",
       "name": "SvgTrace",
       "tested_url": "https://svgtrace.com/png-to-svg",
@@ -20234,7 +20304,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 14,
+      "rank": 15,
       "domain": "picsvg.com",
       "name": "Picsvg (Free SVG Converter)",
       "tested_url": "https://picsvg.com/",
@@ -20269,7 +20339,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 15,
+      "rank": 16,
       "domain": "cadmorph.com",
       "name": "CADMorph",
       "tested_url": "https://cadmorph.com/png-to-layered-svg",
