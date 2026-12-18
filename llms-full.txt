@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-18, RealTest indexes **661 verified product profiles**, **62 active task categories**, and **759 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-18, RealTest indexes **664 verified product profiles**, **62 active task categories**, and **759 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -77,7 +77,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 759 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 62 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (661 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (62 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (664 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (62 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -86,7 +86,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 759 released reports and 661 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 759 released reports and 664 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -94,7 +94,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (759 Released Assessments Across 62 Categories & 661 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (759 Released Assessments Across 62 Categories & 664 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 78 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1103,7 +1103,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | eraseclip.com | `eraseclip.com` | **91** (91.2) | — / — | Yes | Yes | MP4 · Output attached | `8.05s` | 2026-12-18 | EraseClip removes stationary video objects locally in-browser with zero login, zero upload, and zero watermark—erasing the crimson pillar in 8.05s at full 1280x720 24fps with audio intact (0.9904 scene coherence) and transparent pricing—though free local exports cap at 2/day (720p, <=30s) and it does not support conversational text-prompt color grading. | [Profile](https://realtest.org/tools/eraseclip.com/#feature-ai-video-editing) · [Report](https://realtest.org/reviews/ai-video-editing/eraseclip.com/) |
 
-## Table 63: Product Profiles & Verified Pricing Index (661 Products, No Cross-Task Average)
+## Table 63: Product Profiles & Verified Pricing Index (664 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1212,6 +1212,7 @@
 | ClipMorph | `clipmorph.app` | Paid plans only | 0 | Pricing & capability edges indexed | [clipmorph.app](https://realtest.org/tools/clipmorph.app/) |
 | Clipping Magic | `clippingmagic.com` | Free tier + subscription | 1 | background-remover (76/100) | [clippingmagic.com](https://realtest.org/tools/clippingmagic.com/) |
 | ClipScript | `clipscript.app` | Free tier + credits | 2 | audio-transcription (77/100), subtitle-generator (84/100) | [clipscript.app](https://realtest.org/tools/clipscript.app/) |
+| CloneCut | `clonecut.net` | Paid credit-based (Monthly from $19.9 / Yearly from $118.8 / 365-day credit packs from $9.90) | 0 | Pricing & capability edges indexed | [clonecut.net](https://realtest.org/tools/clonecut.net/) |
 | CloudConvert | `cloudconvert.com` | Subscription + credits | 5 | pdf-compress (98/100), pdf-merge-split (98/100), pdf-to-markdown (96/100), image-compressor (93/100), pdf-to-word (93/100) | [cloudconvert.com](https://realtest.org/tools/cloudconvert.com/) |
 | Cocuyo | `cocuyo.ai` | Free local tools; flexible top-ups from $1 (100 cr/$) or Basic $5/mo | 6 | background-remover (89/100), image-compressor (92/100), audio-transcription (74/100), image-resizer (95/100), audio-extractor (97/100), audio-trimmer (97/100) | [cocuyo.ai](https://realtest.org/tools/cocuyo.ai/) |
 | Collart AI | `collart.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [collart.ai](https://realtest.org/tools/collart.ai/) |
@@ -1369,6 +1370,7 @@
 | Image to Video AI | `imagetovideoai.pro` | Free tier + subscription | 0 | Pricing & capability edges indexed | [imagetovideoai.pro](https://realtest.org/tools/imagetovideoai.pro/) |
 | Img2Go | `img2go.com` | Free tier + subscription | 5 | photo-restoration (89/100), image-generator (87/100), background-remover (88/100), image-compressor (80/100), image-upscaler (84/100) | [img2go.com](https://realtest.org/tools/img2go.com/) |
 | Img2Img | `img2img-ai.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [img2img-ai.com](https://realtest.org/tools/img2img-ai.com/) |
+| Img2STL | `img2stl.org` | Free browser preview + paid downloads & AI credits (Try Pack $2.99 unlocks all downloads + 40 credits; Monthly from $14.99 / Yearly from $149 / Top-up packs from $6.99) | 0 | Pricing & capability edges indexed | [img2stl.org](https://realtest.org/tools/img2stl.org/) |
 | ImgAI | `imgai.ai` | Subscription + credits | 1 | image-generator (76/100) | [imgai.ai](https://realtest.org/tools/imgai.ai/) |
 | IMG AI | `imgai.pro` | Subscription + credits | 0 | Pricing & capability edges indexed | [imgai.pro](https://realtest.org/tools/imgai.pro/) |
 | ImgEnhance | `imgenhance.com` | Google login +4 credits once (0 on email); one-time packs $9.9–$99.9 | 0 | Pricing & capability edges indexed | [imgenhance.com](https://realtest.org/tools/imgenhance.com/) |
@@ -1540,6 +1542,7 @@
 | Picsart | `picsart.com` | Free tier + subscription | 3 | photo-restoration (69/100), image-upscaler (87/100), background-remover (88/100) | [picsart.com](https://realtest.org/tools/picsart.com/) |
 | Picsvg | `picsvg.com` | Completely free | 1 | image-vectorizer (82/100) | [picsvg.com](https://realtest.org/tools/picsvg.com/) |
 | PicToHD | `pictohd.com` | Free tier + one-time unlock | 1 | image-upscaler (87/100) | [pictohd.com](https://realtest.org/tools/pictohd.com/) |
+| PictureToVideo | `picturetovideo.org` | Paid-only per-second credits (no free trial; 180-day packs from $6.99 / Monthly from $12.90 / Yearly from $139.32) | 0 | Pricing & capability edges indexed | [picturetovideo.org](https://realtest.org/tools/picturetovideo.org/) |
 | PicWish | `picwish.com` | Subscription + credits | 6 | photo-restoration (56/100), image-generator (85/100), background-remover (83/100), image-upscaler (82/100), object-remover (84/100), image-compressor (73/100) | [picwish.com](https://realtest.org/tools/picwish.com/) |
 | PicYep | `picyep.com` | Subscription + credits | 1 | image-generator (83/100) | [picyep.com](https://realtest.org/tools/picyep.com/) |
 | Pika | `pika.art` | Free tier + subscription | 0 | Pricing & capability edges indexed | [pika.art](https://realtest.org/tools/pika.art/) |
