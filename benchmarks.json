@@ -1,10 +1,10 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 434,
-  "total_benchmarks": 755,
+  "total_platforms": 435,
+  "total_benchmarks": 757,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -69,7 +69,8 @@
     "ai-outfit-changer",
     "video-watermark-remover",
     "pixel-art-converter",
-    "unicode-text-styler"
+    "unicode-text-styler",
+    "ai-video-editing"
   ],
   "benchmarks": [
     {
@@ -8265,6 +8266,41 @@
     {
       "category": "object-remover",
       "rank": 8,
+      "domain": "eraseclip.com",
+      "name": "EraseClip",
+      "tested_url": "https://eraseclip.com/photo-eraser",
+      "tested_at": "2026-12-18",
+      "anchor_id": "anchor_inpaint_v1",
+      "total_score": 88,
+      "honesty_score": 95,
+      "capability_score": 85,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2,048x2,048 unwatermarked full-resolution RGBA PNG (9.22 MB)",
+      "server_speed_s": 2.6,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 11.17,
+        "ssim": 0.8805,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": 26.58,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/object-remover/eraseclip.com/",
+      "panorama_url": "https://realtest.org/tools/eraseclip.com/",
+      "badge_svg_url": "https://realtest.org/badges/object-remover/eraseclip.com.svg"
+    },
+    {
+      "category": "object-remover",
+      "rank": 9,
       "domain": "photoroom.com",
       "name": "Photoroom (AI Retouch)",
       "tested_url": "https://www.photoroom.com/tools/remove-object-from-photo",
@@ -8299,7 +8335,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 9,
+      "rank": 10,
       "domain": "leonardo.ai",
       "name": "Leonardo.Ai Canvas (Inpaint / Outpaint)",
       "tested_url": "https://app.leonardo.ai/canvas",
@@ -8334,7 +8370,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 10,
+      "rank": 11,
       "domain": "seaart.ai",
       "name": "SeaArt (AI Object Remover)",
       "tested_url": "https://www.seaart.ai/ai-tools/ai_erase",
@@ -8369,7 +8405,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 11,
+      "rank": 12,
       "domain": "clipdrop.co",
       "name": "Clipdrop by Jasper (Cleanup)",
       "tested_url": "https://clipdrop.co/cleanup",
@@ -8404,7 +8440,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 12,
+      "rank": 13,
       "domain": "objectremover.com",
       "name": "ObjectRemover (Free AI Object Eraser)",
       "tested_url": "https://objectremover.com/",
@@ -8439,7 +8475,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 13,
+      "rank": 14,
       "domain": "picwish.com",
       "name": "PicWish (Remove Unwanted Object)",
       "tested_url": "https://picwish.com/remove-unwanted-object",
@@ -8474,7 +8510,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 14,
+      "rank": 15,
       "domain": "inpaintweb.lxfater.com",
       "name": "Inpaint-web (Open-Source Browser WebGPU Inpainting)",
       "tested_url": "https://inpaintweb.lxfater.com/",
@@ -8509,7 +8545,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 15,
+      "rank": 16,
       "domain": "runway.com",
       "name": "Runway",
       "tested_url": "https://app.runwayml.com/",
@@ -8544,7 +8580,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 16,
+      "rank": 17,
       "domain": "cleanup.pictures",
       "name": "Cleanup.pictures (Clipdrop / Jasper)",
       "tested_url": "https://cleanup.pictures/",
@@ -8579,7 +8615,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 17,
+      "rank": 18,
       "domain": "free-ai-image-editor.com",
       "name": "Free AI Image Editor",
       "tested_url": "https://free-ai-image-editor.com/",
@@ -8614,7 +8650,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 18,
+      "rank": 19,
       "domain": "ai.nero.com",
       "name": "Nero AI Object Remover",
       "tested_url": "https://ai.nero.com/object-remover",
@@ -8649,7 +8685,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 19,
+      "rank": 20,
       "domain": "watermarkremover.io",
       "name": "WatermarkRemover.io (Pixelbin AI Eraser)",
       "tested_url": "https://www.watermarkremover.io/upload",
@@ -8684,7 +8720,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 20,
+      "rank": 21,
       "domain": "freepik.com",
       "name": "Freepik / Magnific AI Image Editor (Retouch)",
       "tested_url": "https://www.freepik.com/pikaso/retouch",
@@ -8719,7 +8755,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 21,
+      "rank": 22,
       "domain": "dewatermark.ai",
       "name": "DeWatermark.ai (AI Remove 3.0 / 4.0)",
       "tested_url": "https://dewatermark.ai/",
@@ -8754,7 +8790,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 22,
+      "rank": 23,
       "domain": "hama.app",
       "name": "Hama (AI Object & People Eraser)",
       "tested_url": "https://www.hama.app/",
@@ -8789,7 +8825,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 23,
+      "rank": 24,
       "domain": "cutout.pro",
       "name": "Cutout.Pro (Image Retouch)",
       "tested_url": "https://www.cutout.pro/image-retouch-remove-unwanted-objects",
@@ -8824,7 +8860,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 24,
+      "rank": 25,
       "domain": "magicstudio.com",
       "name": "Magic Eraser (Magic Studio)",
       "tested_url": "https://magicstudio.com/magiceraser/",
@@ -8859,7 +8895,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 25,
+      "rank": 26,
       "domain": "aiseesoft.com",
       "name": "Aiseesoft Free Watermark Remover Online",
       "tested_url": "https://www.aiseesoft.com/watermark-remover-online/",
@@ -8894,7 +8930,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 26,
+      "rank": 27,
       "domain": "inpixio.com",
       "name": "inPixio Magic Eraser (Remove Object)",
       "tested_url": "https://www.inpixio.com/erase-objects/",
@@ -8929,7 +8965,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 27,
+      "rank": 28,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Object Remover",
       "tested_url": "https://www.media.io/ai/ai-tools/object-remover",
@@ -8964,7 +9000,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 28,
+      "rank": 29,
       "domain": "snapedit.app",
       "name": "SnapEdit (Remove Objects)",
       "tested_url": "https://snapedit.app/remove-object",
@@ -8999,7 +9035,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 29,
+      "rank": 30,
       "domain": "lightxeditor.com",
       "name": "LightX AI Image Cleanup (Object Remover)",
       "tested_url": "https://www.lightxeditor.com/photo-editing/ai-image-cleanup/",
@@ -9034,7 +9070,7 @@
     },
     {
       "category": "object-remover",
-      "rank": 30,
+      "rank": 31,
       "domain": "myedit.online",
       "name": "CyberLink MyEdit AI Object Remover",
       "tested_url": "https://myedit.online/en/photo-editor/object-removal",
@@ -26496,6 +26532,41 @@
       "report_url": "https://realtest.org/reviews/unicode-text-styler/conversordeletrasbonitas.org/",
       "panorama_url": "https://realtest.org/tools/conversordeletrasbonitas.org/",
       "badge_svg_url": "https://realtest.org/badges/unicode-text-styler/conversordeletrasbonitas.org.svg"
+    },
+    {
+      "category": "ai-video-editing",
+      "rank": 1,
+      "domain": "eraseclip.com",
+      "name": "EraseClip",
+      "tested_url": "https://eraseclip.com/remove-object-from-video",
+      "tested_at": "2026-12-18",
+      "anchor_id": "anchor_video_edit_v1",
+      "total_score": 91.2,
+      "honesty_score": 94,
+      "capability_score": 90,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1,280x720 24.0fps 4.07s unwatermarked native MP4 with audio preserved (585 KB)",
+      "server_speed_s": 8.05,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/ai-video-editing/eraseclip.com/",
+      "panorama_url": "https://realtest.org/tools/eraseclip.com/",
+      "badge_svg_url": "https://realtest.org/badges/ai-video-editing/eraseclip.com.svg"
     }
   ]
 }
