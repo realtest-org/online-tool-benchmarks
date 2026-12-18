@@ -3,8 +3,8 @@
   "generated_at": "2026-12-18",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 435,
-  "total_benchmarks": 757,
+  "total_platforms": 436,
+  "total_benchmarks": 758,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -70,7 +70,8 @@
     "video-watermark-remover",
     "pixel-art-converter",
     "unicode-text-styler",
-    "ai-video-editing"
+    "ai-video-editing",
+    "ai-sound-effect-generator"
   ],
   "benchmarks": [
     {
@@ -26431,6 +26432,41 @@
     {
       "category": "unicode-text-styler",
       "rank": 1,
+      "domain": "fancy-text-generator.app",
+      "name": "Fancy Text Generator",
+      "tested_url": "https://fancy-text-generator.app/",
+      "tested_at": "2026-12-18",
+      "anchor_id": "anchor_unicode_style_v1",
+      "total_score": 97.9,
+      "honesty_score": 93,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "76-char watermark-free UTF-8 styled text across 155 styles with one-click copy (Bold and Double-Struck style digits 0-9)",
+      "server_speed_s": 0.02,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/unicode-text-styler/fancy-text-generator.app/",
+      "panorama_url": "https://realtest.org/tools/fancy-text-generator.app/",
+      "badge_svg_url": "https://realtest.org/badges/unicode-text-styler/fancy-text-generator.app.svg"
+    },
+    {
+      "category": "unicode-text-styler",
+      "rank": 2,
       "domain": "cursivify.com",
       "name": "Cursivify",
       "tested_url": "https://cursivify.com/",
@@ -26465,7 +26501,7 @@
     },
     {
       "category": "unicode-text-styler",
-      "rank": 2,
+      "rank": 3,
       "domain": "aestheticbiomaker.net",
       "name": "Aesthetic Bio Maker",
       "tested_url": "https://aestheticbiomaker.net/aesthetic-fonts",
@@ -26500,7 +26536,7 @@
     },
     {
       "category": "unicode-text-styler",
-      "rank": 3,
+      "rank": 4,
       "domain": "conversordeletrasbonitas.org",
       "name": "LetrasPro",
       "tested_url": "https://conversordeletrasbonitas.org/",
