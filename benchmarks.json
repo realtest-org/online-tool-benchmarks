@@ -3,8 +3,8 @@
   "generated_at": "2026-12-19",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 439,
-  "total_benchmarks": 762,
+  "total_platforms": 440,
+  "total_benchmarks": 763,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -7322,6 +7322,41 @@
     {
       "category": "image-upscaler",
       "rank": 29,
+      "domain": "imageupscale.com",
+      "name": "ImageUpscale",
+      "tested_url": "https://www.imageupscale.com/dashboard/upscale",
+      "tested_at": "2026-12-19",
+      "anchor_id": "anchor_upscale_v1",
+      "total_score": 82.3,
+      "honesty_score": 76,
+      "capability_score": 85,
+      "guest_usable": false,
+      "watermark_free": true,
+      "free_output_resolution": "2048×2048 watermark-free lossless native PNG (4.0× AI upscale, 5.33 MiB / 5,584,356 B)",
+      "server_speed_s": 14.83,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 27.24,
+        "ssim": 0.8834,
+        "edge_corr": 0.6522,
+        "hf_ratio": 0.5715,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-upscaler/imageupscale.com/",
+      "panorama_url": "https://realtest.org/tools/imageupscale.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-upscaler/imageupscale.com.svg"
+    },
+    {
+      "category": "image-upscaler",
+      "rank": 30,
       "domain": "picwish.com",
       "name": "PicWish (AI Photo Enhancer)",
       "tested_url": "https://picwish.com/photo-enhancer",
@@ -7356,7 +7391,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 30,
+      "rank": 31,
       "domain": "utilorca.com",
       "name": "Utilorca (Image Upscaler)",
       "tested_url": "https://utilorca.com/image-upscaler/",
@@ -7391,7 +7426,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 31,
+      "rank": 32,
       "domain": "depositphotos.com",
       "name": "Depositphotos (Free Image Upscaler)",
       "tested_url": "https://depositphotos.com/upscaler.html",
@@ -7426,7 +7461,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 32,
+      "rank": 33,
       "domain": "fotor.com",
       "name": "Fotor (AI Image Upscaler)",
       "tested_url": "https://www.fotor.com/image-upscaler/",
@@ -7461,7 +7496,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 33,
+      "rank": 34,
       "domain": "dewatermark.ai",
       "name": "DeWatermark Image Enhancer (AI Upscaler)",
       "tested_url": "https://dewatermark.ai/enhance",
@@ -7496,7 +7531,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 34,
+      "rank": 35,
       "domain": "upscalepics.com",
       "name": "Upscalepics (Image Upscaler)",
       "tested_url": "https://upscalepics.com/editor",
@@ -7531,7 +7566,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 35,
+      "rank": 36,
       "domain": "seaart.ai",
       "name": "SeaArt (AI Image Upscaler)",
       "tested_url": "https://www.seaart.ai/ai-tools/image-upscaler",
@@ -7566,7 +7601,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 36,
+      "rank": 37,
       "domain": "watermarkly.com",
       "name": "Watermarkly",
       "tested_url": "https://watermarkly.com/upscale-image/",
@@ -7601,7 +7636,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 37,
+      "rank": 38,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Image Upscaler",
       "tested_url": "https://www.media.io/ai/ai-tools/image-enhancer/image-upscaler",
@@ -7636,7 +7671,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 38,
+      "rank": 39,
       "domain": "leonardo.ai",
       "name": "Leonardo.Ai (Universal Upscaler · Pro Precise)",
       "tested_url": "https://app.leonardo.ai/universal-upscaler",
@@ -7671,7 +7706,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 39,
+      "rank": 40,
       "domain": "imagetoimageai.run",
       "name": "Image to Image AI",
       "tested_url": "https://imagetoimageai.run/ai-image-upscaler/",
@@ -7706,7 +7741,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 40,
+      "rank": 41,
       "domain": "snapedit.app",
       "name": "SnapEdit (AI Photo Enhancer)",
       "tested_url": "https://snapedit.app/enhance",
@@ -7741,7 +7776,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 41,
+      "rank": 42,
       "domain": "letsenhance.io",
       "name": "Let's Enhance (Prime 4x Upscaler)",
       "tested_url": "https://letsenhance.io/",
@@ -7776,7 +7811,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 42,
+      "rank": 43,
       "domain": "wxstack.cn",
       "name": "WXSTACK",
       "tested_url": "https://wxstack.cn/app/tools/ai-image-upscale",
@@ -7811,7 +7846,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 43,
+      "rank": 44,
       "domain": "krea.ai",
       "name": "Krea AI (Krea Enhance)",
       "tested_url": "https://www.krea.ai/apps/enhance",
@@ -7846,7 +7881,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 44,
+      "rank": 45,
       "domain": "aiease.ai",
       "name": "AI Ease",
       "tested_url": "https://www.aiease.ai/photo-enhancer/",
@@ -7881,7 +7916,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 45,
+      "rank": 46,
       "domain": "myedit.online",
       "name": "CyberLink MyEdit AI Image Upscaler",
       "tested_url": "https://myedit.online/en/photo-editor/image-upscaler",
@@ -7916,7 +7951,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 46,
+      "rank": 47,
       "domain": "icons8.com",
       "name": "Icons8 Smart Upscaler",
       "tested_url": "https://icons8.com/upscaler",
@@ -7951,7 +7986,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 47,
+      "rank": 48,
       "domain": "neural.love",
       "name": "neural.love",
       "tested_url": "https://neural.love/images",
@@ -7986,7 +8021,7 @@
     },
     {
       "category": "image-upscaler",
-      "rank": 48,
+      "rank": 49,
       "domain": "fabbo.ai",
       "name": "Fabbo",
       "tested_url": "https://fabbo.ai/ai-image-upscaler",
