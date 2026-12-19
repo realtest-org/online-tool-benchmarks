@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-19, RealTest indexes **675 verified product profiles**, **62 active task categories**, and **766 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-19, RealTest indexes **676 verified product profiles**, **62 active task categories**, and **766 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -77,7 +77,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 766 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 62 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (675 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (62 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (676 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (62 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -86,7 +86,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 766 released reports and 675 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 766 released reports and 676 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -94,7 +94,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (766 Released Assessments Across 62 Categories & 675 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (766 Released Assessments Across 62 Categories & 676 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 78 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1110,7 +1110,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | eraseclip.com | `eraseclip.com` | **91** (91.2) | — / — | Yes | Yes | MP4 · Output attached | `8.05s` | 2026-12-18 | EraseClip removes stationary video objects locally in-browser with zero login, zero upload, and zero watermark—erasing the crimson pillar in 8.05s at full 1280x720 24fps with audio intact (0.9904 scene coherence) and transparent pricing—though free local exports cap at 2/day (720p, <=30s) and it does not support conversational text-prompt color grading. | [Profile](https://realtest.org/tools/eraseclip.com/#feature-ai-video-editing) · [Report](https://realtest.org/reviews/ai-video-editing/eraseclip.com/) |
 
-## Table 63: Product Profiles & Verified Pricing Index (675 Products, No Cross-Task Average)
+## Table 63: Product Profiles & Verified Pricing Index (676 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1511,6 +1511,7 @@
 | OpusClip | `opus.pro` | Free tier + subscription | 0 | Pricing & capability edges indexed | [opus.pro](https://realtest.org/tools/opus.pro/) |
 | Opus 5.5 Video | `opus55video.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [opus55video.com](https://realtest.org/tools/opus55video.com/) |
 | Originality.ai | `originality.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [originality.ai](https://realtest.org/tools/originality.ai/) |
+| O.Translator | `otranslator.com` | Pay-as-you-go Credits (No subscription, lifetime credits; 15-credit minimum $1.95, bundles $5 / $15 / $60 / $500) | 0 | Pricing & capability edges indexed | [otranslator.com](https://realtest.org/tools/otranslator.com/) |
 | Outstanding Tiny Desk | `outstanding-tiny-desk.app` | Paid plans only | 0 | Pricing & capability edges indexed | [outstanding-tiny-desk.app](https://realtest.org/tools/outstanding-tiny-desk.app/) |
 | Ozil Goal AI | `ozilgoalai.io` | Subscription + credits | 0 | Pricing & capability edges indexed | [ozilgoalai.io](https://realtest.org/tools/ozilgoalai.io/) |
 | Pain in the Agent | `painintheagent.com` | Free trial (3 runs × 500 chars) + $5/month subscription (100K chars/month) | 0 | Pricing & capability edges indexed | [painintheagent.com](https://realtest.org/tools/painintheagent.com/) |
