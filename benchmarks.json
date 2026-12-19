@@ -3,8 +3,8 @@
   "generated_at": "2026-12-19",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 440,
-  "total_benchmarks": 763,
+  "total_platforms": 442,
+  "total_benchmarks": 766,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -10017,6 +10017,41 @@
     {
       "category": "image-generator",
       "rank": 26,
+      "domain": "neonbanana.online",
+      "name": "Neon Banana",
+      "tested_url": "https://neonbanana.online/#generator",
+      "tested_at": "2026-12-19",
+      "anchor_id": "anchor_t2i_v1",
+      "total_score": 86.7,
+      "honesty_score": 86,
+      "capability_score": 87,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1024 x 1024 watermark-free native RGB JPEG (752,122 bytes, Google C2PA signed)",
+      "server_speed_s": 33.5,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": 25,
+        "count_binding_score": 20,
+        "anatomy_score": 20,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-generator/neonbanana.online/",
+      "panorama_url": "https://realtest.org/tools/neonbanana.online/",
+      "badge_svg_url": "https://realtest.org/badges/image-generator/neonbanana.online.svg"
+    },
+    {
+      "category": "image-generator",
+      "rank": 27,
       "domain": "image-2-image.com",
       "name": "Image to Image (Text to Image)",
       "tested_url": "https://image-2-image.com/text-to-image",
@@ -10051,7 +10086,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 27,
+      "rank": 28,
       "domain": "photoroom.com",
       "name": "PhotoRoom (AI Image Generator)",
       "tested_url": "https://www.photoroom.com/tools/ai-images",
@@ -10086,7 +10121,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 28,
+      "rank": 29,
       "domain": "creator.nightcafe.studio",
       "name": "NightCafe Creator",
       "tested_url": "https://creator.nightcafe.studio/ai-image-generator",
@@ -10121,7 +10156,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 29,
+      "rank": 30,
       "domain": "neural.love",
       "name": "neural.love",
       "tested_url": "https://neural.love/ai-art-generator",
@@ -10156,7 +10191,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 30,
+      "rank": 31,
       "domain": "freepik.com",
       "name": "Freepik / Magnific AI Image Generator",
       "tested_url": "https://www.freepik.com/ai/image-generator",
@@ -10191,7 +10226,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 31,
+      "rank": 32,
       "domain": "whiskailabs.io",
       "name": "Whisk AI",
       "tested_url": "https://whiskailabs.io/#ai-playground",
@@ -10226,7 +10261,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 32,
+      "rank": 33,
       "domain": "gta6ai.video",
       "name": "GTA6 AI Video",
       "tested_url": "https://gta6ai.video/image",
@@ -10261,7 +10296,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 33,
+      "rank": 34,
       "domain": "dancegenerator.video",
       "name": "Dance Generator",
       "tested_url": "https://dancegenerator.video/image",
@@ -10296,7 +10331,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 34,
+      "rank": 35,
       "domain": "motiontransfer.video",
       "name": "MT Video (GPT Image 2.5 Sunburst)",
       "tested_url": "https://motiontransfer.video/image",
@@ -10331,7 +10366,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 35,
+      "rank": 36,
       "domain": "mage.space",
       "name": "Mage (Mango 4 Image Generator)",
       "tested_url": "https://www.mage.space/advanced",
@@ -10366,7 +10401,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 36,
+      "rank": 37,
       "domain": "picwish.com",
       "name": "PicWish (AI Art Generator)",
       "tested_url": "https://picwish.com/ai-art-generator",
@@ -10401,7 +10436,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 37,
+      "rank": 38,
       "domain": "textmatchcut.art",
       "name": "Text Match Cut Art (AI Image Generator)",
       "tested_url": "https://textmatchcut.art/image",
@@ -10436,7 +10471,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 38,
+      "rank": 39,
       "domain": "createimage.online",
       "name": "Create Image (GPT Image 2)",
       "tested_url": "https://createimage.online/ai-image-generator",
@@ -10471,7 +10506,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 39,
+      "rank": 40,
       "domain": "seaart.ai",
       "name": "SeaArt",
       "tested_url": "https://www.seaart.ai/create/image",
@@ -10506,7 +10541,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 40,
+      "rank": 41,
       "domain": "fotor.com",
       "name": "Fotor (AI Image Generator)",
       "tested_url": "https://www.fotor.com/ai-image-generator/",
@@ -10541,7 +10576,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 41,
+      "rank": 42,
       "domain": "lightxeditor.com",
       "name": "LightX AI Image Generator",
       "tested_url": "https://www.lightxeditor.com/photo-editing/ai-image-generator/",
@@ -10576,7 +10611,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 42,
+      "rank": 43,
       "domain": "aiease.ai",
       "name": "AI Ease",
       "tested_url": "https://www.aiease.ai/ai-image-generator/?tab=text-to-image",
@@ -10611,7 +10646,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 43,
+      "rank": 44,
       "domain": "picyep.com",
       "name": "PicYep",
       "tested_url": "https://picyep.com/",
@@ -10646,7 +10681,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 44,
+      "rank": 45,
       "domain": "poseloop.app",
       "name": "PoseLoop",
       "tested_url": "https://poseloop.app/ai-image-generator",
@@ -10681,7 +10716,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 45,
+      "rank": 46,
       "domain": "inpixio.com",
       "name": "inPixio AI Text to Image Generator",
       "tested_url": "https://online.inpixio.com/en",
@@ -10716,7 +10751,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 46,
+      "rank": 47,
       "domain": "magiceraser.org",
       "name": "MagicEraser.org (MagicEraser 6.0 Text-to-Image)",
       "tested_url": "https://magiceraser.org/ai-image-editor/",
@@ -10751,7 +10786,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 47,
+      "rank": 48,
       "domain": "viewmax.studio",
       "name": "ViewMax Studio",
       "tested_url": "https://viewmax.studio/nano-banana-2-1",
@@ -10786,7 +10821,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 48,
+      "rank": 49,
       "domain": "generowanieobrazow.com",
       "name": "generowanieobrazow.com",
       "tested_url": "https://generowanieobrazow.com/",
@@ -10821,7 +10856,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 49,
+      "rank": 50,
       "domain": "letsenhance.io",
       "name": "Let's Enhance (AI Image Generator)",
       "tested_url": "https://letsenhance.io/image-generation",
@@ -10856,7 +10891,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 50,
+      "rank": 51,
       "domain": "aiimagegenerator.org",
       "name": "AI Image Generator",
       "tested_url": "https://www.aiimagegenerator.org/",
@@ -10891,7 +10926,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 51,
+      "rank": 52,
       "domain": "fabbo.ai",
       "name": "Fabbo",
       "tested_url": "https://fabbo.ai/ai-image-generator",
@@ -10926,7 +10961,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 52,
+      "rank": 53,
       "domain": "01router.com",
       "name": "01Router",
       "tested_url": "https://01router.com/playground",
@@ -10961,7 +10996,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 53,
+      "rank": 54,
       "domain": "pixwit.ai",
       "name": "Pixwit",
       "tested_url": "https://pixwit.ai/ai-image-generator",
@@ -10996,7 +11031,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 54,
+      "rank": 55,
       "domain": "imgai.ai",
       "name": "ImgAI",
       "tested_url": "https://imgai.ai/ai-image-generator",
@@ -11031,7 +11066,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 55,
+      "rank": 56,
       "domain": "tatany.app",
       "name": "Tatany",
       "tested_url": "https://tatany.app/ai-tattoo-generator",
@@ -11066,7 +11101,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 56,
+      "rank": 57,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Image Generator",
       "tested_url": "https://www.media.io/ai/text-to-image",
@@ -11101,7 +11136,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 57,
+      "rank": 58,
       "domain": "raphael.app",
       "name": "Raphael AI (AI Image Generator)",
       "tested_url": "https://raphael.app/",
@@ -11136,7 +11171,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 58,
+      "rank": 59,
       "domain": "zeemo.ai",
       "name": "Zeemo",
       "tested_url": "https://zeemo.ai/ai/image-generator",
@@ -11171,7 +11206,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 59,
+      "rank": 60,
       "domain": "magicstudio.com",
       "name": "Magic Studio (AI Art Generator)",
       "tested_url": "https://magicstudio.com/zh/ai-art-generator/",
@@ -14147,6 +14182,41 @@
     {
       "category": "pdf-merge-split",
       "rank": 15,
+      "domain": "fraiflow.com",
+      "name": "FrAIFlow",
+      "tested_url": "https://pdf.fraiflow.com/en/merge-pdf/",
+      "tested_at": "2026-12-19",
+      "anchor_id": "anchor_pdfmerge_v1",
+      "total_score": 97.5,
+      "honesty_score": 94,
+      "capability_score": 99,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Full 3-page native vector merged PDF (316.1 KB, watermark-free)",
+      "server_speed_s": 0.26,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": 100,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/pdf-merge-split/fraiflow.com/",
+      "panorama_url": "https://realtest.org/tools/fraiflow.com/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-merge-split/fraiflow.com.svg"
+    },
+    {
+      "category": "pdf-merge-split",
+      "rank": 16,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/merge-pdf",
@@ -14181,7 +14251,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 16,
+      "rank": 17,
       "domain": "sejda.com",
       "name": "Sejda PDF",
       "tested_url": "https://www.sejda.com/merge-pdf",
@@ -14216,7 +14286,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 17,
+      "rank": 18,
       "domain": "ilovepdf.com",
       "name": "iLovePDF",
       "tested_url": "https://www.ilovepdf.com/merge_pdf",
@@ -14251,7 +14321,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 18,
+      "rank": 19,
       "domain": "products.aspose.app",
       "name": "Aspose Free Online Apps",
       "tested_url": "https://products.aspose.app/pdf/merger",
@@ -14286,7 +14356,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 19,
+      "rank": 20,
       "domain": "bizntools.com",
       "name": "BiznTools",
       "tested_url": "https://bizntools.com/documents/merge-pdf",
@@ -14321,7 +14391,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 20,
+      "rank": 21,
       "domain": "yuque.ai",
       "name": "YUQUE",
       "tested_url": "https://yuque.ai/tools/merge-pdf/",
@@ -14356,7 +14426,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 21,
+      "rank": 22,
       "domain": "foxit.com",
       "name": "Foxit",
       "tested_url": "https://www.foxit.com/merge-pdf/",
@@ -14391,7 +14461,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 22,
+      "rank": 23,
       "domain": "cleverpdf.com",
       "name": "CleverPDF",
       "tested_url": "https://www.cleverpdf.com/combine-pdf",
@@ -14426,7 +14496,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 23,
+      "rank": 24,
       "domain": "docfly.com",
       "name": "DocFly",
       "tested_url": "https://www.docfly.com/merge-pdf",
@@ -14461,7 +14531,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 24,
+      "rank": 25,
       "domain": "slatepdf.space",
       "name": "Slate PDF",
       "tested_url": "https://slatepdf.space/tools/merge-pdf",
@@ -14496,7 +14566,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 25,
+      "rank": 26,
       "domain": "openclawhirehuman.com",
       "name": "ClearPDF",
       "tested_url": "https://www.openclawhirehuman.com/tools/merge-pdf",
@@ -14531,7 +14601,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 26,
+      "rank": 27,
       "domain": "toolbada.com",
       "name": "ToolBada",
       "tested_url": "https://toolbada.com/en/tools/pdf-merge/",
@@ -14566,7 +14636,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 27,
+      "rank": 28,
       "domain": "musepdf.app",
       "name": "MusePDF",
       "tested_url": "https://musepdf.app/merge-pdf/",
@@ -14601,7 +14671,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 28,
+      "rank": 29,
       "domain": "oconvertor.com",
       "name": "O.Convertor",
       "tested_url": "https://oconvertor.com/tools/merge-pdf",
@@ -14636,7 +14706,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 29,
+      "rank": 30,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/merge-pdf",
@@ -14671,7 +14741,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 30,
+      "rank": 31,
       "domain": "tinywow.com",
       "name": "TinyWow",
       "tested_url": "https://tinywow.com/pdf/merge",
@@ -14706,7 +14776,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 31,
+      "rank": 32,
       "domain": "nocoai.co.kr",
       "name": "NocoDocs (NOCO)",
       "tested_url": "https://nocoai.co.kr/NocoDocs/zh-hans/convert",
@@ -14741,7 +14811,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 32,
+      "rank": 33,
       "domain": "xodo.com",
       "name": "Xodo",
       "tested_url": "https://xodo.com/merge-pdf",
@@ -14776,7 +14846,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 33,
+      "rank": 34,
       "domain": "11zon.com",
       "name": "11zon",
       "tested_url": "https://bigpdf.11zon.com/en/merge-pdf/",
@@ -14811,7 +14881,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 34,
+      "rank": 35,
       "domain": "avepdf.com",
       "name": "AvePDF",
       "tested_url": "https://avepdf.com/merge-pdf",
@@ -14846,7 +14916,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 35,
+      "rank": 36,
       "domain": "pdfcandy.com",
       "name": "PDF Candy",
       "tested_url": "https://pdfcandy.com/merge-pdf.html",
@@ -14881,7 +14951,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 36,
+      "rank": 37,
       "domain": "xconvert.com",
       "name": "XConvert",
       "tested_url": "https://www.xconvert.com/merge-pdf",
@@ -14916,7 +14986,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 37,
+      "rank": 38,
       "domain": "pdfkit.uk",
       "name": "PDFKit",
       "tested_url": "https://pdfkit.uk/merge-pdf",
@@ -14951,7 +15021,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 38,
+      "rank": 39,
       "domain": "freepdfconvert.com",
       "name": "FreePDFConvert Merge PDF",
       "tested_url": "https://www.freepdfconvert.com/merge-pdf",
@@ -14986,7 +15056,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 39,
+      "rank": 40,
       "domain": "smallpdf.com",
       "name": "Smallpdf",
       "tested_url": "https://smallpdf.com/merge-pdf",
@@ -15021,7 +15091,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 40,
+      "rank": 41,
       "domain": "pdfescape.com",
       "name": "PDFescape",
       "tested_url": "https://www.pdfescape.com/merge-pdf/",
@@ -15056,7 +15126,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 41,
+      "rank": 42,
       "domain": "copychecker.com",
       "name": "CopyChecker",
       "tested_url": "https://copychecker.com/merge-pdf",
@@ -15091,7 +15161,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 42,
+      "rank": 43,
       "domain": "workintool.com",
       "name": "WorkinTool",
       "tested_url": "https://www.workintool.com/pdf-converter/merge-pdf.html",
@@ -15126,7 +15196,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 43,
+      "rank": 44,
       "domain": "deftpdf.com",
       "name": "DeftPDF",
       "tested_url": "https://deftpdf.com/merge-pdf",
@@ -15161,7 +15231,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 44,
+      "rank": 45,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/merge-pdf",
@@ -15196,7 +15266,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 45,
+      "rank": 46,
       "domain": "hipdf.com",
       "name": "HiPDF",
       "tested_url": "https://www.hipdf.com/merge-pdf",
@@ -15231,7 +15301,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 46,
+      "rank": 47,
       "domain": "sodapdf.com",
       "name": "Soda PDF",
       "tested_url": "https://www.sodapdf.com/pdf-merge/",
@@ -15266,7 +15336,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 47,
+      "rank": 48,
       "domain": "luminpdf.com",
       "name": "Lumin PDF",
       "tested_url": "https://www.luminpdf.com/pdf-editor/merge-pdf",
@@ -25207,6 +25277,41 @@
     {
       "category": "remove-exif-data",
       "rank": 2,
+      "domain": "fraiflow.com",
+      "name": "FrAIFlow",
+      "tested_url": "https://privacy.fraiflow.com/?lang=en",
+      "tested_at": "2026-12-19",
+      "anchor_id": "anchor_exif_v1",
+      "total_score": 98.5,
+      "honesty_score": 95,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1200x800 lossless un-reencoded native JPEG (78,901 bytes / 77.1 KB, -597 B metadata stripped)",
+      "server_speed_s": 0.45,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 99.99,
+        "ssim": 1,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/remove-exif-data/fraiflow.com/",
+      "panorama_url": "https://realtest.org/tools/fraiflow.com/",
+      "badge_svg_url": "https://realtest.org/badges/remove-exif-data/fraiflow.com.svg"
+    },
+    {
+      "category": "remove-exif-data",
+      "rank": 3,
       "domain": "bytescrub.com",
       "name": "ByteScrub",
       "tested_url": "https://bytescrub.com/",
@@ -25241,7 +25346,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 3,
+      "rank": 4,
       "domain": "ailabelremover.me",
       "name": "AI Label Remover",
       "tested_url": "https://ailabelremover.me/",
@@ -25276,7 +25381,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 4,
+      "rank": 5,
       "domain": "exifremover.com",
       "name": "EXIF Remover",
       "tested_url": "https://exifremover.com/",
@@ -25311,7 +25416,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 5,
+      "rank": 6,
       "domain": "geosolver.app",
       "name": "GeoSolver",
       "tested_url": "https://geosolver.app/tools/exif-data-remover",
@@ -25346,7 +25451,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 6,
+      "rank": 7,
       "domain": "metadataremover.ai",
       "name": "MetadataRemover.ai",
       "tested_url": "https://metadataremover.ai/exif-remover",
