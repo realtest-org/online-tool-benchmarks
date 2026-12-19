@@ -3,8 +3,8 @@
   "generated_at": "2026-12-19",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 443,
-  "total_benchmarks": 767,
+  "total_platforms": 444,
+  "total_benchmarks": 769,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -1827,6 +1827,41 @@
     {
       "category": "background-remover",
       "rank": 51,
+      "domain": "konvertus.co",
+      "name": "Konvertus",
+      "tested_url": "https://konvertus.co/background-remover",
+      "tested_at": "2026-12-19",
+      "anchor_id": "anchor_bgremove_v1",
+      "total_score": 72,
+      "honesty_score": 91,
+      "capability_score": 63.8,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2048×2048 native full-resolution true-Alpha PNG (5.09 MB, watermark-free, 100% pixel retention)",
+      "server_speed_s": 10.14,
+      "metrics": {
+        "mad_band": 0.1301,
+        "sad_k": 49.489,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/background-remover/konvertus.co/",
+      "panorama_url": "https://realtest.org/tools/konvertus.co/",
+      "badge_svg_url": "https://realtest.org/badges/background-remover/konvertus.co.svg"
+    },
+    {
+      "category": "background-remover",
+      "rank": 52,
       "domain": "promeai.pro",
       "name": "PromeAI Background Remover",
       "tested_url": "https://www.promeai.pro/background-remover",
@@ -1861,7 +1896,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 52,
+      "rank": 53,
       "domain": "remover.work",
       "name": "remover.work",
       "tested_url": "https://remover.work/tools/image-background-removal",
@@ -1896,7 +1931,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 53,
+      "rank": 54,
       "domain": "snapedit.app",
       "name": "SnapEdit (Remove Background)",
       "tested_url": "https://snapedit.app/background-remover",
@@ -1931,7 +1966,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 54,
+      "rank": 55,
       "domain": "bgremover.com",
       "name": "BGRemover",
       "tested_url": "https://bgremover.com/workspace",
@@ -1966,7 +2001,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 55,
+      "rank": 56,
       "domain": "retoucher.online",
       "name": "Retoucher Online Background Remover",
       "tested_url": "https://retoucher.online/",
@@ -2001,7 +2036,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 56,
+      "rank": 57,
       "domain": "depositphotos.com",
       "name": "DepositPhotos Background Remover",
       "tested_url": "https://depositphotos.com/bgremover.html",
@@ -2036,7 +2071,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 57,
+      "rank": 58,
       "domain": "toolifyhub.tools",
       "name": "ToolifyHub.tools",
       "tested_url": "https://toolifyhub.tools/tools/background-remover",
@@ -2071,7 +2106,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 58,
+      "rank": 59,
       "domain": "pixlr.com",
       "name": "Pixlr Remove BG",
       "tested_url": "https://pixlr.com/remove-background/",
@@ -2106,7 +2141,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 59,
+      "rank": 60,
       "domain": "cutout.free",
       "name": "Cutout.Free",
       "tested_url": "https://cutout.free/",
@@ -2141,7 +2176,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 60,
+      "rank": 61,
       "domain": "myedit.online",
       "name": "CyberLink MyEdit Background Remover",
       "tested_url": "https://myedit.online/en/photo-editor/background-removal",
@@ -2176,7 +2211,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 61,
+      "rank": 62,
       "domain": "deepai.org",
       "name": "DeepAI",
       "tested_url": "https://deepai.org/machine-learning-model/background-remover",
@@ -2211,7 +2246,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 62,
+      "rank": 63,
       "domain": "watermarkly.com",
       "name": "Watermarkly",
       "tested_url": "https://watermarkly.com/remove-background/",
@@ -2246,7 +2281,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 63,
+      "rank": 64,
       "domain": "lightxeditor.com",
       "name": "LightX AI Background Remover",
       "tested_url": "https://www.lightxeditor.com/photo-editing/remove-background/",
@@ -2281,7 +2316,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 64,
+      "rank": 65,
       "domain": "tinywow.com",
       "name": "TinyWow Image Background Remover",
       "tested_url": "https://tinywow.com/image/remove-bg",
@@ -2316,7 +2351,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 65,
+      "rank": 66,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Background Remover",
       "tested_url": "https://www.media.io/ai/ai-tools/bg-remover",
@@ -2351,7 +2386,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 66,
+      "rank": 67,
       "domain": "image-2-image.com",
       "name": "Image to Image (Free Image Tools)",
       "tested_url": "https://image-2-image.com/free-tools?tool=remove#tools",
@@ -2386,7 +2421,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 67,
+      "rank": 68,
       "domain": "bgproof.com",
       "name": "BGProof",
       "tested_url": "https://bgproof.com/",
@@ -2421,7 +2456,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 68,
+      "rank": 69,
       "domain": "erase.bg",
       "name": "Erase.bg",
       "tested_url": "https://www.erase.bg/",
@@ -2456,7 +2491,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 69,
+      "rank": 70,
       "domain": "inpixio.com",
       "name": "inPixio Remove Background",
       "tested_url": "https://www.inpixio.com/remove-background/",
@@ -2491,7 +2526,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 70,
+      "rank": 71,
       "domain": "tools.alinkgram.com",
       "name": "ALink Tools",
       "tested_url": "https://tools.alinkgram.com/remove-background/",
@@ -2526,7 +2561,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 71,
+      "rank": 72,
       "domain": "tidykit.io",
       "name": "Tidykit",
       "tested_url": "https://tidykit.io/zh/remove-background",
@@ -2561,7 +2596,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 72,
+      "rank": 73,
       "domain": "readystudio.co",
       "name": "Ready Studio",
       "tested_url": "https://www.readystudio.co/everyday/luxury-product-background-remover",
@@ -2596,7 +2631,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 73,
+      "rank": 74,
       "domain": "pfpmaker.com",
       "name": "PFPMaker",
       "tested_url": "https://ai.pfpmaker.com/pfpmaker-editor/remove-background",
@@ -2631,7 +2666,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 74,
+      "rank": 75,
       "domain": "phototosticker.org",
       "name": "PhotoToSticker",
       "tested_url": "https://www.phototosticker.org/",
@@ -2666,7 +2701,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 75,
+      "rank": 76,
       "domain": "upscalepics.com",
       "name": "Upscalepics (Background Remover)",
       "tested_url": "https://upscalepics.com/editor?product=BackGroundRemover",
@@ -2701,7 +2736,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 76,
+      "rank": 77,
       "domain": "socialecho.net",
       "name": "SocialEcho (Background Remover)",
       "tested_url": "https://www.socialecho.net/free-tools/background-remover/",
@@ -2736,7 +2771,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 77,
+      "rank": 78,
       "domain": "photoaid.com",
       "name": "PhotoAiD",
       "tested_url": "https://photoaid.com/en/tools/remove-background",
@@ -2771,7 +2806,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 78,
+      "rank": 79,
       "domain": "simplified.com",
       "name": "Simplified",
       "tested_url": "https://simplified.com/ai-photo-editor",
@@ -14427,6 +14462,41 @@
     {
       "category": "pdf-merge-split",
       "rank": 22,
+      "domain": "konvertus.co",
+      "name": "Konvertus",
+      "tested_url": "https://konvertus.co/merge-pdf",
+      "tested_at": "2026-12-19",
+      "anchor_id": "anchor_pdfmerge_v1",
+      "total_score": 96.3,
+      "honesty_score": 90,
+      "capability_score": 99,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Full 3-page native vector merged PDF (316.1 KB, watermark-free)",
+      "server_speed_s": 0.07,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": 100,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/pdf-merge-split/konvertus.co/",
+      "panorama_url": "https://realtest.org/tools/konvertus.co/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-merge-split/konvertus.co.svg"
+    },
+    {
+      "category": "pdf-merge-split",
+      "rank": 23,
       "domain": "foxit.com",
       "name": "Foxit",
       "tested_url": "https://www.foxit.com/merge-pdf/",
@@ -14461,7 +14531,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 23,
+      "rank": 24,
       "domain": "cleverpdf.com",
       "name": "CleverPDF",
       "tested_url": "https://www.cleverpdf.com/combine-pdf",
@@ -14496,7 +14566,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 24,
+      "rank": 25,
       "domain": "docfly.com",
       "name": "DocFly",
       "tested_url": "https://www.docfly.com/merge-pdf",
@@ -14531,7 +14601,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 25,
+      "rank": 26,
       "domain": "slatepdf.space",
       "name": "Slate PDF",
       "tested_url": "https://slatepdf.space/tools/merge-pdf",
@@ -14566,7 +14636,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 26,
+      "rank": 27,
       "domain": "openclawhirehuman.com",
       "name": "ClearPDF",
       "tested_url": "https://www.openclawhirehuman.com/tools/merge-pdf",
@@ -14601,7 +14671,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 27,
+      "rank": 28,
       "domain": "toolbada.com",
       "name": "ToolBada",
       "tested_url": "https://toolbada.com/en/tools/pdf-merge/",
@@ -14636,7 +14706,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 28,
+      "rank": 29,
       "domain": "musepdf.app",
       "name": "MusePDF",
       "tested_url": "https://musepdf.app/merge-pdf/",
@@ -14671,7 +14741,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 29,
+      "rank": 30,
       "domain": "oconvertor.com",
       "name": "O.Convertor",
       "tested_url": "https://oconvertor.com/tools/merge-pdf",
@@ -14706,7 +14776,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 30,
+      "rank": 31,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/merge-pdf",
@@ -14741,7 +14811,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 31,
+      "rank": 32,
       "domain": "tinywow.com",
       "name": "TinyWow",
       "tested_url": "https://tinywow.com/pdf/merge",
@@ -14776,7 +14846,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 32,
+      "rank": 33,
       "domain": "nocoai.co.kr",
       "name": "NocoDocs (NOCO)",
       "tested_url": "https://nocoai.co.kr/NocoDocs/zh-hans/convert",
@@ -14811,7 +14881,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 33,
+      "rank": 34,
       "domain": "xodo.com",
       "name": "Xodo",
       "tested_url": "https://xodo.com/merge-pdf",
@@ -14846,7 +14916,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 34,
+      "rank": 35,
       "domain": "11zon.com",
       "name": "11zon",
       "tested_url": "https://bigpdf.11zon.com/en/merge-pdf/",
@@ -14881,7 +14951,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 35,
+      "rank": 36,
       "domain": "avepdf.com",
       "name": "AvePDF",
       "tested_url": "https://avepdf.com/merge-pdf",
@@ -14916,7 +14986,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 36,
+      "rank": 37,
       "domain": "pdfcandy.com",
       "name": "PDF Candy",
       "tested_url": "https://pdfcandy.com/merge-pdf.html",
@@ -14951,7 +15021,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 37,
+      "rank": 38,
       "domain": "xconvert.com",
       "name": "XConvert",
       "tested_url": "https://www.xconvert.com/merge-pdf",
@@ -14986,7 +15056,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 38,
+      "rank": 39,
       "domain": "pdfkit.uk",
       "name": "PDFKit",
       "tested_url": "https://pdfkit.uk/merge-pdf",
@@ -15021,7 +15091,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 39,
+      "rank": 40,
       "domain": "freepdfconvert.com",
       "name": "FreePDFConvert Merge PDF",
       "tested_url": "https://www.freepdfconvert.com/merge-pdf",
@@ -15056,7 +15126,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 40,
+      "rank": 41,
       "domain": "smallpdf.com",
       "name": "Smallpdf",
       "tested_url": "https://smallpdf.com/merge-pdf",
@@ -15091,7 +15161,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 41,
+      "rank": 42,
       "domain": "pdfescape.com",
       "name": "PDFescape",
       "tested_url": "https://www.pdfescape.com/merge-pdf/",
@@ -15126,7 +15196,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 42,
+      "rank": 43,
       "domain": "copychecker.com",
       "name": "CopyChecker",
       "tested_url": "https://copychecker.com/merge-pdf",
@@ -15161,7 +15231,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 43,
+      "rank": 44,
       "domain": "workintool.com",
       "name": "WorkinTool",
       "tested_url": "https://www.workintool.com/pdf-converter/merge-pdf.html",
@@ -15196,7 +15266,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 44,
+      "rank": 45,
       "domain": "deftpdf.com",
       "name": "DeftPDF",
       "tested_url": "https://deftpdf.com/merge-pdf",
@@ -15231,7 +15301,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 45,
+      "rank": 46,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/merge-pdf",
@@ -15266,7 +15336,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 46,
+      "rank": 47,
       "domain": "hipdf.com",
       "name": "HiPDF",
       "tested_url": "https://www.hipdf.com/merge-pdf",
@@ -15301,7 +15371,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 47,
+      "rank": 48,
       "domain": "sodapdf.com",
       "name": "Soda PDF",
       "tested_url": "https://www.sodapdf.com/pdf-merge/",
@@ -15336,7 +15406,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 48,
+      "rank": 49,
       "domain": "luminpdf.com",
       "name": "Lumin PDF",
       "tested_url": "https://www.luminpdf.com/pdf-editor/merge-pdf",
