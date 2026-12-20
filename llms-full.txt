@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-19, RealTest indexes **689 verified product profiles**, **62 active task categories**, and **769 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-20, RealTest indexes **693 verified product profiles**, **62 active task categories**, and **770 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -24,7 +24,7 @@
 - [Audio transcription](https://realtest.org/tasks/audio-transcription/): Compare speech-to-text accuracy, numerical & verification token recall, subtitle timestamp alignment and free limits (25 released, 8 no-login & watermark-free; top: riverside.fm (95/100), audo.ai (89/100), fastscribe.org (88/100))
 - [Text to speech](https://realtest.org/tasks/text-to-speech/): Compare text-to-speech naturalness, acronym & currency pronunciation, duration fidelity and free audio export formats (13 released, 2 no-login & watermark-free; top: elevenlabs.io (99/100), kapwing.com (95/100), fliki.ai (95/100))
 - [Video compression](https://realtest.org/tasks/video-compressor/): Compare video size reduction, resolution retention, audio-visual integrity and free export limits (21 released, 9 no-login & watermark-free; top: rotato.app (98/100), youcompress.com (95/100), apowersoft.com (95/100))
-- [Voice isolation & denoising](https://realtest.org/tasks/voice-isolator/): Compare vocal isolation fidelity, background noise suppression, duration retention and free audio export formats (14 released, 5 no-login & watermark-free; top: elevenlabs.io (97/100), voice.ai (97/100), vidnoz.com (96/100))
+- [Voice isolation & denoising](https://realtest.org/tasks/voice-isolator/): Compare vocal isolation fidelity, background noise suppression, duration retention and free audio export formats (15 released, 6 no-login & watermark-free; top: elevenlabs.io (97/100), voice.ai (97/100), vidnoz.com (96/100))
 - [AI paraphrasing & rewriting](https://realtest.org/tasks/ai-paraphraser/): Compare AI paraphrasing fidelity, factual retention, substantive lexical restructuring and free word-count limits (17 released, 7 no-login & watermark-free; top: grammarly.com (92/100), scribbr.com (88/100), languagetool.org (88/100))
 - [AI content detection](https://realtest.org/tasks/ai-detector/): Compare AI content detection accuracy, AI vs human probability calibration, false positive resistance and free tier limits (15 released, 6 no-login & watermark-free; top: scribbr.com (98/100), sapling.ai (98/100), writehuman.ai (97/100))
 - [Image vectorization](https://realtest.org/tasks/image-vectorizer/): Compare image vectorization fidelity, genuine vector primitive & color layer retention, fake raster embed detection and free limits (16 released, 14 no-login & watermark-free; top: photopea.com (99/100), pngtosvg.com (99/100), vectorpea.com (98/100))
@@ -74,10 +74,10 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 769 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 62 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 770 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 62 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (689 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (62 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (693 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (62 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -86,7 +86,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 769 released reports and 689 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 770 released reports and 693 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -94,7 +94,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (769 Released Assessments Across 62 Categories & 689 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (770 Released Assessments Across 62 Categories & 693 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 79 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -682,7 +682,7 @@
 | #20 | XConvert | `xconvert.com` | **83** (83.1) | — / — | Yes | Yes | MP4 · Output attached | `13s` | 2026-11-06 | XConvert performed solidly in the 1080p video compression benchmark, with its AWS EC2 edge cluster shrinking the 3.97 MB anchor to 3.12 MB in 13.0 seconds (21.57% reduction, 1.28x ratio). It retained 100.0% of the 10.0s duration, 1920x1080 resolution, and original audio with zero logins, no watermarks, and instant server cleanup. | [Profile](https://realtest.org/tools/xconvert.com/#feature-video-compressor) · [Report](https://realtest.org/reviews/video-compressor/xconvert.com/) |
 | #21 | 123apps.com | `123apps.com` | **76** (76.1) | — / — | No | No/Gated | MP4 · Output attached | `1.8s` | 2026-11-05 | Online video resize and conversion utility by 123apps; transcodes and delivers 1080p watermark-free MP4 in 1.80s without login, though default bitrate increases file size. | [Profile](https://realtest.org/tools/123apps.com/#feature-video-compressor) · [Report](https://realtest.org/reviews/video-compressor/123apps.com/) |
 
-## Table 16: Voice isolation & denoising (`voice-isolator` · Fixture `anchor_voiceisolate_v1` · 14 Tools)
+## Table 16: Voice isolation & denoising (`voice-isolator` · Fixture `anchor_voiceisolate_v1` · 15 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | elevenlabs.io | `elevenlabs.io` | **97** (96.7) | — / — | No | No/Gated | MP3 · Output attached | `8.36s` | 2026-11-04 | ElevenLabs Voice Isolator demonstrates studio-grade neural voice isolation. On the 15.0s benchmark audio, server processing took just 8.36s, yielding pristine 44.1kHz 320kbps MP3 audio with 99.9% duration retention and complete noise removal. Free tiers receive 10,000 monthly credits, making it an outstanding utility. | [Profile](https://realtest.org/tools/elevenlabs.io/#feature-voice-isolator) · [Report](https://realtest.org/reviews/voice-isolator/elevenlabs.io/) |
@@ -698,7 +698,8 @@
 | #11 | vocalremoverapp.com | `vocalremoverapp.com` | **91** (91) | — / — | Yes | No/Gated | MP3 · Output attached | `58.69s` | 2026-11-20 | Separates full-length vocals and instrumentals locally in-browser without login, upload, or watermarks (58.69s on cold start due to 125 MB model download); lossless WAV requires paid HQ cloud credits. | [Profile](https://realtest.org/tools/vocalremoverapp.com/#feature-voice-isolator) · [Report](https://realtest.org/reviews/voice-isolator/vocalremoverapp.com/) |
 | #12 | cleanvoice.ai | `cleanvoice.ai` | **91** (91) | — / — | No | No/Gated | MP3 · Output attached | `71.59s` | 2026-11-05 | Cleanvoice AI grants 30 minutes of free signup credit (no credit card; pay-as-you-go $11/5h or subscriptions from $11/mo) and its Clean Audio (Background noise) mode suppresses background noise to -96.8 dBFS (65/65 quality score) while natively exporting a watermark-free 321 kbps MP3 in ~71.6s. | [Profile](https://realtest.org/tools/cleanvoice.ai/#feature-voice-isolator) · [Report](https://realtest.org/reviews/voice-isolator/cleanvoice.ai/) |
 | #13 | backgroundaudioremover.com | `backgroundaudioremover.com` | **90** (89.5) | — / — | Yes | Yes | MP3 · Output attached | `316.8s` | 2026-11-29 | Background Audio Remover's Voice Isolator delivered cleanly on its free, no-login, watermark-free, on-device privacy promise: local Bandit v2 inference exported a 15.1s 44.1kHz stereo 192 kbps MP3 (100% duration retention) with a live 'Keep other sounds' ambient slider. The clear trade-off is speed—on-device ONNX inference took 316.80s (~5.3 min) for a 15-second clip, whereas faster cloud runs require signing in (3 free minutes) or paid packs from $4.99. | [Profile](https://realtest.org/tools/backgroundaudioremover.com/#feature-voice-isolator) · [Report](https://realtest.org/reviews/voice-isolator/backgroundaudioremover.com/) |
-| #14 | auphonic.com | `auphonic.com` | **81** (81.1) | — / — | No | No/Gated | MP3 · Output attached | `38.67s` | 2026-11-05 | Auphonic provides 2 hours of recurring monthly free quota (no credit card) with clear subscription/credit pricing (from $13/mo for 9 hours); its Voice Cleaner suppresses background noise down to -96.5 dBFS (100% noise reduction), though the free tier appends a 6.41s promotional audio jingle to the exported MP3 (21.41s total). | [Profile](https://realtest.org/tools/auphonic.com/#feature-voice-isolator) · [Report](https://realtest.org/reviews/voice-isolator/auphonic.com/) |
+| #14 | videonoiseremover.com | `videonoiseremover.com` | **86** (86.1) | — / — | Yes | Yes | M4A · Output attached | `1.26s` | 2026-12-20 | Video Noise Remover (videonoiseremover.com) offers unlimited, account-free, watermark-free local denoising for files up to 10 minutes alongside crystal-clear Pro pricing ($9.9/mo, $79/yr, $4.9 non-expiring 5h pack) and a 14-day refund policy. In live testing, its browser-local model cleaned the 15s standard anchor in 1.26s with zero bytes uploaded and exported a 48 kHz watermark-free M4A (vocal GT xcorr 0.9757, SNR 3.49 dB) in an ad-free UI; caveats include mono lossy 94 kbps M4A-only audio export (no WAV or separate accompaniment track), default GA/first-party analytics outside the EEA, and undisclosed corporate entity details. | [Profile](https://realtest.org/tools/videonoiseremover.com/#feature-voice-isolator) · [Report](https://realtest.org/reviews/voice-isolator/videonoiseremover.com/) |
+| #15 | auphonic.com | `auphonic.com` | **81** (81.1) | — / — | No | No/Gated | MP3 · Output attached | `38.67s` | 2026-11-05 | Auphonic provides 2 hours of recurring monthly free quota (no credit card) with clear subscription/credit pricing (from $13/mo for 9 hours); its Voice Cleaner suppresses background noise down to -96.5 dBFS (100% noise reduction), though the free tier appends a 6.41s promotional audio jingle to the exported MP3 (21.41s total). | [Profile](https://realtest.org/tools/auphonic.com/#feature-voice-isolator) · [Report](https://realtest.org/reviews/voice-isolator/auphonic.com/) |
 
 ## Table 17: AI paraphrasing & rewriting (`ai-paraphraser` · Fixture `anchor_paraphrase_v1` · 17 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1113,7 +1114,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | eraseclip.com | `eraseclip.com` | **91** (91.2) | — / — | Yes | Yes | MP4 · Output attached | `8.05s` | 2026-12-18 | EraseClip removes stationary video objects locally in-browser with zero login, zero upload, and zero watermark—erasing the crimson pillar in 8.05s at full 1280x720 24fps with audio intact (0.9904 scene coherence) and transparent pricing—though free local exports cap at 2/day (720p, <=30s) and it does not support conversational text-prompt color grading. | [Profile](https://realtest.org/tools/eraseclip.com/#feature-ai-video-editing) · [Report](https://realtest.org/reviews/ai-video-editing/eraseclip.com/) |
 
-## Table 63: Product Profiles & Verified Pricing Index (689 Products, No Cross-Task Average)
+## Table 63: Product Profiles & Verified Pricing Index (693 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1603,6 +1604,7 @@
 | RainSleep | `rainsleep.net` | Free no-signup ambient library & 4-track mixer + 3 free AI credits on sign-up + non-expiring one-time credit packs ($9.99/30 cr, $17.99/60 cr via Creem) | 1 | text-to-speech (90/100) | [rainsleep.net](https://realtest.org/tools/rainsleep.net/) |
 | Raphael AI | `raphael.app` | Subscription + credits | 1 | image-generator (75/100) | [raphael.app](https://realtest.org/tools/raphael.app/) |
 | Raphael AI | `raphaelai.pl` | Free tier + credits | 0 | Pricing & capability edges indexed | [raphaelai.pl](https://realtest.org/tools/raphaelai.pl/) |
+| Rapsona | `rapsona.com` | Paid plans only | 0 | Pricing & capability edges indexed | [rapsona.com](https://realtest.org/tools/rapsona.com/) |
 | Ready Studio | `readystudio.co` | Subscription + credits | 2 | background-remover (59/100), image-resizer (92/100) | [readystudio.co](https://realtest.org/tools/readystudio.co/) |
 | Reclip | `reclip.io` | Subscription + credits | 1 | audio-extractor (84/100) | [reclip.io](https://realtest.org/tools/reclip.io/) |
 | Recraft | `recraft.ai` | Free tier + subscription | 4 | object-remover (89/100), background-remover (75/100), image-upscaler (92/100), image-generator (94/100) | [recraft.ai](https://realtest.org/tools/recraft.ai/) |
@@ -1691,6 +1693,7 @@
 | TinyMusic | `tinymusic.ai` | Subscription + credits | 1 | ai-lyrics-generator (88/100) | [tinymusic.ai](https://realtest.org/tools/tinymusic.ai/) |
 | TinyPNG | `tinypng.com` | Subscription + credits | 1 | image-compressor (93/100) | [tinypng.com](https://realtest.org/tools/tinypng.com/) |
 | TinyWow | `tinywow.com` | Free tier + subscription | 5 | pdf-compress (93/100), pdf-merge-split (95/100), image-compressor (82/100), background-remover (62/100), pdf-to-word (71/100) | [tinywow.com](https://realtest.org/tools/tinywow.com/) |
+| ToneStave | `tonestave.com` | Free 1 full preview/day (no export) + Subscriptions ($19.99/mo+) or Non-expiring Credit Packs ($9.99/1 cr+) | 0 | Pricing & capability edges indexed | [tonestave.com](https://realtest.org/tools/tonestave.com/) |
 | ToolBada | `toolbada.com` | Completely free | 2 | image-compressor (88/100), pdf-merge-split (96/100) | [toolbada.com](https://realtest.org/tools/toolbada.com/) |
 | ToolifyHub.tools | `toolifyhub.tools` | Completely free | 2 | background-remover (69/100), pdf-to-word (93/100) | [toolifyhub.tools](https://realtest.org/tools/toolifyhub.tools/) |
 | ALink Tools | `tools.alinkgram.com` | Completely free | 1 | background-remover (60/100) | [tools.alinkgram.com](https://realtest.org/tools/tools.alinkgram.com/) |
@@ -1743,6 +1746,7 @@
 | VideoBGCut | `videobgcut.com` | Completely free | 1 | video-background-remover (92/100) | [videobgcut.com](https://realtest.org/tools/videobgcut.com/) |
 | VideoCompress.io | `videocompress.io` | Guest up to 1GB + Free account $0/mo (150 credits, 1.5GB, no 4K) + Monthly $4.99–$59.99/mo (3GB–10GB, 4K) | 1 | video-compressor (93/100) | [videocompress.io](https://realtest.org/tools/videocompress.io/) |
 | VideoEditor AI | `videoeditorai.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [videoeditorai.app](https://realtest.org/tools/videoeditorai.app/) |
+| Video Noise Remover | `videonoiseremover.com` | Free up to 10 min (no login, browser-local, no watermark) + Pro for long files ($9.9/mo, $79/yr, or $4.9 non-expiring 5h pack) | 1 | voice-isolator (86/100) | [videonoiseremover.com](https://realtest.org/tools/videonoiseremover.com/) |
 | videosi | `videosi.io` | 1 free watermarked trial image per account (videos paid-only); packs from $8.90 (10 cr), plans from $29.90/mo (unused credits never expire) | 0 | Pricing & capability edges indexed | [videosi.io](https://realtest.org/tools/videosi.io/) |
 | VideoSmaller | `videosmaller.com` | Completely free | 1 | video-compressor (94/100) | [videosmaller.com](https://realtest.org/tools/videosmaller.com/) |
 | Video Transcriber | `videotranscriber.pro` | Free tier + subscription | 0 | Pricing & capability edges indexed | [videotranscriber.pro](https://realtest.org/tools/videotranscriber.pro/) |
@@ -1789,6 +1793,7 @@
 | WriteHuman | `writehuman.ai` | Free tier + subscription | 2 | ai-paraphraser (83/100), ai-detector (97/100) | [writehuman.ai](https://realtest.org/tools/writehuman.ai/) |
 | WXSTACK | `wxstack.cn` | Guest no-login 20 one-time trial credits + task credits / membership (paid pricing gated behind WeChat Mini Program sign-in) | 1 | image-upscaler (74/100) | [wxstack.cn](https://realtest.org/tools/wxstack.cn/) |
 | XConvert | `xconvert.com` | Free tier + subscription | 5 | pdf-compress (94/100), pdf-merge-split (94/100), image-compressor (88/100), pdf-to-word (93/100), video-compressor (83/100) | [xconvert.com](https://realtest.org/tools/xconvert.com/) |
+| Xmas Dance AI | `xmasdanceai.com` | Paid only; one-time credits from $3.99 | 0 | Pricing & capability edges indexed | [xmasdanceai.com](https://realtest.org/tools/xmasdanceai.com/) |
 | Xodo | `xodo.com` | Free tier + subscription | 4 | pdf-compress (94/100), pdf-merge-split (95/100), pdf-ocr (90/100), pdf-to-word (91/100) | [xodo.com](https://realtest.org/tools/xodo.com/) |
 | yeha.ai | `yeha.ai` | Free 1/day (Z-Image Turbo); subs $20/mo+ or packs $9.90+ | 0 | Pricing & capability edges indexed | [yeha.ai](https://realtest.org/tools/yeha.ai/) |
 | YIX | `yix.ai` | Subscription + credits | 1 | image-vectorizer (95/100) | [yix.ai](https://realtest.org/tools/yix.ai/) |
