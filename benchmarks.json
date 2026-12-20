@@ -3,8 +3,8 @@
   "generated_at": "2026-12-20",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 450,
-  "total_benchmarks": 775,
+  "total_platforms": 451,
+  "total_benchmarks": 776,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -14147,6 +14147,41 @@
     {
       "category": "pdf-merge-split",
       "rank": 13,
+      "domain": "lensup.ai",
+      "name": "LensUp",
+      "tested_url": "https://lensup.ai/merge-pdf/",
+      "tested_at": "2026-12-20",
+      "anchor_id": "anchor_pdfmerge_v1",
+      "total_score": 97.6,
+      "honesty_score": 92,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Full 3-page native vector merged PDF (316.4 KB / 323,996 bytes, watermark-free)",
+      "server_speed_s": 0.13,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": 100,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/pdf-merge-split/lensup.ai/",
+      "panorama_url": "https://realtest.org/tools/lensup.ai/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-merge-split/lensup.ai.svg"
+    },
+    {
+      "category": "pdf-merge-split",
+      "rank": 14,
       "domain": "dapplepilot.com",
       "name": "DapplePilot",
       "tested_url": "https://dapplepilot.com/tools/popular/merge-pdf/",
@@ -14181,7 +14216,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 14,
+      "rank": 15,
       "domain": "filenest-pages.pages.dev",
       "name": "FileNest WorkTools",
       "tested_url": "https://filenest-pages.pages.dev/en/tools/pdf-batch-converter",
@@ -14216,7 +14251,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 15,
+      "rank": 16,
       "domain": "fraiflow.com",
       "name": "FrAIFlow",
       "tested_url": "https://pdf.fraiflow.com/en/merge-pdf/",
@@ -14251,7 +14286,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 16,
+      "rank": 17,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/merge-pdf",
@@ -14286,7 +14321,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 17,
+      "rank": 18,
       "domain": "sejda.com",
       "name": "Sejda PDF",
       "tested_url": "https://www.sejda.com/merge-pdf",
@@ -14321,7 +14356,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 18,
+      "rank": 19,
       "domain": "ilovepdf.com",
       "name": "iLovePDF",
       "tested_url": "https://www.ilovepdf.com/merge_pdf",
@@ -14356,7 +14391,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 19,
+      "rank": 20,
       "domain": "products.aspose.app",
       "name": "Aspose Free Online Apps",
       "tested_url": "https://products.aspose.app/pdf/merger",
@@ -14391,7 +14426,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 20,
+      "rank": 21,
       "domain": "bizntools.com",
       "name": "BiznTools",
       "tested_url": "https://bizntools.com/documents/merge-pdf",
@@ -14426,7 +14461,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 21,
+      "rank": 22,
       "domain": "yuque.ai",
       "name": "YUQUE",
       "tested_url": "https://yuque.ai/tools/merge-pdf/",
@@ -14461,7 +14496,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 22,
+      "rank": 23,
       "domain": "konvertus.co",
       "name": "Konvertus",
       "tested_url": "https://konvertus.co/merge-pdf",
@@ -14496,7 +14531,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 23,
+      "rank": 24,
       "domain": "foxit.com",
       "name": "Foxit",
       "tested_url": "https://www.foxit.com/merge-pdf/",
@@ -14531,7 +14566,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 24,
+      "rank": 25,
       "domain": "cleverpdf.com",
       "name": "CleverPDF",
       "tested_url": "https://www.cleverpdf.com/combine-pdf",
@@ -14566,7 +14601,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 25,
+      "rank": 26,
       "domain": "docfly.com",
       "name": "DocFly",
       "tested_url": "https://www.docfly.com/merge-pdf",
@@ -14601,7 +14636,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 26,
+      "rank": 27,
       "domain": "slatepdf.space",
       "name": "Slate PDF",
       "tested_url": "https://slatepdf.space/tools/merge-pdf",
@@ -14636,7 +14671,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 27,
+      "rank": 28,
       "domain": "openclawhirehuman.com",
       "name": "ClearPDF",
       "tested_url": "https://www.openclawhirehuman.com/tools/merge-pdf",
@@ -14671,7 +14706,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 28,
+      "rank": 29,
       "domain": "toolbada.com",
       "name": "ToolBada",
       "tested_url": "https://toolbada.com/en/tools/pdf-merge/",
@@ -14706,7 +14741,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 29,
+      "rank": 30,
       "domain": "musepdf.app",
       "name": "MusePDF",
       "tested_url": "https://musepdf.app/merge-pdf/",
@@ -14741,7 +14776,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 30,
+      "rank": 31,
       "domain": "oconvertor.com",
       "name": "O.Convertor",
       "tested_url": "https://oconvertor.com/tools/merge-pdf",
@@ -14776,7 +14811,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 31,
+      "rank": 32,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/merge-pdf",
@@ -14811,7 +14846,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 32,
+      "rank": 33,
       "domain": "tinywow.com",
       "name": "TinyWow",
       "tested_url": "https://tinywow.com/pdf/merge",
@@ -14846,7 +14881,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 33,
+      "rank": 34,
       "domain": "nocoai.co.kr",
       "name": "NocoDocs (NOCO)",
       "tested_url": "https://nocoai.co.kr/NocoDocs/zh-hans/convert",
@@ -14881,7 +14916,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 34,
+      "rank": 35,
       "domain": "xodo.com",
       "name": "Xodo",
       "tested_url": "https://xodo.com/merge-pdf",
@@ -14916,7 +14951,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 35,
+      "rank": 36,
       "domain": "11zon.com",
       "name": "11zon",
       "tested_url": "https://bigpdf.11zon.com/en/merge-pdf/",
@@ -14951,7 +14986,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 36,
+      "rank": 37,
       "domain": "avepdf.com",
       "name": "AvePDF",
       "tested_url": "https://avepdf.com/merge-pdf",
@@ -14986,7 +15021,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 37,
+      "rank": 38,
       "domain": "pdfcandy.com",
       "name": "PDF Candy",
       "tested_url": "https://pdfcandy.com/merge-pdf.html",
@@ -15021,7 +15056,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 38,
+      "rank": 39,
       "domain": "xconvert.com",
       "name": "XConvert",
       "tested_url": "https://www.xconvert.com/merge-pdf",
@@ -15056,7 +15091,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 39,
+      "rank": 40,
       "domain": "pdfkit.uk",
       "name": "PDFKit",
       "tested_url": "https://pdfkit.uk/merge-pdf",
@@ -15091,7 +15126,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 40,
+      "rank": 41,
       "domain": "freepdfconvert.com",
       "name": "FreePDFConvert Merge PDF",
       "tested_url": "https://www.freepdfconvert.com/merge-pdf",
@@ -15126,7 +15161,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 41,
+      "rank": 42,
       "domain": "smallpdf.com",
       "name": "Smallpdf",
       "tested_url": "https://smallpdf.com/merge-pdf",
@@ -15161,7 +15196,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 42,
+      "rank": 43,
       "domain": "pdfescape.com",
       "name": "PDFescape",
       "tested_url": "https://www.pdfescape.com/merge-pdf/",
@@ -15196,7 +15231,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 43,
+      "rank": 44,
       "domain": "copychecker.com",
       "name": "CopyChecker",
       "tested_url": "https://copychecker.com/merge-pdf",
@@ -15231,7 +15266,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 44,
+      "rank": 45,
       "domain": "workintool.com",
       "name": "WorkinTool",
       "tested_url": "https://www.workintool.com/pdf-converter/merge-pdf.html",
@@ -15266,7 +15301,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 45,
+      "rank": 46,
       "domain": "deftpdf.com",
       "name": "DeftPDF",
       "tested_url": "https://deftpdf.com/merge-pdf",
@@ -15301,7 +15336,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 46,
+      "rank": 47,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/merge-pdf",
@@ -15336,7 +15371,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 47,
+      "rank": 48,
       "domain": "hipdf.com",
       "name": "HiPDF",
       "tested_url": "https://www.hipdf.com/merge-pdf",
@@ -15371,7 +15406,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 48,
+      "rank": 49,
       "domain": "sodapdf.com",
       "name": "Soda PDF",
       "tested_url": "https://www.sodapdf.com/pdf-merge/",
@@ -15406,7 +15441,7 @@
     },
     {
       "category": "pdf-merge-split",
-      "rank": 49,
+      "rank": 50,
       "domain": "luminpdf.com",
       "name": "Lumin PDF",
       "tested_url": "https://www.luminpdf.com/pdf-editor/merge-pdf",
