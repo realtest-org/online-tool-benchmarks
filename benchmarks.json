@@ -3,8 +3,8 @@
   "generated_at": "2026-12-21",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 460,
-  "total_benchmarks": 788,
+  "total_platforms": 461,
+  "total_benchmarks": 790,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -72,7 +72,8 @@
     "unicode-text-styler",
     "ai-video-editing",
     "ai-sound-effect-generator",
-    "audio-to-midi"
+    "audio-to-midi",
+    "qr-code-generator"
   ],
   "benchmarks": [
     {
@@ -27586,6 +27587,41 @@
       "badge_svg_url": "https://realtest.org/badges/unicode-text-styler/conversordeletrasbonitas.org.svg"
     },
     {
+      "category": "unicode-text-styler",
+      "rank": 6,
+      "domain": "generadordelettering.org",
+      "name": "Generador de Lettering",
+      "tested_url": "https://generadordelettering.org/herramientas/conversor-texto",
+      "tested_at": "2026-12-21",
+      "anchor_id": "anchor_unicode_style_v1",
+      "total_score": 92.3,
+      "honesty_score": 79,
+      "capability_score": 98,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "76-char watermark-free UTF-8 styled text (500-character input cap across 72 styles)",
+      "server_speed_s": 0.61,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/unicode-text-styler/generadordelettering.org/",
+      "panorama_url": "https://realtest.org/tools/generadordelettering.org/",
+      "badge_svg_url": "https://realtest.org/badges/unicode-text-styler/generadordelettering.org.svg"
+    },
+    {
       "category": "ai-video-editing",
       "rank": 1,
       "domain": "eraseclip.com",
@@ -27654,6 +27690,41 @@
       "report_url": "https://realtest.org/reviews/audio-to-midi/audiomidi.app/",
       "panorama_url": "https://realtest.org/tools/audiomidi.app/",
       "badge_svg_url": "https://realtest.org/badges/audio-to-midi/audiomidi.app.svg"
+    },
+    {
+      "category": "qr-code-generator",
+      "rank": 1,
+      "domain": "filehana.com",
+      "name": "Filehana",
+      "tested_url": "https://filehana.com/en/qr-code-generator/",
+      "tested_at": "2026-12-21",
+      "anchor_id": "anchor_qrcode_v1",
+      "total_score": 96.2,
+      "honesty_score": 92,
+      "capability_score": 98,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "354x354 PNG (5.9 KB) at default 30 mm width, plus larger print-width presets and lossless Print SVG export",
+      "server_speed_s": 0.38,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/qr-code-generator/filehana.com/",
+      "panorama_url": "https://realtest.org/tools/filehana.com/",
+      "badge_svg_url": "https://realtest.org/badges/qr-code-generator/filehana.com.svg"
     }
   ]
 }
