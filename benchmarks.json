@@ -3,8 +3,8 @@
   "generated_at": "2026-12-21",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 456,
-  "total_benchmarks": 782,
+  "total_platforms": 457,
+  "total_benchmarks": 784,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -71,7 +71,8 @@
     "pixel-art-converter",
     "unicode-text-styler",
     "ai-video-editing",
-    "ai-sound-effect-generator"
+    "ai-sound-effect-generator",
+    "audio-to-midi"
   ],
   "benchmarks": [
     {
@@ -2982,6 +2983,41 @@
     {
       "category": "image-compressor",
       "rank": 5,
+      "domain": "filmlune.com",
+      "name": "FilmLune",
+      "tested_url": "https://filmlune.com/features/image-compress/",
+      "tested_at": "2026-12-21",
+      "anchor_id": "anchor_compress_v1",
+      "total_score": 93.7,
+      "honesty_score": 93,
+      "capability_score": 94,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2048 x 2048 full-resolution watermark-free WebP (276.0 KB at default 78% quality, -93.33%)",
+      "server_speed_s": 0.07,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 37.75,
+        "ssim": 0.9977,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": 93.33,
+        "compression_ratio": 14.99,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-compressor/filmlune.com/",
+      "panorama_url": "https://realtest.org/tools/filmlune.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-compressor/filmlune.com.svg"
+    },
+    {
+      "category": "image-compressor",
+      "rank": 6,
       "domain": "tinypng.com",
       "name": "TinyPNG",
       "tested_url": "https://tinypng.com/",
@@ -3016,7 +3052,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 6,
+      "rank": 7,
       "domain": "imageseoforai.com",
       "name": "Image SEO for AI",
       "tested_url": "https://imageseoforai.com/",
@@ -3051,7 +3087,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 7,
+      "rank": 8,
       "domain": "utilorca.com",
       "name": "Utilorca (Compress Image)",
       "tested_url": "https://utilorca.com/compress-image/",
@@ -3086,7 +3122,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 8,
+      "rank": 9,
       "domain": "cloudconvert.com",
       "name": "CloudConvert Compress PNG",
       "tested_url": "https://cloudconvert.com/compress-png",
@@ -3121,7 +3157,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 9,
+      "rank": 10,
       "domain": "imagedify.com",
       "name": "Imagedify",
       "tested_url": "https://imagedify.com/compress-image",
@@ -3156,7 +3192,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 10,
+      "rank": 11,
       "domain": "cocuyo.ai",
       "name": "Cocuyo",
       "tested_url": "https://cocuyo.ai/en/tools/compress-image/",
@@ -3191,7 +3227,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 11,
+      "rank": 12,
       "domain": "docsmall.com",
       "name": "docsmall",
       "tested_url": "https://docsmall.com/image-compress",
@@ -3226,7 +3262,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 12,
+      "rank": 13,
       "domain": "quickimagekit.com",
       "name": "QuickImageKit Image Compressor",
       "tested_url": "https://www.quickimagekit.com/image-compressor",
@@ -3261,7 +3297,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 13,
+      "rank": 14,
       "domain": "tools.hellokeyboard.com",
       "name": "Hello Keyboard Tools",
       "tested_url": "https://tools.hellokeyboard.com/image-compressor/",
@@ -3296,7 +3332,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 14,
+      "rank": 15,
       "domain": "wecompress.com",
       "name": "WeCompress (Neuxpower NXPowerLite Online Compressor)",
       "tested_url": "https://www.wecompress.com/en/",
@@ -3331,7 +3367,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 15,
+      "rank": 16,
       "domain": "freecreate.app",
       "name": "FreeCreate",
       "tested_url": "https://freecreate.app/image-compressor",
@@ -3366,7 +3402,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 16,
+      "rank": 17,
       "domain": "redketchup.io",
       "name": "RedKetchup Image Compressor",
       "tested_url": "https://redketchup.io/image-compressor",
@@ -3401,7 +3437,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 17,
+      "rank": 18,
       "domain": "filecompressor.dev",
       "name": "FileCompressor",
       "tested_url": "https://filecompressor.dev/compress-image",
@@ -3436,7 +3472,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 18,
+      "rank": 19,
       "domain": "iloveimg.com",
       "name": "iLoveIMG Compress Image",
       "tested_url": "https://www.iloveimg.com/compress-image",
@@ -3471,7 +3507,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 19,
+      "rank": 20,
       "domain": "upscalepics.com",
       "name": "Upscalepics (Image Compressor)",
       "tested_url": "https://upscalepics.com/editor?product=ImageCompressor",
@@ -3506,7 +3542,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 20,
+      "rank": 21,
       "domain": "fujindeai.com",
       "name": "FujinAI",
       "tested_url": "https://www.fujindeai.com/tools/compress-image",
@@ -3541,7 +3577,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 21,
+      "rank": 22,
       "domain": "filenest-pages.pages.dev",
       "name": "FileNest WorkTools",
       "tested_url": "https://filenest-pages.pages.dev/en/tools/compress-images-online",
@@ -3576,7 +3612,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 22,
+      "rank": 23,
       "domain": "ezgif.com",
       "name": "Ezgif",
       "tested_url": "https://ezgif.com/compress-png",
@@ -3611,7 +3647,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 23,
+      "rank": 24,
       "domain": "imageresizer.com",
       "name": "ImageResizer",
       "tested_url": "https://imageresizer.com/image-compressor",
@@ -3646,7 +3682,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 24,
+      "rank": 25,
       "domain": "online-convert.com",
       "name": "Online-Convert Compress PNG",
       "tested_url": "https://www.online-convert.com/image-compressor/compress-png",
@@ -3681,7 +3717,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 25,
+      "rank": 26,
       "domain": "duplichecker.com",
       "name": "DupliChecker Image Compressor",
       "tested_url": "https://www.duplichecker.com/image-compressor.php",
@@ -3716,7 +3752,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 26,
+      "rank": 27,
       "domain": "imagesizefinder.net",
       "name": "Image Size Finder",
       "tested_url": "https://imagesizefinder.net/",
@@ -3751,7 +3787,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 27,
+      "rank": 28,
       "domain": "youcompress.com",
       "name": "YouCompress",
       "tested_url": "https://www.youcompress.com/images/",
@@ -3786,7 +3822,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 28,
+      "rank": 29,
       "domain": "magoduck.com",
       "name": "MAGODUCK",
       "tested_url": "https://magoduck.com/image-compressor/",
@@ -3821,7 +3857,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 29,
+      "rank": 30,
       "domain": "ai.nero.com",
       "name": "Nero AI Image Compressor",
       "tested_url": "https://ai.nero.com/image-compressor",
@@ -3856,7 +3892,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 30,
+      "rank": 31,
       "domain": "imagecompressor.com",
       "name": "Optimizilla (ImageCompressor.com)",
       "tested_url": "https://imagecompressor.com/",
@@ -3891,7 +3927,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 31,
+      "rank": 32,
       "domain": "myonlineimages.top",
       "name": "MyOnlineImages",
       "tested_url": "https://myonlineimages.top/tools/image-compressor/",
@@ -3926,7 +3962,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 32,
+      "rank": 33,
       "domain": "xconvert.com",
       "name": "XConvert Compress PNG",
       "tested_url": "https://www.xconvert.com/compress-png",
@@ -3961,7 +3997,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 33,
+      "rank": 34,
       "domain": "toolbada.com",
       "name": "ToolBada",
       "tested_url": "https://toolbada.com/en/tools/image-compressor/",
@@ -3996,7 +4032,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 34,
+      "rank": 35,
       "domain": "aiseesoft.com",
       "name": "Aiseesoft Free Image Compressor Online",
       "tested_url": "https://www.aiseesoft.com/free-image-compressor/",
@@ -4031,7 +4067,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 35,
+      "rank": 36,
       "domain": "compressor.io",
       "name": "Compressor.io",
       "tested_url": "https://compressor.io/",
@@ -4066,7 +4102,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 36,
+      "rank": 37,
       "domain": "shortpixel.com",
       "name": "ShortPixel Online Image Compressor",
       "tested_url": "https://shortpixel.com/online-image-compression",
@@ -4101,7 +4137,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 37,
+      "rank": 38,
       "domain": "freefileconvert.com",
       "name": "FreeFileConvert",
       "tested_url": "https://freefileconvert.com/compress-image",
@@ -4136,7 +4172,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 38,
+      "rank": 39,
       "domain": "aconvert.com",
       "name": "Aconvert",
       "tested_url": "https://www.aconvert.com/image/compress/",
@@ -4171,7 +4207,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 39,
+      "rank": 40,
       "domain": "resizepixel.com",
       "name": "ResizePixel Image Compressor",
       "tested_url": "https://www.resizepixel.com/reduce-image-in-kb/",
@@ -4206,7 +4242,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 40,
+      "rank": 41,
       "domain": "idpouch.app",
       "name": "IDPouch",
       "tested_url": "https://idpouch.app/tools/compress-id-photo/",
@@ -4241,7 +4277,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 41,
+      "rank": 42,
       "domain": "compress2go.com",
       "name": "Compress2Go (Compress Image)",
       "tested_url": "https://www.compress2go.com/compress-image",
@@ -4276,7 +4312,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 42,
+      "rank": 43,
       "domain": "freeconvert.com",
       "name": "FreeConvert Image Compressor",
       "tested_url": "https://www.freeconvert.com/image-compressor",
@@ -4311,7 +4347,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 43,
+      "rank": 44,
       "domain": "birme.net",
       "name": "BIRME",
       "tested_url": "https://www.birme.net/",
@@ -4346,7 +4382,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 44,
+      "rank": 45,
       "domain": "compressnow.com",
       "name": "CompressNow",
       "tested_url": "https://compressnow.com/",
@@ -4381,7 +4417,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 45,
+      "rank": 46,
       "domain": "bulkresizephotos.com",
       "name": "Bulk Resize Photos",
       "tested_url": "https://bulkresizephotos.com/",
@@ -4416,7 +4452,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 46,
+      "rank": 47,
       "domain": "tinywow.com",
       "name": "TinyWow Compress Image Size",
       "tested_url": "https://tinywow.com/image/compress",
@@ -4451,7 +4487,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 47,
+      "rank": 48,
       "domain": "11zon.com",
       "name": "11zon Image Compressor",
       "tested_url": "https://imagecompressor.11zon.com/en/image-compressor/",
@@ -4486,7 +4522,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 48,
+      "rank": 49,
       "domain": "img2go.com",
       "name": "IMG2GO Compress Image",
       "tested_url": "https://www.img2go.com/compress-image",
@@ -4521,7 +4557,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 49,
+      "rank": 50,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/compress-image",
@@ -4556,7 +4592,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 50,
+      "rank": 51,
       "domain": "meimengai.cn",
       "name": "Meimeng AI",
       "tested_url": "https://www.meimengai.cn/image-compression/",
@@ -4591,7 +4627,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 51,
+      "rank": 52,
       "domain": "imagesizeinkb.com",
       "name": "Reduce Image Size in KB",
       "tested_url": "https://imagesizeinkb.com/",
@@ -4626,7 +4662,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 52,
+      "rank": 53,
       "domain": "tankaisuan-shiji.airythyme20.chatgpt.site",
       "name": "Tankaisuan Photo Limit",
       "tested_url": "https://tankaisuan-shiji.airythyme20.chatgpt.site/photo.html",
@@ -4661,7 +4697,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 53,
+      "rank": 54,
       "domain": "picwish.com",
       "name": "PicWish Image Compressor",
       "tested_url": "https://picwish.com/compress-image",
@@ -4696,7 +4732,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 54,
+      "rank": 55,
       "domain": "pixshrinks.com",
       "name": "PixShrinks",
       "tested_url": "https://pixshrinks.com/bulk-image-compressor",
@@ -4731,7 +4767,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 55,
+      "rank": 56,
       "domain": "resizebatch.com",
       "name": "ResizeBatch",
       "tested_url": "https://resizebatch.com/image-compressor",
@@ -4766,7 +4802,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 56,
+      "rank": 57,
       "domain": "handonweb.com",
       "name": "Hand On Web Image Compressor",
       "tested_url": "https://www.handonweb.com/tools/image-compressor",
@@ -4801,7 +4837,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 57,
+      "rank": 58,
       "domain": "qdcto.com",
       "name": "Qdcto",
       "tested_url": "https://qdcto.com/pages/image_compressor.html",
@@ -4836,7 +4872,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 58,
+      "rank": 59,
       "domain": "fotor.com",
       "name": "Fotor Free Image Compressor",
       "tested_url": "https://www.fotor.com/features/image-compressor/",
@@ -4871,7 +4907,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 59,
+      "rank": 60,
       "domain": "kraken.io",
       "name": "Kraken.io Web Interface",
       "tested_url": "https://kraken.io/web-interface",
@@ -23177,6 +23213,41 @@
     {
       "category": "image-resizer",
       "rank": 7,
+      "domain": "filmlune.com",
+      "name": "FilmLune",
+      "tested_url": "https://filmlune.com/features/image-resize/",
+      "tested_at": "2026-12-21",
+      "anchor_id": "anchor_imgrsz_v1",
+      "total_score": 95.1,
+      "honesty_score": 94,
+      "capability_score": 95.5,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Exact 1200 x 800 watermark-free native PNG (59.5 KB, 3:2 aspect ratio preserved)",
+      "server_speed_s": 0.17,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 41.81,
+        "ssim": 0.9986,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-resizer/filmlune.com/",
+      "panorama_url": "https://realtest.org/tools/filmlune.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-resizer/filmlune.com.svg"
+    },
+    {
+      "category": "image-resizer",
+      "rank": 8,
       "domain": "imagesplitterlab.com",
       "name": "ImageSplitterLab",
       "tested_url": "https://imagesplitterlab.com/image-resizer/",
@@ -23211,7 +23282,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 8,
+      "rank": 9,
       "domain": "cocuyo.ai",
       "name": "Cocuyo",
       "tested_url": "https://cocuyo.ai/en/tools/resize-image/",
@@ -23246,7 +23317,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 9,
+      "rank": 10,
       "domain": "monipix.com",
       "name": "Monipix",
       "tested_url": "https://monipix.com/tools/image-resizer",
@@ -23281,7 +23352,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 10,
+      "rank": 11,
       "domain": "fujindeai.com",
       "name": "FujinAI",
       "tested_url": "https://www.fujindeai.com/tools/resize-image",
@@ -23316,7 +23387,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 11,
+      "rank": 12,
       "domain": "thumbglance.com",
       "name": "ThumbGlance",
       "tested_url": "https://thumbglance.com/youtube-thumbnail-resizer",
@@ -23351,7 +23422,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 12,
+      "rank": 13,
       "domain": "beampetal.com",
       "name": "BeamPetal",
       "tested_url": "https://beampetal.com/tools/product-image-resizer",
@@ -23386,7 +23457,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 13,
+      "rank": 14,
       "domain": "bizntools.com",
       "name": "BiznTools",
       "tested_url": "https://bizntools.com/images/image-resizer",
@@ -23421,7 +23492,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 14,
+      "rank": 15,
       "domain": "socialecho.net",
       "name": "SocialEcho (Image Resizer)",
       "tested_url": "https://www.socialecho.net/free-tools/image-resizer/",
@@ -23456,7 +23527,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 15,
+      "rank": 16,
       "domain": "ads.brevo.com",
       "name": "Ad Studio by Brevo",
       "tested_url": "https://ads.brevo.com/tools/instagram-image-resizer",
@@ -23491,7 +23562,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 16,
+      "rank": 17,
       "domain": "filenest-pages.pages.dev",
       "name": "FileNest WorkTools",
       "tested_url": "https://filenest-pages.pages.dev/en/tools/image-resizer",
@@ -23526,7 +23597,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 17,
+      "rank": 18,
       "domain": "myonlineimages.top",
       "name": "MyOnlineImages",
       "tested_url": "https://myonlineimages.top/tools/image-resizer/",
@@ -23561,7 +23632,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 18,
+      "rank": 19,
       "domain": "readystudio.co",
       "name": "Ready Studio",
       "tested_url": "https://www.readystudio.co/everyday#edit-photo",
@@ -23596,7 +23667,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 19,
+      "rank": 20,
       "domain": "utility-lab-preview.zoeejada0033.workers.dev",
       "name": "Utility Lab",
       "tested_url": "https://utility-lab-preview.zoeejada0033.workers.dev/images",
@@ -23631,7 +23702,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 20,
+      "rank": 21,
       "domain": "imgmov.com",
       "name": "imgmov",
       "tested_url": "https://imgmov.com/zh/resize-image-for-ai-video",
