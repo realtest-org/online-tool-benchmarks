@@ -3,8 +3,8 @@
   "generated_at": "2026-12-22",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 464,
-  "total_benchmarks": 793,
+  "total_platforms": 465,
+  "total_benchmarks": 794,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -5959,6 +5959,41 @@
     {
       "category": "pdf-to-word",
       "rank": 29,
+      "domain": "pdf-file.com",
+      "name": "PDF-File.com",
+      "tested_url": "https://pdf-file.com/pdf-to-word",
+      "tested_at": "2026-12-22",
+      "anchor_id": "anchor_pdf2word_v1",
+      "total_score": 81.5,
+      "honesty_score": 92,
+      "capability_score": 77,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Two-page editable OOXML .docx (10.5 KB, 100% text retention, 0 raster images, watermark-free; tables flattened into plain text paragraphs with table_count=0)",
+      "server_speed_s": 0.52,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": 100,
+        "table_cell_count": 0
+      },
+      "report_url": "https://realtest.org/reviews/pdf-to-word/pdf-file.com/",
+      "panorama_url": "https://realtest.org/tools/pdf-file.com/",
+      "badge_svg_url": "https://realtest.org/badges/pdf-to-word/pdf-file.com.svg"
+    },
+    {
+      "category": "pdf-to-word",
+      "rank": 30,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/pdf-to-word",
@@ -5993,7 +6028,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 30,
+      "rank": 31,
       "domain": "ocr2edit.com",
       "name": "OCR2Edit",
       "tested_url": "https://www.ocr2edit.com/pdf-to-word",
@@ -6028,7 +6063,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 31,
+      "rank": 32,
       "domain": "anyconv.com",
       "name": "AnyConv",
       "tested_url": "https://anyconv.com/pdf-to-docx-converter/",
@@ -6063,7 +6098,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 32,
+      "rank": 33,
       "domain": "aconvert.com",
       "name": "Aconvert",
       "tested_url": "https://www.aconvert.com/pdf/pdf-to-doc/",
@@ -6098,7 +6133,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 33,
+      "rank": 34,
       "domain": "pdf2go.com",
       "name": "PDF2Go",
       "tested_url": "https://www.pdf2go.com/pdf-to-word",
@@ -6133,7 +6168,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 34,
+      "rank": 35,
       "domain": "online-convert.com",
       "name": "Online-Convert (PDF to Word)",
       "tested_url": "https://www.online-convert.com/ocr/pdf-to-word",
@@ -6168,7 +6203,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 35,
+      "rank": 36,
       "domain": "lightpdf.com",
       "name": "LightPDF",
       "tested_url": "https://lightpdf.com/pdf-to-word",
@@ -6203,7 +6238,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 36,
+      "rank": 37,
       "domain": "pdfkit.uk",
       "name": "PDFKit",
       "tested_url": "https://pdfkit.uk/pdf-to-docx",
@@ -6238,7 +6273,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 37,
+      "rank": 38,
       "domain": "avepdf.com",
       "name": "AvePDF PDF to Word (by Nutrient / Orpalis)",
       "tested_url": "https://avepdf.com/en/pdf-to-word",
@@ -6273,7 +6308,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 38,
+      "rank": 39,
       "domain": "pdfescape.com",
       "name": "PDFescape (PDF to Word)",
       "tested_url": "https://www.pdfescape.com/pdf-to-word/",
@@ -6308,7 +6343,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 39,
+      "rank": 40,
       "domain": "sejda.com",
       "name": "Sejda PDF to Word",
       "tested_url": "https://www.sejda.com/pdf-to-word",
@@ -6343,7 +6378,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 40,
+      "rank": 41,
       "domain": "copychecker.com",
       "name": "CopyChecker PDF to Word",
       "tested_url": "https://copychecker.com/pdf-to-word",
@@ -6378,7 +6413,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 41,
+      "rank": 42,
       "domain": "11zon.com",
       "name": "11zon PDF to Word Converter",
       "tested_url": "https://bigpdf.11zon.com/en/pdf-to-word",
@@ -6413,7 +6448,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 42,
+      "rank": 43,
       "domain": "tinywow.com",
       "name": "TinyWow PDF to Word",
       "tested_url": "https://tinywow.com/pdf/to-word",
@@ -6448,7 +6483,7 @@
     },
     {
       "category": "pdf-to-word",
-      "rank": 43,
+      "rank": 44,
       "domain": "hipdf.com",
       "name": "Wondershare HiPDF",
       "tested_url": "https://www.hipdf.com/pdf-to-word",
