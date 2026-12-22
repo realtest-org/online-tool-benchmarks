@@ -1,13 +1,13 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-22, RealTest indexes **722 verified product profiles**, **65 active task categories**, and **794 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-22, RealTest indexes **724 verified product profiles**, **66 active task categories**, and **796 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
 - **Current Pricing Separated from Historical Benchmarks**: Product profiles carry structured pricing plans verified against archived official captures without altering historical benchmark scores or test dates.
 - **Traceable Native Evidence**: Every released score binds to a versioned Ground-Truth fixture (`anchor_*_v1`), a native exported artifact, network-observed server wait time, and a seven-aspect editorial assessment.
 
-## Task Benchmark Hubs (65 Active Categories)
+## Task Benchmark Hubs (66 Active Categories)
 
 - [Background removal](https://realtest.org/tasks/background-remover/): Remove backgrounds. Compare edges, exports and pricing (79 released, 51 no-login & watermark-free; top: canva.com (95/100), photopea.com (93/100), Clipdrop (91/100))
 - [Image compression](https://realtest.org/tasks/image-compressor/): Compare file size, visual quality and export formats (61 released, 53 no-login & watermark-free; top: Squoosh (97/100), JPEG-Optimizer (95/100), picresize.com (95/100))
@@ -74,13 +74,14 @@
 - [AI Video Editor](https://realtest.org/tasks/ai-video-editing/): Compare AI conversational and browser video editors on editing the 720p 4.0s coastal sailboat & right-pillar master (anchor_video_edit_v1): real edit application (edit_applied), preserved scene & moving-subject coherence (scene_coherence_corr), resolution/duration/FPS retention, and free unwatermarked export limits (1 released, 1 no-login & watermark-free; top: eraseclip.com (91/100))
 - [Audio to MIDI](https://realtest.org/tasks/audio-to-midi/): Compare online audio-to-MIDI transcription tools on the 8.0s 44.1kHz 120 BPM piano melody & polyphonic chords master (anchor_audiotomidi_v1, 21 labeled notes including F#4 and 4 chords): SMF container validity, exact note pitch+onset F1 (note_f1_pct), pitch-class F1, polyphony detection, and free native .mid export limits (1 released, 1 no-login & watermark-free; top: audiomidi.app (92/100))
 - [QR code generator](https://realtest.org/tasks/qr-code-generator/): Compare online QR code generators on the 64-byte static URL master (anchor_qrcode_v1): deterministic ISO/IEC 18004 decodability, exact static payload preservation (catching silent expiring redirect-shortlink hijacking), quiet-zone width in modules, WCAG contrast ratio, export resolution, and free no-expiration export limits (3 released, 3 no-login & watermark-free; top: filehana.com (96/100), styleqrcode.com (96/100), myonlinetools.top (95/100))
+- [Tattoo stencil maker](https://realtest.org/tasks/tattoo-stencil-maker/): Compare online tattoo stencil makers on the 1024x1024 multi-color rose, crescent & dagger flash master (anchor_stencil_v1): linework edge F1 against exact GT contours (edge_f1_score), monochrome & paper-background stripping purity (monochrome_purity_pct, supporting B&W and thermal purple stencils), stencil verification (stencil_applied), resolution retention, and free unwatermarked export limits (2 released, 2 no-login & watermark-free; top: stencilmaker.app (98/100), stenciltool.com (97/100))
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 794 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 65 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 796 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 66 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (722 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (65 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (724 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (66 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -89,7 +90,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 794 released reports and 722 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 796 released reports and 724 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -97,7 +98,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (794 Released Assessments Across 65 Categories & 722 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (796 Released Assessments Across 66 Categories & 724 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 79 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1153,7 +1154,13 @@
 | #2 | styleqrcode.com | `styleqrcode.com` | **96** (95.5) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.05s` | 2026-12-22 | StyleQRCode's Static mode generates exact-payload QR codes locally in 0.05s with no login or ads, exporting print-ready 1,024x1,024 watermark-free PNGs by default (up to 4,096 px and SVG/PDF/EPS free) alongside transparent pricing; its minor trade-offs are a slightly tight 2.73-module default quiet zone and site-wide Clarity analytics. | [Profile](https://realtest.org/tools/styleqrcode.com/#feature-qr-code-generator) · [Report](https://realtest.org/reviews/qr-code-generator/styleqrcode.com/) |
 | #3 | myonlinetools.top | `myonlinetools.top` | **95** (94.8) | — / — | Yes | Yes | 256 × 256 · PNG | `0.02s` | 2026-12-22 | MyOnlineTools QR Code Generator renders exact-payload static QR codes locally in 0.02s with zero uploads, no ads, 7.0-module quiet zones, 21.0:1 contrast, and free PNG/SVG downloads; its main trade-offs are a small 256x256 default PNG size (adjustable manually or via SVG) and an undisclosed operator entity with baseline site analytics. | [Profile](https://realtest.org/tools/myonlinetools.top/#feature-qr-code-generator) · [Report](https://realtest.org/reviews/qr-code-generator/myonlinetools.top/) |
 
-## Table 66: Product Profiles & Verified Pricing Index (722 Products, No Cross-Task Average)
+## Table 66: Tattoo stencil maker (`tattoo-stencil-maker` · Fixture `anchor_stencil_v1` · 2 Tools)
+| # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| #1 | stencilmaker.app | `stencilmaker.app` | **98** (97.6) | — / — | Yes | Yes | PDF · Output attached | `1.05s` | 2026-12-22 | Zero-tracker, zero-upload local Web Worker tattoo stencil editor (1.05s LINE ART render; guest first export delivers unwatermarked actual-size A4 PDF with 1024x1024 lossless linework at 100.0% edge F1 and 97.1% monochrome purity, scoring 98), limited mainly by the one-download guest cap before free signup and paid gating on SVG/DXF vectors and >3-layer tiling. | [Profile](https://realtest.org/tools/stencilmaker.app/#feature-tattoo-stencil-maker) · [Report](https://realtest.org/reviews/tattoo-stencil-maker/stencilmaker.app/) |
+| #2 | stenciltool.com | `stenciltool.com` | **97** (97.2) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.25s` | 2026-12-22 | Account-free, 100% free browser-local stencil converter (0.25s zero-upload 1024x1024 watermark-free PNG & vector SVG, achieving 100.0% edge F1 and 97.3% monochrome purity in Outline mode, scoring 97), limited mainly by needing manual switch from Solid fill to Outline for colored art and undisclosed operator contact/entity. | [Profile](https://realtest.org/tools/stenciltool.com/#feature-tattoo-stencil-maker) · [Report](https://realtest.org/reviews/tattoo-stencil-maker/stenciltool.com/) |
+
+## Table 67: Product Profiles & Verified Pricing Index (724 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1737,6 +1744,8 @@
 | StealthGPT | `stealthgpt.ai` | Free tier + subscription | 2 | ai-paraphraser (79/100), ai-detector (56/100) | [stealthgpt.ai](https://realtest.org/tools/stealthgpt.ai/) |
 | StealthWriter | `stealthwriter.ai` | Free tier + subscription | 2 | ai-paraphraser (87/100), ai-detector (96/100) | [stealthwriter.ai](https://realtest.org/tools/stealthwriter.ai/) |
 | StemTab | `stemtab.app` | 5-min free online preview (exports require paid minutes); non-expiring web packs from $9.98/15 min, no subscription | 0 | Pricing & capability edges indexed | [stemtab.app](https://realtest.org/tools/stemtab.app/) |
+| StencilMaker.app | `stencilmaker.app` | Subscription + credits | 1 | tattoo-stencil-maker (98/100) | [stencilmaker.app](https://realtest.org/tools/stencilmaker.app/) |
+| Stenciltool | `stenciltool.com` | Completely free | 1 | tattoo-stencil-maker (97/100) | [stenciltool.com](https://realtest.org/tools/stenciltool.com/) |
 | Stivio | `stivio.ai` | Subscription + credits | 1 | image-to-video (86/100) | [stivio.ai](https://realtest.org/tools/stivio.ai/) |
 | StyleQRCode | `styleqrcode.com` | Subscription + credits | 1 | qr-code-generator (96/100) | [styleqrcode.com](https://realtest.org/tools/styleqrcode.com/) |
 | StyleSVG | `stylesvg.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [stylesvg.com](https://realtest.org/tools/stylesvg.com/) |

@@ -3,8 +3,8 @@
   "generated_at": "2026-12-22",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 465,
-  "total_benchmarks": 794,
+  "total_platforms": 467,
+  "total_benchmarks": 796,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -73,7 +73,8 @@
     "ai-video-editing",
     "ai-sound-effect-generator",
     "audio-to-midi",
-    "qr-code-generator"
+    "qr-code-generator",
+    "tattoo-stencil-maker"
   ],
   "benchmarks": [
     {
@@ -27865,6 +27866,76 @@
       "report_url": "https://realtest.org/reviews/qr-code-generator/myonlinetools.top/",
       "panorama_url": "https://realtest.org/tools/myonlinetools.top/",
       "badge_svg_url": "https://realtest.org/badges/qr-code-generator/myonlinetools.top.svg"
+    },
+    {
+      "category": "tattoo-stencil-maker",
+      "rank": 1,
+      "domain": "stencilmaker.app",
+      "name": "StencilMaker.app",
+      "tested_url": "https://stencilmaker.app/tattoo-stencil-maker",
+      "tested_at": "2026-12-22",
+      "anchor_id": "anchor_stencil_v1",
+      "total_score": 97.6,
+      "honesty_score": 92,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Actual-size A4 printable PDF embedding full 1024x1024 lossless linework (84.2 KB, watermark-free); free PNG option also offered, while SVG/Cricut/DXF require Pro",
+      "server_speed_s": 1.05,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/tattoo-stencil-maker/stencilmaker.app/",
+      "panorama_url": "https://realtest.org/tools/stencilmaker.app/",
+      "badge_svg_url": "https://realtest.org/badges/tattoo-stencil-maker/stencilmaker.app.svg"
+    },
+    {
+      "category": "tattoo-stencil-maker",
+      "rank": 2,
+      "domain": "stenciltool.com",
+      "name": "Stenciltool",
+      "tested_url": "https://stenciltool.com/tool",
+      "tested_at": "2026-12-22",
+      "anchor_id": "anchor_stencil_v1",
+      "total_score": 97.2,
+      "honesty_score": 91,
+      "capability_score": 99.8,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1024x1024 lossless PNG (116 KB, 100% native resolution retention) plus free vector SVG",
+      "server_speed_s": 0.25,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/tattoo-stencil-maker/stenciltool.com/",
+      "panorama_url": "https://realtest.org/tools/stenciltool.com/",
+      "badge_svg_url": "https://realtest.org/badges/tattoo-stencil-maker/stenciltool.com.svg"
     }
   ]
 }
