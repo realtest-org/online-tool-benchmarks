@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-22, RealTest indexes **724 verified product profiles**, **66 active task categories**, and **796 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-22, RealTest indexes **728 verified product profiles**, **66 active task categories**, and **797 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -74,14 +74,14 @@
 - [AI Video Editor](https://realtest.org/tasks/ai-video-editing/): Compare AI conversational and browser video editors on editing the 720p 4.0s coastal sailboat & right-pillar master (anchor_video_edit_v1): real edit application (edit_applied), preserved scene & moving-subject coherence (scene_coherence_corr), resolution/duration/FPS retention, and free unwatermarked export limits (1 released, 1 no-login & watermark-free; top: eraseclip.com (91/100))
 - [Audio to MIDI](https://realtest.org/tasks/audio-to-midi/): Compare online audio-to-MIDI transcription tools on the 8.0s 44.1kHz 120 BPM piano melody & polyphonic chords master (anchor_audiotomidi_v1, 21 labeled notes including F#4 and 4 chords): SMF container validity, exact note pitch+onset F1 (note_f1_pct), pitch-class F1, polyphony detection, and free native .mid export limits (1 released, 1 no-login & watermark-free; top: audiomidi.app (92/100))
 - [QR code generator](https://realtest.org/tasks/qr-code-generator/): Compare online QR code generators on the 64-byte static URL master (anchor_qrcode_v1): deterministic ISO/IEC 18004 decodability, exact static payload preservation (catching silent expiring redirect-shortlink hijacking), quiet-zone width in modules, WCAG contrast ratio, export resolution, and free no-expiration export limits (3 released, 3 no-login & watermark-free; top: filehana.com (96/100), styleqrcode.com (96/100), myonlinetools.top (95/100))
-- [Tattoo stencil maker](https://realtest.org/tasks/tattoo-stencil-maker/): Compare online tattoo stencil makers on the 1024x1024 multi-color rose, crescent & dagger flash master (anchor_stencil_v1): linework edge F1 against exact GT contours (edge_f1_score), monochrome & paper-background stripping purity (monochrome_purity_pct, supporting B&W and thermal purple stencils), stencil verification (stencil_applied), resolution retention, and free unwatermarked export limits (2 released, 2 no-login & watermark-free; top: stencilmaker.app (98/100), stenciltool.com (97/100))
+- [Tattoo stencil maker](https://realtest.org/tasks/tattoo-stencil-maker/): Compare online tattoo stencil makers on the 1024x1024 multi-color rose, crescent & dagger flash master (anchor_stencil_v1): linework edge F1 against exact GT contours (edge_f1_score), monochrome & paper-background stripping purity (monochrome_purity_pct, supporting B&W and thermal purple stencils), stencil verification (stencil_applied), resolution retention, and free unwatermarked export limits (3 released, 3 no-login & watermark-free; top: patchwork-tattoos.com (98/100), stencilmaker.app (98/100), stenciltool.com (97/100))
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 796 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 66 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 797 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 66 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (724 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (66 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (728 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (66 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -90,7 +90,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 796 released reports and 724 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 797 released reports and 728 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -98,7 +98,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (796 Released Assessments Across 66 Categories & 724 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (797 Released Assessments Across 66 Categories & 728 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 79 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1154,13 +1154,14 @@
 | #2 | styleqrcode.com | `styleqrcode.com` | **96** (95.5) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.05s` | 2026-12-22 | StyleQRCode's Static mode generates exact-payload QR codes locally in 0.05s with no login or ads, exporting print-ready 1,024x1,024 watermark-free PNGs by default (up to 4,096 px and SVG/PDF/EPS free) alongside transparent pricing; its minor trade-offs are a slightly tight 2.73-module default quiet zone and site-wide Clarity analytics. | [Profile](https://realtest.org/tools/styleqrcode.com/#feature-qr-code-generator) · [Report](https://realtest.org/reviews/qr-code-generator/styleqrcode.com/) |
 | #3 | myonlinetools.top | `myonlinetools.top` | **95** (94.8) | — / — | Yes | Yes | 256 × 256 · PNG | `0.02s` | 2026-12-22 | MyOnlineTools QR Code Generator renders exact-payload static QR codes locally in 0.02s with zero uploads, no ads, 7.0-module quiet zones, 21.0:1 contrast, and free PNG/SVG downloads; its main trade-offs are a small 256x256 default PNG size (adjustable manually or via SVG) and an undisclosed operator entity with baseline site analytics. | [Profile](https://realtest.org/tools/myonlinetools.top/#feature-qr-code-generator) · [Report](https://realtest.org/reviews/qr-code-generator/myonlinetools.top/) |
 
-## Table 66: Tattoo stencil maker (`tattoo-stencil-maker` · Fixture `anchor_stencil_v1` · 2 Tools)
+## Table 66: Tattoo stencil maker (`tattoo-stencil-maker` · Fixture `anchor_stencil_v1` · 3 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| #1 | stencilmaker.app | `stencilmaker.app` | **98** (97.6) | — / — | Yes | Yes | PDF · Output attached | `1.05s` | 2026-12-22 | Zero-tracker, zero-upload local Web Worker tattoo stencil editor (1.05s LINE ART render; guest first export delivers unwatermarked actual-size A4 PDF with 1024x1024 lossless linework at 100.0% edge F1 and 97.1% monochrome purity, scoring 98), limited mainly by the one-download guest cap before free signup and paid gating on SVG/DXF vectors and >3-layer tiling. | [Profile](https://realtest.org/tools/stencilmaker.app/#feature-tattoo-stencil-maker) · [Report](https://realtest.org/reviews/tattoo-stencil-maker/stencilmaker.app/) |
-| #2 | stenciltool.com | `stenciltool.com` | **97** (97.2) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.25s` | 2026-12-22 | Account-free, 100% free browser-local stencil converter (0.25s zero-upload 1024x1024 watermark-free PNG & vector SVG, achieving 100.0% edge F1 and 97.3% monochrome purity in Outline mode, scoring 97), limited mainly by needing manual switch from Solid fill to Outline for colored art and undisclosed operator contact/entity. | [Profile](https://realtest.org/tools/stenciltool.com/#feature-tattoo-stencil-maker) · [Report](https://realtest.org/reviews/tattoo-stencil-maker/stenciltool.com/) |
+| #1 | patchwork-tattoos.com | `patchwork-tattoos.com` | **98** (97.9) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.05s` | 2026-12-22 | Account-free, zero-upload, unlimited browser-local tattoo stencil maker (0.05s render delivering full 1024x1024 unwatermarked PNG alongside free SVG outline vectors and ruler-calibrated tiled PDFs at 100.0% edge F1 and 97.1% monochrome purity, scoring 98), with trade-offs limited to default non-EEA Microsoft Clarity telemetry, undisclosed corporate entity, and optional 10-credit AI cleanup for cluttered photos. | [Profile](https://realtest.org/tools/patchwork-tattoos.com/#feature-tattoo-stencil-maker) · [Report](https://realtest.org/reviews/tattoo-stencil-maker/patchwork-tattoos.com/) |
+| #2 | stencilmaker.app | `stencilmaker.app` | **98** (97.6) | — / — | Yes | Yes | PDF · Output attached | `1.05s` | 2026-12-22 | Zero-tracker, zero-upload local Web Worker tattoo stencil editor (1.05s LINE ART render; guest first export delivers unwatermarked actual-size A4 PDF with 1024x1024 lossless linework at 100.0% edge F1 and 97.1% monochrome purity, scoring 98), limited mainly by the one-download guest cap before free signup and paid gating on SVG/DXF vectors and >3-layer tiling. | [Profile](https://realtest.org/tools/stencilmaker.app/#feature-tattoo-stencil-maker) · [Report](https://realtest.org/reviews/tattoo-stencil-maker/stencilmaker.app/) |
+| #3 | stenciltool.com | `stenciltool.com` | **97** (97.2) | — / — | Yes | Yes | 1024 × 1024 · PNG | `0.25s` | 2026-12-22 | Account-free, 100% free browser-local stencil converter (0.25s zero-upload 1024x1024 watermark-free PNG & vector SVG, achieving 100.0% edge F1 and 97.3% monochrome purity in Outline mode, scoring 97), limited mainly by needing manual switch from Solid fill to Outline for colored art and undisclosed operator contact/entity. | [Profile](https://realtest.org/tools/stenciltool.com/#feature-tattoo-stencil-maker) · [Report](https://realtest.org/reviews/tattoo-stencil-maker/stenciltool.com/) |
 
-## Table 67: Product Profiles & Verified Pricing Index (724 Products, No Cross-Task Average)
+## Table 67: Product Profiles & Verified Pricing Index (728 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1501,6 +1502,7 @@
 | Luvvoice | `luvvoice.com` | Subscription + credits | 1 | text-to-speech (87/100) | [luvvoice.com](https://realtest.org/tools/luvvoice.com/) |
 | Maestra | `maestra.ai` | Free tier + subscription | 1 | ai-dubbing (96/100) | [maestra.ai](https://realtest.org/tools/maestra.ai/) |
 | Mage | `mage.space` | Subscription + credits | 4 | image-to-video (90/100), image-upscaler (90/100), image-generator (85/100), object-remover (89/100) | [mage.space](https://realtest.org/tools/mage.space/) |
+| MAGI-2.AI Studio | `magi-2ai.online` | Paid plans only | 0 | Pricing & capability edges indexed | [magi-2ai.online](https://realtest.org/tools/magi-2ai.online/) |
 | Magi2 | `magi2.info` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2.info](https://realtest.org/tools/magi2.info/) |
 | Magi-2 Video | `magi2.video` | 10 free signup credits (watermarked); plans $14.90/mo or $12.90+ packs | 0 | Pricing & capability edges indexed | [magi2.video](https://realtest.org/tools/magi2.video/) |
 | Magi2AI | `magi2ai.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2ai.com](https://realtest.org/tools/magi2ai.com/) |
@@ -1557,6 +1559,7 @@
 | MyPetClip | `mypetclip.com` | Paid plans only | 0 | Pricing & capability edges indexed | [mypetclip.com](https://realtest.org/tools/mypetclip.com/) |
 | MyStyleLens | `mystylelens.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [mystylelens.com](https://realtest.org/tools/mystylelens.com/) |
 | NanoAPI | `nanoapi.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [nanoapi.ai](https://realtest.org/tools/nanoapi.ai/) |
+| Nano Banana 3 (nanobanana-3.io) | `nanobanana-3.io` | 15 free credits with Google sign-in (3× 1K images, no visible watermark); non-expiring credit packs from $9.90/100 cr; Monthly $29.90–$99.90/mo or Yearly $100–$599/yr | 0 | Pricing & capability edges indexed | [nanobanana-3.io](https://realtest.org/tools/nanobanana-3.io/) |
 | Nano Banana Pro | `nanobananai.pro` | Hybrid subscriptions & one-time credit packs (homepage claims Free Trial Available, but /pricing omits any free tier or trial credit count) | 0 | Pricing & capability edges indexed | [nanobananai.pro](https://realtest.org/tools/nanobananai.pro/) |
 | Nano Banana 3 Studio | `nanobananapro3.org` | 6 free signup credits (1/IP lifetime; covers one 1K run); $19/$39/$69 monthly, $180/$234/$588 yearly, plus 180-day credit packs $29.90–$99.90 | 0 | Pricing & capability edges indexed | [nanobananapro3.org](https://realtest.org/tools/nanobananapro3.org/) |
 | Nanonets | `nanonets.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [nanonets.com](https://realtest.org/tools/nanonets.com/) |
@@ -1565,6 +1568,7 @@
 | Netus AI | `netus.ai` | Free tier + subscription | 3 | ai-paraphraser (83/100), ai-detector (47/100), ai-summarizer (68/100) | [netus.ai](https://realtest.org/tools/netus.ai/) |
 | neural.love | `neural.love` | Subscription + credits | 2 | image-upscaler (65/100), image-generator (86/100) | [neural.love](https://realtest.org/tools/neural.love/) |
 | NewOCR | `newocr.com` | Completely free | 1 | pdf-ocr (78/100) | [newocr.com](https://realtest.org/tools/newocr.com/) |
+| New Year's With Friends | `newyearswithfriends.com` | Free core capsule & 9:16 Story exports; optional one-time keepsake packs from $9.99 (no subscription) | 0 | Pricing & capability edges indexed | [newyearswithfriends.com](https://realtest.org/tools/newyearswithfriends.com/) |
 | Next3D | `next3d.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [next3d.ai](https://realtest.org/tools/next3d.ai/) |
 | Nightcore Tools | `nightcore.tools` | Completely free, no sign-up, browser-local processing (no paid tiers) | 1 | audio-pitch-tempo (98/100) | [nightcore.tools](https://realtest.org/tools/nightcore.tools/) |
 | NocoDocs (NOCO) | `nocoai.co.kr` | Free, no-signup (ad-supported via Google AdSense; viewer, converter, and AI text check run locally on-device) | 2 | pdf-merge-split (95/100), pdf-editor (47/100) | [nocoai.co.kr](https://realtest.org/tools/nocoai.co.kr/) |
@@ -1594,6 +1598,7 @@
 | Pain in the Agent | `painintheagent.com` | Free trial (3 runs × 500 chars) + $5/month subscription (100K chars/month) | 0 | Pricing & capability edges indexed | [painintheagent.com](https://realtest.org/tools/painintheagent.com/) |
 | Palette | `palette.fm` | Subscription + credits | 1 | photo-colorizer (76/100) | [palette.fm](https://realtest.org/tools/palette.fm/) |
 | Pangram | `pangram.com` | Free tier + subscription | 1 | ai-detector (95/100) | [pangram.com](https://realtest.org/tools/pangram.com/) |
+| Patchwork Tattoos | `patchwork-tattoos.com` | 2 free concepts without login (standard watermarked download); Monthly $9.99–$49, Annual $96–$468, or one-time Credit Packs $5.99–$49.99 | 1 | tattoo-stencil-maker (98/100) | [patchwork-tattoos.com](https://realtest.org/tools/patchwork-tattoos.com/) |
 | Pavo AI Video | `pavoai.video` | Subscription + credits | 0 | Pricing & capability edges indexed | [pavoai.video](https://realtest.org/tools/pavoai.video/) |
 | PDF-File.com | `pdf-file.com` | All 100+ PDF tools completely free without sign-up (no watermarks, no paid plans; 25 MB typical limit) | 1 | pdf-to-word (82/100) | [pdf-file.com](https://realtest.org/tools/pdf-file.com/) |
 | PDF Ready | `pdf-ready.com` | Subscription + credits | 1 | pdf-merge-split (98/100) | [pdf-ready.com](https://realtest.org/tools/pdf-ready.com/) |
