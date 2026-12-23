@@ -3,8 +3,8 @@
   "generated_at": "2026-12-23",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 475,
-  "total_benchmarks": 808,
+  "total_platforms": 476,
+  "total_benchmarks": 810,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -1796,6 +1796,41 @@
     {
       "category": "background-remover",
       "rank": 50,
+      "domain": "trace2svg.com",
+      "name": "Trace2SVG",
+      "tested_url": "https://trace2svg.com/remove-background",
+      "tested_at": "2026-12-23",
+      "anchor_id": "anchor_bgremove_v1",
+      "total_score": 73.1,
+      "honesty_score": 94,
+      "capability_score": 64.1,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Full 2048x2048 native true-Alpha transparent PNG (5.30 MB, watermark-free, 100% pixel retention)",
+      "server_speed_s": 8.44,
+      "metrics": {
+        "mad_band": 0.1348,
+        "sad_k": 61.233,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/background-remover/trace2svg.com/",
+      "panorama_url": "https://realtest.org/tools/trace2svg.com/",
+      "badge_svg_url": "https://realtest.org/badges/background-remover/trace2svg.com.svg"
+    },
+    {
+      "category": "background-remover",
+      "rank": 51,
       "domain": "everytool4u.com",
       "name": "EveryTool4U (Remove Background)",
       "tested_url": "https://everytool4u.com/tools/remove-background",
@@ -1830,7 +1865,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 51,
+      "rank": 52,
       "domain": "konvertus.co",
       "name": "Konvertus",
       "tested_url": "https://konvertus.co/background-remover",
@@ -1865,7 +1900,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 52,
+      "rank": 53,
       "domain": "promeai.pro",
       "name": "PromeAI Background Remover",
       "tested_url": "https://www.promeai.pro/background-remover",
@@ -1900,7 +1935,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 53,
+      "rank": 54,
       "domain": "remover.work",
       "name": "remover.work",
       "tested_url": "https://remover.work/tools/image-background-removal",
@@ -1935,7 +1970,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 54,
+      "rank": 55,
       "domain": "snapedit.app",
       "name": "SnapEdit (Remove Background)",
       "tested_url": "https://snapedit.app/background-remover",
@@ -1970,7 +2005,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 55,
+      "rank": 56,
       "domain": "bgremover.com",
       "name": "BGRemover",
       "tested_url": "https://bgremover.com/workspace",
@@ -2005,7 +2040,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 56,
+      "rank": 57,
       "domain": "retoucher.online",
       "name": "Retoucher Online Background Remover",
       "tested_url": "https://retoucher.online/",
@@ -2040,7 +2075,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 57,
+      "rank": 58,
       "domain": "depositphotos.com",
       "name": "DepositPhotos Background Remover",
       "tested_url": "https://depositphotos.com/bgremover.html",
@@ -2075,7 +2110,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 58,
+      "rank": 59,
       "domain": "toolifyhub.tools",
       "name": "ToolifyHub.tools",
       "tested_url": "https://toolifyhub.tools/tools/background-remover",
@@ -2110,7 +2145,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 59,
+      "rank": 60,
       "domain": "pixlr.com",
       "name": "Pixlr Remove BG",
       "tested_url": "https://pixlr.com/remove-background/",
@@ -2145,7 +2180,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 60,
+      "rank": 61,
       "domain": "cutout.free",
       "name": "Cutout.Free",
       "tested_url": "https://cutout.free/",
@@ -2180,7 +2215,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 61,
+      "rank": 62,
       "domain": "myedit.online",
       "name": "CyberLink MyEdit Background Remover",
       "tested_url": "https://myedit.online/en/photo-editor/background-removal",
@@ -2215,7 +2250,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 62,
+      "rank": 63,
       "domain": "deepai.org",
       "name": "DeepAI",
       "tested_url": "https://deepai.org/machine-learning-model/background-remover",
@@ -2250,7 +2285,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 63,
+      "rank": 64,
       "domain": "watermarkly.com",
       "name": "Watermarkly",
       "tested_url": "https://watermarkly.com/remove-background/",
@@ -2285,7 +2320,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 64,
+      "rank": 65,
       "domain": "lightxeditor.com",
       "name": "LightX AI Background Remover",
       "tested_url": "https://www.lightxeditor.com/photo-editing/remove-background/",
@@ -2320,7 +2355,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 65,
+      "rank": 66,
       "domain": "tinywow.com",
       "name": "TinyWow Image Background Remover",
       "tested_url": "https://tinywow.com/image/remove-bg",
@@ -2355,7 +2390,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 66,
+      "rank": 67,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Background Remover",
       "tested_url": "https://www.media.io/ai/ai-tools/bg-remover",
@@ -2390,7 +2425,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 67,
+      "rank": 68,
       "domain": "image-2-image.com",
       "name": "Image to Image (Free Image Tools)",
       "tested_url": "https://image-2-image.com/free-tools?tool=remove#tools",
@@ -2425,7 +2460,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 68,
+      "rank": 69,
       "domain": "bgproof.com",
       "name": "BGProof",
       "tested_url": "https://bgproof.com/",
@@ -2460,7 +2495,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 69,
+      "rank": 70,
       "domain": "erase.bg",
       "name": "Erase.bg",
       "tested_url": "https://www.erase.bg/",
@@ -2495,7 +2530,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 70,
+      "rank": 71,
       "domain": "inpixio.com",
       "name": "inPixio Remove Background",
       "tested_url": "https://www.inpixio.com/remove-background/",
@@ -2530,7 +2565,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 71,
+      "rank": 72,
       "domain": "tools.alinkgram.com",
       "name": "ALink Tools",
       "tested_url": "https://tools.alinkgram.com/remove-background/",
@@ -2565,7 +2600,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 72,
+      "rank": 73,
       "domain": "tidykit.io",
       "name": "Tidykit",
       "tested_url": "https://tidykit.io/zh/remove-background",
@@ -2600,7 +2635,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 73,
+      "rank": 74,
       "domain": "readystudio.co",
       "name": "Ready Studio",
       "tested_url": "https://www.readystudio.co/everyday/luxury-product-background-remover",
@@ -2635,7 +2670,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 74,
+      "rank": 75,
       "domain": "pfpmaker.com",
       "name": "PFPMaker",
       "tested_url": "https://ai.pfpmaker.com/pfpmaker-editor/remove-background",
@@ -2670,7 +2705,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 75,
+      "rank": 76,
       "domain": "phototosticker.org",
       "name": "PhotoToSticker",
       "tested_url": "https://www.phototosticker.org/",
@@ -2705,7 +2740,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 76,
+      "rank": 77,
       "domain": "upscalepics.com",
       "name": "Upscalepics (Background Remover)",
       "tested_url": "https://upscalepics.com/editor?product=BackGroundRemover",
@@ -2740,7 +2775,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 77,
+      "rank": 78,
       "domain": "socialecho.net",
       "name": "SocialEcho (Background Remover)",
       "tested_url": "https://www.socialecho.net/free-tools/background-remover/",
@@ -2775,7 +2810,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 78,
+      "rank": 79,
       "domain": "photoaid.com",
       "name": "PhotoAiD",
       "tested_url": "https://photoaid.com/en/tools/remove-background",
@@ -2810,7 +2845,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 79,
+      "rank": 80,
       "domain": "simplified.com",
       "name": "Simplified",
       "tested_url": "https://simplified.com/ai-photo-editor",
@@ -20661,6 +20696,41 @@
     {
       "category": "image-vectorizer",
       "rank": 6,
+      "domain": "trace2svg.com",
+      "name": "Trace2SVG",
+      "tested_url": "https://trace2svg.com/",
+      "tested_at": "2026-12-23",
+      "anchor_id": "anchor_vectorize_v1",
+      "total_score": 96.2,
+      "honesty_score": 95,
+      "capability_score": 96.7,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Full 800x800 native pure-vector SVG (12,784 bytes, 37 paths, watermark-free)",
+      "server_speed_s": 0.26,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-vectorizer/trace2svg.com/",
+      "panorama_url": "https://realtest.org/tools/trace2svg.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-vectorizer/trace2svg.com.svg"
+    },
+    {
+      "category": "image-vectorizer",
+      "rank": 7,
       "domain": "yix.ai",
       "name": "YIX",
       "tested_url": "https://yix.ai/chatgpt-image-to-svg",
@@ -20695,7 +20765,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 7,
+      "rank": 8,
       "domain": "aifontgenerator.net",
       "name": "AIFontGen",
       "tested_url": "https://aifontgenerator.net/tools/image-to-svg",
@@ -20730,7 +20800,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 8,
+      "rank": 9,
       "domain": "visioncortex.org",
       "name": "VisionCortex VTracer",
       "tested_url": "https://www.visioncortex.org/vtracer/",
@@ -20765,7 +20835,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 9,
+      "rank": 10,
       "domain": "tidykit.io",
       "name": "Tidykit",
       "tested_url": "https://tidykit.io/zh/logo-to-vector",
@@ -20800,7 +20870,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 10,
+      "rank": 11,
       "domain": "cutready.site",
       "name": "CutReady",
       "tested_url": "https://cutready.site/",
@@ -20835,7 +20905,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 11,
+      "rank": 12,
       "domain": "vectorizer.com",
       "name": "Vectorizer.com (Image Vectorizer)",
       "tested_url": "https://vectorizer.com/",
@@ -20870,7 +20940,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 12,
+      "rank": 13,
       "domain": "imagetosvg.app",
       "name": "ImageToSVG",
       "tested_url": "https://imagetosvg.app/",
@@ -20905,7 +20975,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 13,
+      "rank": 14,
       "domain": "autotracer.org",
       "name": "Autotracer",
       "tested_url": "https://www.autotracer.org/",
@@ -20940,7 +21010,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 14,
+      "rank": 15,
       "domain": "vectormaker.co",
       "name": "Vectormaker",
       "tested_url": "https://vectormaker.co/",
@@ -20975,7 +21045,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 15,
+      "rank": 16,
       "domain": "svgtrace.com",
       "name": "SvgTrace",
       "tested_url": "https://svgtrace.com/png-to-svg",
@@ -21010,7 +21080,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 16,
+      "rank": 17,
       "domain": "picsvg.com",
       "name": "Picsvg (Free SVG Converter)",
       "tested_url": "https://picsvg.com/",
@@ -21045,7 +21115,7 @@
     },
     {
       "category": "image-vectorizer",
-      "rank": 17,
+      "rank": 18,
       "domain": "cadmorph.com",
       "name": "CADMorph",
       "tested_url": "https://cadmorph.com/png-to-layered-svg",
