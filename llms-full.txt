@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-23, RealTest indexes **740 verified product profiles**, **67 active task categories**, and **807 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-23, RealTest indexes **741 verified product profiles**, **67 active task categories**, and **807 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -82,7 +82,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 807 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 67 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (740 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (67 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (741 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (67 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -91,7 +91,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 807 released reports and 740 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 807 released reports and 741 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -99,7 +99,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (807 Released Assessments Across 67 Categories & 740 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (807 Released Assessments Across 67 Categories & 741 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 79 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1176,7 +1176,7 @@
 | #1 | datahub.ac.cn | `datahub.ac.cn` | **98** (98.2) | — / — | Yes | Yes | ZIP · Output attached | `0.38s` | 2026-12-23 | DataHub Tools' PDF to Images module is completely free, no-account, and ad-free (35/35 pricing transparency, 30/30 restraint), executing locally via pdf.js + fflate in 0.38s with zero uploaded document bytes to output a complete 2-page 144 DPI watermark-free JPG ZIP (15/15 speed, 65/65 quality, 20/20 deliverable specs, 96.07% render SSIM, plus 216 DPI, PNG, and custom page ranges); minor trade-offs are default GA4 and conversion pings without opt-out (14/15 privacy), no disclosed corporate legal entity (15/20 provenance), and a 20-page / 30 MB batch cap. | [Profile](https://realtest.org/tools/datahub.ac.cn/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/datahub.ac.cn/) |
 | #2 | pdfminto.com | `pdfminto.com` | **96** (96.2) | — / — | Yes | Yes | ZIP · Output attached | `2.55s` | 2026-12-23 | PDFMinto's PDF to images module is completely free, no-account, and ad-free (34/35 pricing transparency, 30/30 restraint), executing with 0 outbound network requests after rejecting opt-in analytics (15/15 privacy) to produce a 1,205.1 KB lossless 144 DPI PNG 2-page ZIP in 2.55s locally (65/65 quality, 20/20 deliverable specs, 13/15 speed, 96.16% render SSIM, with reorder/rotate and up to 50 pages); main trade-offs are an undisclosed corporate operator (13/20 provenance), a 144 DPI ceiling, and slightly slower local PNG encoding than lossy JPG tools. | [Profile](https://realtest.org/tools/pdfminto.com/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/pdfminto.com/) |
 
-## Table 68: Product Profiles & Verified Pricing Index (740 Products, No Cross-Task Average)
+## Table 68: Product Profiles & Verified Pricing Index (741 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1893,6 +1893,7 @@
 | WeCompress | `wecompress.com` | Completely free | 2 | pdf-compress (96/100), image-compressor (92/100) | [wecompress.com](https://realtest.org/tools/wecompress.com/) |
 | Whisk AI | `whiskailabs.io` | Subscription + credits | 1 | image-generator (86/100) | [whiskailabs.io](https://realtest.org/tools/whiskailabs.io/) |
 | Whisper AI | `whisper-ai.app` | Subscription + credits | 1 | audio-transcription (75/100) | [whisper-ai.app](https://realtest.org/tools/whisper-ai.app/) |
+| WhisperTranscript.ai | `whispertranscript.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [whispertranscript.ai](https://realtest.org/tools/whispertranscript.ai/) |
 | Whisper Web | `whisperwebfree.com` | Completely free | 1 | audio-extractor (96/100) | [whisperwebfree.com](https://realtest.org/tools/whisperwebfree.com/) |
 | WhiteBackground | `whitebackground.com` | Subscription + credits | 1 | background-remover (75/100) | [whitebackground.com](https://realtest.org/tools/whitebackground.com/) |
 | WordAi | `wordai.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [wordai.com](https://realtest.org/tools/wordai.com/) |
