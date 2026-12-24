@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-24, RealTest indexes **751 verified product profiles**, **67 active task categories**, and **811 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-24, RealTest indexes **753 verified product profiles**, **67 active task categories**, and **811 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -82,7 +82,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 811 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 67 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (751 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (67 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (753 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (67 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -91,7 +91,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 811 released reports and 751 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 811 released reports and 753 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -99,7 +99,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (811 Released Assessments Across 67 Categories & 751 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (811 Released Assessments Across 67 Categories & 753 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 80 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1180,7 +1180,7 @@
 | #1 | datahub.ac.cn | `datahub.ac.cn` | **98** (98.2) | — / — | Yes | Yes | ZIP · Output attached | `0.38s` | 2026-12-23 | DataHub Tools' PDF to Images module is completely free, no-account, and ad-free (35/35 pricing transparency, 30/30 restraint), executing locally via pdf.js + fflate in 0.38s with zero uploaded document bytes to output a complete 2-page 144 DPI watermark-free JPG ZIP (15/15 speed, 65/65 quality, 20/20 deliverable specs, 96.07% render SSIM, plus 216 DPI, PNG, and custom page ranges); minor trade-offs are default GA4 and conversion pings without opt-out (14/15 privacy), no disclosed corporate legal entity (15/20 provenance), and a 20-page / 30 MB batch cap. | [Profile](https://realtest.org/tools/datahub.ac.cn/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/datahub.ac.cn/) |
 | #2 | pdfminto.com | `pdfminto.com` | **96** (96.2) | — / — | Yes | Yes | ZIP · Output attached | `2.55s` | 2026-12-23 | PDFMinto's PDF to images module is completely free, no-account, and ad-free (34/35 pricing transparency, 30/30 restraint), executing with 0 outbound network requests after rejecting opt-in analytics (15/15 privacy) to produce a 1,205.1 KB lossless 144 DPI PNG 2-page ZIP in 2.55s locally (65/65 quality, 20/20 deliverable specs, 13/15 speed, 96.16% render SSIM, with reorder/rotate and up to 50 pages); main trade-offs are an undisclosed corporate operator (13/20 provenance), a 144 DPI ceiling, and slightly slower local PNG encoding than lossy JPG tools. | [Profile](https://realtest.org/tools/pdfminto.com/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/pdfminto.com/) |
 
-## Table 68: Product Profiles & Verified Pricing Index (751 Products, No Cross-Task Average)
+## Table 68: Product Profiles & Verified Pricing Index (753 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1370,6 +1370,7 @@
 | Ezgif | `ezgif.com` | Completely free | 2 | image-compressor (91/100), video-compressor (89/100) | [ezgif.com](https://realtest.org/tools/ezgif.com/) |
 | Fabbo | `fabbo.ai` | Subscription + credits | 3 | image-upscaler (50/100), image-generator (79/100), image-to-video (82/100) | [fabbo.ai](https://realtest.org/tools/fabbo.ai/) |
 | Face & Color | `faceandcolor.com` | Paid only (no free tier); one-time plans ($9.99–$39.99), monthly/annual subscriptions ($9.99–$39.99/mo, 40% off yearly), plus extra credit packs | 0 | Pricing & capability edges indexed | [faceandcolor.com](https://realtest.org/tools/faceandcolor.com/) |
+| Faceless Reels | `faceless-reels.video` | Paid-only subscription (no free tier): Monthly $19/$39/$69 (1,200–5,100 cr/mo) or Yearly $168/$348/$624 (credits roll over while subscribed) | 0 | Pricing & capability edges indexed | [faceless-reels.video](https://realtest.org/tools/faceless-reels.video/) |
 | Faceless Reels Studio | `facelessreels.studio` | Subscription + credits | 0 | Pricing & capability edges indexed | [facelessreels.studio](https://realtest.org/tools/facelessreels.studio/) |
 | FaceSwapAI | `faceswapai.com` | Paid-only one-time credit packs (no free trial, no subscription: from $19.99 / 600 credits, never expire) | 0 | Pricing & capability edges indexed | [faceswapai.com](https://realtest.org/tools/faceswapai.com/) |
 | Fadr | `fadr.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [fadr.com](https://realtest.org/tools/fadr.com/) |
@@ -1594,6 +1595,7 @@
 | MyStyleLens | `mystylelens.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [mystylelens.com](https://realtest.org/tools/mystylelens.com/) |
 | NanoAPI | `nanoapi.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [nanoapi.ai](https://realtest.org/tools/nanoapi.ai/) |
 | Nano Banana 3 (nanobanana-3.io) | `nanobanana-3.io` | 15 free credits with Google sign-in (3× 1K images, no visible watermark); non-expiring credit packs from $9.90/100 cr; Monthly $29.90–$99.90/mo or Yearly $100–$599/yr | 0 | Pricing & capability edges indexed | [nanobanana-3.io](https://realtest.org/tools/nanobanana-3.io/) |
+| Nano Banana 3 (nanobanana-3ai.com) | `nanobanana-3ai.com` | 1 free 1K credit with Google sign-in; 365-day one-time packs from $4.99/25 cr; Monthly $9.99/80 cr or $19.99/170 cr | 0 | Pricing & capability edges indexed | [nanobanana-3ai.com](https://realtest.org/tools/nanobanana-3ai.com/) |
 | Nano Banana Pro | `nanobananai.pro` | Hybrid subscriptions & one-time credit packs (homepage claims Free Trial Available, but /pricing omits any free tier or trial credit count) | 0 | Pricing & capability edges indexed | [nanobananai.pro](https://realtest.org/tools/nanobananai.pro/) |
 | Nano Banana 3 Studio | `nanobananapro3.org` | 6 free signup credits (1/IP lifetime; covers one 1K run); $19/$39/$69 monthly, $180/$234/$588 yearly, plus 180-day credit packs $29.90–$99.90 | 0 | Pricing & capability edges indexed | [nanobananapro3.org](https://realtest.org/tools/nanobananapro3.org/) |
 | Nanonets | `nanonets.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [nanonets.com](https://realtest.org/tools/nanonets.com/) |
