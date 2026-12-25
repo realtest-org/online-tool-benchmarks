@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-25, RealTest indexes **768 verified product profiles**, **67 active task categories**, and **822 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-25, RealTest indexes **773 verified product profiles**, **67 active task categories**, and **822 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -82,7 +82,7 @@
 - [Complete Benchmark Corpus (Markdown Tables · All 822 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 67 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (768 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (67 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (773 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (67 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -91,7 +91,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 822 released reports and 768 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 822 released reports and 773 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -99,7 +99,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (822 Released Assessments Across 67 Categories & 768 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (822 Released Assessments Across 67 Categories & 773 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 80 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1191,7 +1191,7 @@
 | #1 | datahub.ac.cn | `datahub.ac.cn` | **98** (98.2) | — / — | Yes | Yes | ZIP · Output attached | `0.38s` | 2026-12-23 | DataHub Tools' PDF to Images module is completely free, no-account, and ad-free (35/35 pricing transparency, 30/30 restraint), executing locally via pdf.js + fflate in 0.38s with zero uploaded document bytes to output a complete 2-page 144 DPI watermark-free JPG ZIP (15/15 speed, 65/65 quality, 20/20 deliverable specs, 96.07% render SSIM, plus 216 DPI, PNG, and custom page ranges); minor trade-offs are default GA4 and conversion pings without opt-out (14/15 privacy), no disclosed corporate legal entity (15/20 provenance), and a 20-page / 30 MB batch cap. | [Profile](https://realtest.org/tools/datahub.ac.cn/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/datahub.ac.cn/) |
 | #2 | pdfminto.com | `pdfminto.com` | **96** (96.2) | — / — | Yes | Yes | ZIP · Output attached | `2.55s` | 2026-12-23 | PDFMinto's PDF to images module is completely free, no-account, and ad-free (34/35 pricing transparency, 30/30 restraint), executing with 0 outbound network requests after rejecting opt-in analytics (15/15 privacy) to produce a 1,205.1 KB lossless 144 DPI PNG 2-page ZIP in 2.55s locally (65/65 quality, 20/20 deliverable specs, 13/15 speed, 96.16% render SSIM, with reorder/rotate and up to 50 pages); main trade-offs are an undisclosed corporate operator (13/20 provenance), a 144 DPI ceiling, and slightly slower local PNG encoding than lossy JPG tools. | [Profile](https://realtest.org/tools/pdfminto.com/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/pdfminto.com/) |
 
-## Table 68: Product Profiles & Verified Pricing Index (768 Products, No Cross-Task Average)
+## Table 68: Product Profiles & Verified Pricing Index (773 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1438,6 +1438,7 @@
 | Audio Transcription | `getaudiotranscription.com` | Guest trial (1 file <=5 min; login for TXT export) + Free ($0, 3 hrs/mo) + Pro ($6/mo or $60/yr, 20 hrs/mo) | 0 | Pricing & capability edges indexed | [getaudiotranscription.com](https://realtest.org/tools/getaudiotranscription.com/) |
 | Get Hotel Lobby | `gethotellobby.com` | Paid plans only | 0 | Pricing & capability edges indexed | [gethotellobby.com](https://realtest.org/tools/gethotellobby.com/) |
 | getimg.ai | `getimg.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [getimg.ai](https://realtest.org/tools/getimg.ai/) |
+| Get Img AI | `getimgai.org` | Subscription + credits | 0 | Pricing & capability edges indexed | [getimgai.org](https://realtest.org/tools/getimgai.org/) |
 | Glitch Text Generators | `glitchtextgenerators.com` | Completely free | 1 | unicode-text-styler (96/100) | [glitchtextgenerators.com](https://realtest.org/tools/glitchtextgenerators.com/) |
 | Nitro PDF | `gonitro.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [gonitro.com](https://realtest.org/tools/gonitro.com/) |
 | Goodbye Well | `goodbyewell.com` | Free writers & previews + one-time purchases (no subscription: free obituary/eulogy drafts, $14.99 print-ready funeral program PDF, $29.99 custom AI memorial song) | 0 | Pricing & capability edges indexed | [goodbyewell.com](https://realtest.org/tools/goodbyewell.com/) |
@@ -1556,6 +1557,8 @@
 | Mage | `mage.space` | Subscription + credits | 4 | image-to-video (90/100), image-upscaler (90/100), image-generator (85/100), object-remover (89/100) | [mage.space](https://realtest.org/tools/mage.space/) |
 | Magi-2 AI | `magi-2ai.io` | 50 free on Google signup; packs $9.90+ / subs $14.90/mo+ (checkout opens soon) | 0 | Pricing & capability edges indexed | [magi-2ai.io](https://realtest.org/tools/magi-2ai.io/) |
 | MAGI-2.AI Studio | `magi-2ai.online` | Paid plans only | 0 | Pricing & capability edges indexed | [magi-2ai.online](https://realtest.org/tools/magi-2ai.online/) |
+| MAGI 2 AI Video Generator | `magi-2aivideo.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi-2aivideo.com](https://realtest.org/tools/magi-2aivideo.com/) |
+| Magi 2 AI | `magi2-ai.video` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2-ai.video](https://realtest.org/tools/magi2-ai.video/) |
 | Magi2 | `magi2.info` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2.info](https://realtest.org/tools/magi2.info/) |
 | Magi-2 Video | `magi2.video` | 10 free signup credits (watermarked); plans $14.90/mo or $12.90+ packs | 0 | Pricing & capability edges indexed | [magi2.video](https://realtest.org/tools/magi2.video/) |
 | Magi2AI | `magi2ai.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2ai.com](https://realtest.org/tools/magi2ai.com/) |
@@ -1736,6 +1739,7 @@
 | Holaha QR | `qr.holaha.com` | Free during early access (unlimited no-login static QR; 50 dynamic codes with free account; planned paid tiers not active) | 1 | qr-code-generator (98/100) | [qr.holaha.com](https://realtest.org/tools/qr.holaha.com/) |
 | Quick Image Kit | `quickimagekit.com` | Completely free | 1 | image-compressor (92/100) | [quickimagekit.com](https://realtest.org/tools/quickimagekit.com/) |
 | QuillBot | `quillbot.com` | Free tier + subscription | 1 | ai-detector (97/100) | [quillbot.com](https://realtest.org/tools/quillbot.com/) |
+| Qwen3 TTS | `qwen3tts.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [qwen3tts.com](https://realtest.org/tools/qwen3tts.com/) |
 | RainSleep | `rainsleep.net` | Free no-signup ambient library & 4-track mixer + 3 free AI credits on sign-up + non-expiring one-time credit packs ($9.99/30 cr, $17.99/60 cr via Creem) | 1 | text-to-speech (90/100) | [rainsleep.net](https://realtest.org/tools/rainsleep.net/) |
 | Raphael AI | `raphael.app` | Subscription + credits | 1 | image-generator (75/100) | [raphael.app](https://realtest.org/tools/raphael.app/) |
 | Raphael AI | `raphaelai.pl` | Free tier + credits | 0 | Pricing & capability edges indexed | [raphaelai.pl](https://realtest.org/tools/raphaelai.pl/) |
@@ -1954,6 +1958,7 @@
 | Transparrot Transcript (YouTube Transcript Generator) | `youtubetranscriptgenerator.org` | Free web tools, no sign-up (server rate limits apply) | 1 | audio-transcription (64/100) | [youtubetranscriptgenerator.org](https://realtest.org/tools/youtubetranscriptgenerator.org/) |
 | YupPop | `yuppop.com` | Local GIF/video tools free; AI dance videos paid-only from $9.99 | 0 | Pricing & capability edges indexed | [yuppop.com](https://realtest.org/tools/yuppop.com/) |
 | YUQUE | `yuque.ai` | 100% Free (No signup, local-first processing) | 1 | pdf-merge-split (97/100) | [yuque.ai](https://realtest.org/tools/yuque.ai/) |
+| Z Video | `z-video.co` | Subscription + credits | 0 | Pricing & capability edges indexed | [z-video.co](https://realtest.org/tools/z-video.co/) |
 | Zamzar | `zamzar.com` | Free tier + subscription | 2 | document-to-mp3 (87/100), pdf-to-word (90/100) | [zamzar.com](https://realtest.org/tools/zamzar.com/) |
 | Zapmatte | `zapmatte.com` | Free tier + credits | 1 | video-background-remover (76/100) | [zapmatte.com](https://realtest.org/tools/zapmatte.com/) |
 | Zeemo | `zeemo.ai` | Free tier + subscription | 1 | image-generator (71/100) | [zeemo.ai](https://realtest.org/tools/zeemo.ai/) |
