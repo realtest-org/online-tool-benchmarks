@@ -3,8 +3,8 @@
   "generated_at": "2026-12-26",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 490,
-  "total_benchmarks": 825,
+  "total_platforms": 491,
+  "total_benchmarks": 827,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -3616,6 +3616,41 @@
     {
       "category": "image-compressor",
       "rank": 22,
+      "domain": "privacyimg.com",
+      "name": "PrivacyImg",
+      "tested_url": "https://privacyimg.com/",
+      "tested_at": "2026-12-26",
+      "anchor_id": "anchor_compress_v1",
+      "total_score": 91.2,
+      "honesty_score": 94,
+      "capability_score": 90,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2048x2048 full-resolution watermark-free JPEG (730.2 KB, -82.35% under default Standard HD 1 MB preset)",
+      "server_speed_s": 0.28,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 44.09,
+        "ssim": 0.9995,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": 82.35,
+        "compression_ratio": 5.67,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-compressor/privacyimg.com/",
+      "panorama_url": "https://realtest.org/tools/privacyimg.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-compressor/privacyimg.com.svg"
+    },
+    {
+      "category": "image-compressor",
+      "rank": 23,
       "domain": "filenest-pages.pages.dev",
       "name": "FileNest WorkTools",
       "tested_url": "https://filenest-pages.pages.dev/en/tools/compress-images-online",
@@ -3650,7 +3685,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 23,
+      "rank": 24,
       "domain": "ezgif.com",
       "name": "Ezgif",
       "tested_url": "https://ezgif.com/compress-png",
@@ -3685,7 +3720,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 24,
+      "rank": 25,
       "domain": "imageresizer.com",
       "name": "ImageResizer",
       "tested_url": "https://imageresizer.com/image-compressor",
@@ -3720,7 +3755,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 25,
+      "rank": 26,
       "domain": "online-convert.com",
       "name": "Online-Convert Compress PNG",
       "tested_url": "https://www.online-convert.com/image-compressor/compress-png",
@@ -3755,7 +3790,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 26,
+      "rank": 27,
       "domain": "phototoolshed.com",
       "name": "Photo Tool Shed",
       "tested_url": "https://phototoolshed.com/compress-png/",
@@ -3790,7 +3825,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 27,
+      "rank": 28,
       "domain": "duplichecker.com",
       "name": "DupliChecker Image Compressor",
       "tested_url": "https://www.duplichecker.com/image-compressor.php",
@@ -3825,7 +3860,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 28,
+      "rank": 29,
       "domain": "imagesizefinder.net",
       "name": "Image Size Finder",
       "tested_url": "https://imagesizefinder.net/",
@@ -3860,7 +3895,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 29,
+      "rank": 30,
       "domain": "youcompress.com",
       "name": "YouCompress",
       "tested_url": "https://www.youcompress.com/images/",
@@ -3895,7 +3930,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 30,
+      "rank": 31,
       "domain": "fancyimg.com",
       "name": "Fancy Img",
       "tested_url": "https://fancyimg.com/tools/compress/",
@@ -3930,7 +3965,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 31,
+      "rank": 32,
       "domain": "magoduck.com",
       "name": "MAGODUCK",
       "tested_url": "https://magoduck.com/image-compressor/",
@@ -3965,7 +4000,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 32,
+      "rank": 33,
       "domain": "ai.nero.com",
       "name": "Nero AI Image Compressor",
       "tested_url": "https://ai.nero.com/image-compressor",
@@ -4000,7 +4035,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 33,
+      "rank": 34,
       "domain": "imagecompressor.com",
       "name": "Optimizilla (ImageCompressor.com)",
       "tested_url": "https://imagecompressor.com/",
@@ -4035,7 +4070,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 34,
+      "rank": 35,
       "domain": "myonlineimages.top",
       "name": "MyOnlineImages",
       "tested_url": "https://myonlineimages.top/tools/image-compressor/",
@@ -4070,7 +4105,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 35,
+      "rank": 36,
       "domain": "xconvert.com",
       "name": "XConvert Compress PNG",
       "tested_url": "https://www.xconvert.com/compress-png",
@@ -4105,7 +4140,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 36,
+      "rank": 37,
       "domain": "toolbada.com",
       "name": "ToolBada",
       "tested_url": "https://toolbada.com/en/tools/image-compressor/",
@@ -4140,7 +4175,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 37,
+      "rank": 38,
       "domain": "aiseesoft.com",
       "name": "Aiseesoft Free Image Compressor Online",
       "tested_url": "https://www.aiseesoft.com/free-image-compressor/",
@@ -4175,7 +4210,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 38,
+      "rank": 39,
       "domain": "compressor.io",
       "name": "Compressor.io",
       "tested_url": "https://compressor.io/",
@@ -4210,7 +4245,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 39,
+      "rank": 40,
       "domain": "shortpixel.com",
       "name": "ShortPixel Online Image Compressor",
       "tested_url": "https://shortpixel.com/online-image-compression",
@@ -4245,7 +4280,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 40,
+      "rank": 41,
       "domain": "freefileconvert.com",
       "name": "FreeFileConvert",
       "tested_url": "https://freefileconvert.com/compress-image",
@@ -4280,7 +4315,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 41,
+      "rank": 42,
       "domain": "aconvert.com",
       "name": "Aconvert",
       "tested_url": "https://www.aconvert.com/image/compress/",
@@ -4315,7 +4350,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 42,
+      "rank": 43,
       "domain": "resizepixel.com",
       "name": "ResizePixel Image Compressor",
       "tested_url": "https://www.resizepixel.com/reduce-image-in-kb/",
@@ -4350,7 +4385,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 43,
+      "rank": 44,
       "domain": "idpouch.app",
       "name": "IDPouch",
       "tested_url": "https://idpouch.app/tools/compress-id-photo/",
@@ -4385,7 +4420,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 44,
+      "rank": 45,
       "domain": "compress2go.com",
       "name": "Compress2Go (Compress Image)",
       "tested_url": "https://www.compress2go.com/compress-image",
@@ -4420,7 +4455,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 45,
+      "rank": 46,
       "domain": "freeconvert.com",
       "name": "FreeConvert Image Compressor",
       "tested_url": "https://www.freeconvert.com/image-compressor",
@@ -4455,7 +4490,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 46,
+      "rank": 47,
       "domain": "birme.net",
       "name": "BIRME",
       "tested_url": "https://www.birme.net/",
@@ -4490,7 +4525,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 47,
+      "rank": 48,
       "domain": "compressnow.com",
       "name": "CompressNow",
       "tested_url": "https://compressnow.com/",
@@ -4525,7 +4560,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 48,
+      "rank": 49,
       "domain": "bulkresizephotos.com",
       "name": "Bulk Resize Photos",
       "tested_url": "https://bulkresizephotos.com/",
@@ -4560,7 +4595,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 49,
+      "rank": 50,
       "domain": "tinywow.com",
       "name": "TinyWow Compress Image Size",
       "tested_url": "https://tinywow.com/image/compress",
@@ -4595,7 +4630,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 50,
+      "rank": 51,
       "domain": "11zon.com",
       "name": "11zon Image Compressor",
       "tested_url": "https://imagecompressor.11zon.com/en/image-compressor/",
@@ -4630,7 +4665,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 51,
+      "rank": 52,
       "domain": "img2go.com",
       "name": "IMG2GO Compress Image",
       "tested_url": "https://www.img2go.com/compress-image",
@@ -4665,7 +4700,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 52,
+      "rank": 53,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/compress-image",
@@ -4700,7 +4735,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 53,
+      "rank": 54,
       "domain": "meimengai.cn",
       "name": "Meimeng AI",
       "tested_url": "https://www.meimengai.cn/image-compression/",
@@ -4735,7 +4770,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 54,
+      "rank": 55,
       "domain": "imagesizeinkb.com",
       "name": "Reduce Image Size in KB",
       "tested_url": "https://imagesizeinkb.com/",
@@ -4770,7 +4805,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 55,
+      "rank": 56,
       "domain": "tankaisuan-shiji.airythyme20.chatgpt.site",
       "name": "Tankaisuan Photo Limit",
       "tested_url": "https://tankaisuan-shiji.airythyme20.chatgpt.site/photo.html",
@@ -4805,7 +4840,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 56,
+      "rank": 57,
       "domain": "picwish.com",
       "name": "PicWish Image Compressor",
       "tested_url": "https://picwish.com/compress-image",
@@ -4840,7 +4875,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 57,
+      "rank": 58,
       "domain": "pixshrinks.com",
       "name": "PixShrinks",
       "tested_url": "https://pixshrinks.com/bulk-image-compressor",
@@ -4875,7 +4910,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 58,
+      "rank": 59,
       "domain": "resizebatch.com",
       "name": "ResizeBatch",
       "tested_url": "https://resizebatch.com/image-compressor",
@@ -4910,7 +4945,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 59,
+      "rank": 60,
       "domain": "handonweb.com",
       "name": "Hand On Web Image Compressor",
       "tested_url": "https://www.handonweb.com/tools/image-compressor",
@@ -4945,7 +4980,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 60,
+      "rank": 61,
       "domain": "qdcto.com",
       "name": "Qdcto",
       "tested_url": "https://qdcto.com/pages/image_compressor.html",
@@ -4980,7 +5015,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 61,
+      "rank": 62,
       "domain": "fotor.com",
       "name": "Fotor Free Image Compressor",
       "tested_url": "https://www.fotor.com/features/image-compressor/",
@@ -5015,7 +5050,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 62,
+      "rank": 63,
       "domain": "kraken.io",
       "name": "Kraken.io Web Interface",
       "tested_url": "https://kraken.io/web-interface",
@@ -26576,6 +26611,41 @@
     {
       "category": "remove-exif-data",
       "rank": 3,
+      "domain": "privacyimg.com",
+      "name": "PrivacyImg",
+      "tested_url": "https://privacyimg.com/exif-remover/",
+      "tested_at": "2026-12-26",
+      "anchor_id": "anchor_exif_v1",
+      "total_score": 98.5,
+      "honesty_score": 95,
+      "capability_score": 100,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "1200x800 native zero-recompression JPEG (78,901 bytes / 77.1 KB, -597 B metadata stripped)",
+      "server_speed_s": 0.18,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 99.99,
+        "ssim": 1,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/remove-exif-data/privacyimg.com/",
+      "panorama_url": "https://realtest.org/tools/privacyimg.com/",
+      "badge_svg_url": "https://realtest.org/badges/remove-exif-data/privacyimg.com.svg"
+    },
+    {
+      "category": "remove-exif-data",
+      "rank": 4,
       "domain": "bytescrub.com",
       "name": "ByteScrub",
       "tested_url": "https://bytescrub.com/",
@@ -26610,7 +26680,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 4,
+      "rank": 5,
       "domain": "ailabelremover.me",
       "name": "AI Label Remover",
       "tested_url": "https://ailabelremover.me/",
@@ -26645,7 +26715,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 5,
+      "rank": 6,
       "domain": "metadatacleaner.org",
       "name": "MetadataCleaner",
       "tested_url": "https://metadatacleaner.org/photo-metadata-remover",
@@ -26680,7 +26750,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 6,
+      "rank": 7,
       "domain": "exifremover.com",
       "name": "EXIF Remover",
       "tested_url": "https://exifremover.com/",
@@ -26715,7 +26785,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 7,
+      "rank": 8,
       "domain": "geosolver.app",
       "name": "GeoSolver",
       "tested_url": "https://geosolver.app/tools/exif-data-remover",
@@ -26750,7 +26820,7 @@
     },
     {
       "category": "remove-exif-data",
-      "rank": 8,
+      "rank": 9,
       "domain": "metadataremover.ai",
       "name": "MetadataRemover.ai",
       "tested_url": "https://metadataremover.ai/exif-remover",
