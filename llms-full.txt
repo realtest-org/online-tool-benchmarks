@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-28, RealTest indexes **789 verified product profiles**, **68 active task categories**, and **829 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-28, RealTest indexes **494 verified product profiles**, **68 active task categories**, and **830 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -42,7 +42,7 @@
 - [Image resizer](https://realtest.org/tasks/image-resizer/): Compare image resizing dimensions accuracy, aspect ratio preservation, resampling interpolation sharpness, and free export limits (24 released, 22 no-login & watermark-free; top: pimg.pro (96/100), simpleimageresizer.com (96/100), anyimageai.com (95/100))
 - [AI summarizer](https://realtest.org/tasks/ai-summarizer/): Compare AI text and multimodal summarization factual fidelity, key figures retention, condensation efficiency and free export limits (3 released, 1 no-login & watermark-free; top: invisiblecharacter.io (76/100), justdone.com (69/100), netus.ai (68/100))
 - [PDF to Excel](https://realtest.org/tasks/pdf-to-excel/): Compare PDF to Excel spreadsheet table layout recognition, multi-column alignment, numerical accuracy, multi-page retention, and free export limits (3 released, 1 no-login & watermark-free; top: pdf.io (97/100), fovata.com (95/100), openclawhirehuman.com (86/100))
-- [Image to PDF](https://realtest.org/tasks/image-to-pdf/): Compare image to PDF container compliance, pixel resolution retention, aspect ratio preservation, and free export limits (12 released, 8 no-login & watermark-free; top: image2layers.org (99/100), tidykit.io (99/100), myonlineimages.top (98/100))
+- [Image to PDF](https://realtest.org/tasks/image-to-pdf/): Compare image to PDF container compliance, pixel resolution retention, aspect ratio preservation, and free export limits (13 released, 9 no-login & watermark-free; top: image2layers.org (99/100), tidykit.io (99/100), myonlineimages.top (98/100))
 - [Video background removal](https://realtest.org/tasks/video-background-remover/): Compare video background removal cleanliness, transparent alpha support, duration & resolution retention, and free watermark/length limits (4 released, 3 no-login & watermark-free; top: videobgcut.com (92/100), cutoutup.com (89/100), bgremover.com (82/100))
 - [Template AI photo-to-video effects](https://realtest.org/tasks/ai-template-video/): Compare template AI photo-to-video effects animation fidelity, subject preservation, resolution, duration, and free watermark export gates (1 released, 0 no-login & watermark-free; top: makerapvideo.com (84/100))
 - [AI portrait stylizer](https://realtest.org/tasks/ai-portrait-stylizer/): Compare AI portrait stylizer and avatar effects for stylistic transformation, subject composition preservation, output resolution, and free watermark gates (2 released, 2 no-login & watermark-free; top: fotoapta.com (98/100), gta6mandy.lol (90/100))
@@ -80,10 +80,10 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 829 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 68 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 830 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 68 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (789 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (68 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (494 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (68 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -92,7 +92,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 829 released reports and 789 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 830 released reports and 494 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -100,7 +100,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (829 Released Assessments Across 68 Categories & 789 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (830 Released Assessments Across 68 Categories & 494 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 80 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -936,7 +936,7 @@
 | #2 | fovata.com | `fovata.com` | **95** (94.5) | — / — | No | Yes | XLSX · Output attached | `1.88s` | 2026-11-29 | FOVATA (fovata.com) provides 100 free conversion pages/month (20/day) on verified free accounts, exporting a native 17.5 KB .xlsx workbook in 1.88s with 1.0 header recall, 100.0% cell retention, and full page-2 preservation; guest access uses Turnstile and paid plans start at $19/mo. | [Profile](https://realtest.org/tools/fovata.com/#feature-pdf-to-excel) · [Report](https://realtest.org/reviews/pdf-to-excel/fovata.com/) |
 | #3 | openclawhirehuman.com | `openclawhirehuman.com` | **86** (86.3) | — / — | No | Yes | XLSX · Output attached | `3.59s` | 2026-11-18 | 100 free starter credits cover 5 jobs (20 credits each), exporting a native .xlsx workbook in 3.59s with 1.0 header recall and 100.0% table cell retention while cleanly omitting non-table prose. | [Profile](https://realtest.org/tools/openclawhirehuman.com/#feature-pdf-to-excel) · [Report](https://realtest.org/reviews/pdf-to-excel/openclawhirehuman.com/) |
 
-## Table 34: Image to PDF (`image-to-pdf` · Fixture `anchor_img2pdf_v1` · 12 Tools)
+## Table 34: Image to PDF (`image-to-pdf` · Fixture `anchor_img2pdf_v1` · 13 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | image2layers.org | `image2layers.org` | **99** (98.8) | — / — | Yes | Yes | PDF · Output attached | `0.11s` | 2026-12-18 | Image to Layers' PNG-to-PDF converter runs completely ad-free and locally in the browser with zero login or file uploads, exporting a lossless, watermark-free 1,600×1,200 single-page PDF (62.5 KB) in 0.11s alongside highly transparent operator and USD pricing disclosures; the main trade-off is that merging multiple images into one combined PDF requires a paid pack ($1.99+) or plan, whereas individual conversions remain free. | [Profile](https://realtest.org/tools/image2layers.org/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/image2layers.org/) |
@@ -948,9 +948,10 @@
 | #7 | jpegtopdf.org | `jpegtopdf.org` | **97** (97.3) | — / — | Yes | No/Gated | PDF · Output attached | `1s` | 2026-11-25 | JPEG to PDF converts the 1600x1200 anchor entirely locally in the browser with no signup, exporting a clean, watermark-free 179.6 KiB single-page A4 Landscape PDF with 100% pixel retention (100/100 capability) and zero server uploads. | [Profile](https://realtest.org/tools/jpegtopdf.org/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/jpegtopdf.org/) |
 | #8 | jpg2pdf.com | `jpg2pdf.com` | **97** (97.3) | — / — | Yes | No/Gated | PDF · Output attached | `2s` | 2026-11-16 | JPG to PDF converted the 1600x1200 high-resolution anchor image into a valid single-page PDF in 2.0 seconds with 100% resolution retention. The service is 100% free with no login required and commits to auto-deleting files within one hour, delivering excellent lightweight conversion efficiency and privacy transparency. | [Profile](https://realtest.org/tools/jpg2pdf.com/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/jpg2pdf.com/) |
 | #9 | bizntools.com | `bizntools.com` | **97** (97) | — / — | Yes | Yes | PDF · Output attached | `0.21s` | 2026-12-09 | BiznTools JPG to PDF—offered 100% free without login by solo maker Syed Talha—synthesizes a watermark-free 1,600x1,200 full-resolution 1-page A4 PDF locally in 0.21s with zero uploads (61.5 KB, 100% resolution retention under default Original detail), complete with 40-image/80 MB batches, A4/Letter/Fit-to-image sizing, margins, 1/2/4-up layouts, and live preview; main trade-offs are default Google AdSense/GA4 tracking (with a footer opt-out), no disclosed corporate entity, and image-only PDFs without OCR. | [Profile](https://realtest.org/tools/bizntools.com/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/bizntools.com/) |
-| #10 | clearclip-video-to-mp3.wuj63446.chatgpt.site | `clearclip-video-to-mp3.wuj63446.chatgpt.site` | **95** (94.9) | — / — | Yes | Yes | PDF · Output attached | `1.72s` | 2026-12-22 | Clearclip's Image to PDF tool excels in privacy and restraint: 100% free without login, ad-free, and zero third-party trackers, assembling a 1,600x1,200 full-resolution unwatermarked landscape A4 PDF (198.0 KB) locally via pdf-lib in 1.72s (including initial script lazy-load) with 0 bytes uploaded and exact 4:3 geometry preserved. Limitations are fixed A4 centering (no US Letter, Fit-to-Image, or margin controls) and weaker provenance from hosting on a chatgpt.site subdomain without a disclosed operator, contact email, or standalone privacy policy. | [Profile](https://realtest.org/tools/clearclip-video-to-mp3.wuj63446.chatgpt.site/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/clearclip-video-to-mp3.wuj63446.chatgpt.site/) |
-| #11 | coloringparade.com | `coloringparade.com` | **84** (83.6) | — / — | Yes | Yes | PDF · Output attached | `0.12s` | 2026-12-23 | Coloring Parade's Image to PDF tool is free, login-free, ad-free, and exports watermark-free A4/US Letter PDFs locally in 0.12s with 0 uploaded bytes (supporting up to 40 reordered images), backed by transparent parent-site pricing and AI disclosures. Its main drawback is re-rendering inputs onto a 1,754x1,240 (150-DPI A4) margined lossy JPEG canvas rather than embedding raw 1,600x1,200 pixels losslessly, alongside first-party analytics scripts and an undisclosed corporate operator. | [Profile](https://realtest.org/tools/coloringparade.com/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/coloringparade.com/) |
-| #12 | pdfsealbox.com | `pdfsealbox.com` | **75** (75.1) | — / — | Yes | Yes | PDF · Output attached | `1.89s` | 2026-11-19 | PDF SealBox Images to PDF is 100% free without login, generating a watermark-free 1-page PDF (108.5 KB) locally in 1.89s with zero server uploads and rich layout controls. Under its default A4 + Balanced preset, however, it downscales the 1600x1200 source image to 1389x982 (71.0% pixel retention); users needing full native pixel fidelity should switch to Best and Fit image. | [Profile](https://realtest.org/tools/pdfsealbox.com/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/pdfsealbox.com/) |
+| #10 | printlilt.site | `printlilt.site` | **97** (96.7) | — / — | Yes | Yes | PDF · Output attached | `1.85s` | 2026-12-28 | PrintLilt excels in our Image to PDF benchmark: 100% free, account-free, ad-free, and fully transparent on scope and limits (35/35), with provenance deducted solely for undisclosed corporate entity and address (16/20). Interaction is restrained and clear (30/30), and CDP verified 0 bytes uploaded with zero workspace analytics (15/15). On the 1,600x1,200 master, its browser-local exporter finished in 1.85s (13/15), outputting a valid watermark-free single-page physical layout PDF preserving 100.0% resolution and 4:3 aspect ratio (65/65) with exact paper dimensions, crop marks, and optional 50 mm calibration sheet, deducted 1 point only for handling single-photo/grid layouts rather than merging distinct multi-photo batches (19/20). | [Profile](https://realtest.org/tools/printlilt.site/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/printlilt.site/) |
+| #11 | clearclip-video-to-mp3.wuj63446.chatgpt.site | `clearclip-video-to-mp3.wuj63446.chatgpt.site` | **95** (94.9) | — / — | Yes | Yes | PDF · Output attached | `1.72s` | 2026-12-22 | Clearclip's Image to PDF tool excels in privacy and restraint: 100% free without login, ad-free, and zero third-party trackers, assembling a 1,600x1,200 full-resolution unwatermarked landscape A4 PDF (198.0 KB) locally via pdf-lib in 1.72s (including initial script lazy-load) with 0 bytes uploaded and exact 4:3 geometry preserved. Limitations are fixed A4 centering (no US Letter, Fit-to-Image, or margin controls) and weaker provenance from hosting on a chatgpt.site subdomain without a disclosed operator, contact email, or standalone privacy policy. | [Profile](https://realtest.org/tools/clearclip-video-to-mp3.wuj63446.chatgpt.site/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/clearclip-video-to-mp3.wuj63446.chatgpt.site/) |
+| #12 | coloringparade.com | `coloringparade.com` | **84** (83.6) | — / — | Yes | Yes | PDF · Output attached | `0.12s` | 2026-12-23 | Coloring Parade's Image to PDF tool is free, login-free, ad-free, and exports watermark-free A4/US Letter PDFs locally in 0.12s with 0 uploaded bytes (supporting up to 40 reordered images), backed by transparent parent-site pricing and AI disclosures. Its main drawback is re-rendering inputs onto a 1,754x1,240 (150-DPI A4) margined lossy JPEG canvas rather than embedding raw 1,600x1,200 pixels losslessly, alongside first-party analytics scripts and an undisclosed corporate operator. | [Profile](https://realtest.org/tools/coloringparade.com/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/coloringparade.com/) |
+| #13 | pdfsealbox.com | `pdfsealbox.com` | **75** (75.1) | — / — | Yes | Yes | PDF · Output attached | `1.89s` | 2026-11-19 | PDF SealBox Images to PDF is 100% free without login, generating a watermark-free 1-page PDF (108.5 KB) locally in 1.89s with zero server uploads and rich layout controls. Under its default A4 + Balanced preset, however, it downscales the 1600x1200 source image to 1389x982 (71.0% pixel retention); users needing full native pixel fidelity should switch to Best and Fit image. | [Profile](https://realtest.org/tools/pdfsealbox.com/#feature-image-to-pdf) · [Report](https://realtest.org/reviews/image-to-pdf/pdfsealbox.com/) |
 
 ## Table 35: Video background removal (`video-background-remover` · Fixture `anchor_videobg_v1` · 4 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1203,88 +1204,54 @@
 | #1 | datahub.ac.cn | `datahub.ac.cn` | **98** (98.2) | — / — | Yes | Yes | ZIP · Output attached | `0.38s` | 2026-12-23 | DataHub Tools' PDF to Images module is completely free, no-account, and ad-free (35/35 pricing transparency, 30/30 restraint), executing locally via pdf.js + fflate in 0.38s with zero uploaded document bytes to output a complete 2-page 144 DPI watermark-free JPG ZIP (15/15 speed, 65/65 quality, 20/20 deliverable specs, 96.07% render SSIM, plus 216 DPI, PNG, and custom page ranges); minor trade-offs are default GA4 and conversion pings without opt-out (14/15 privacy), no disclosed corporate legal entity (15/20 provenance), and a 20-page / 30 MB batch cap. | [Profile](https://realtest.org/tools/datahub.ac.cn/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/datahub.ac.cn/) |
 | #2 | pdfminto.com | `pdfminto.com` | **96** (96.2) | — / — | Yes | Yes | ZIP · Output attached | `2.55s` | 2026-12-23 | PDFMinto's PDF to images module is completely free, no-account, and ad-free (34/35 pricing transparency, 30/30 restraint), executing with 0 outbound network requests after rejecting opt-in analytics (15/15 privacy) to produce a 1,205.1 KB lossless 144 DPI PNG 2-page ZIP in 2.55s locally (65/65 quality, 20/20 deliverable specs, 13/15 speed, 96.16% render SSIM, with reorder/rotate and up to 50 pages); main trade-offs are an undisclosed corporate operator (13/20 provenance), a 144 DPI ceiling, and slightly slower local PNG encoding than lossy JPG tools. | [Profile](https://realtest.org/tools/pdfminto.com/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/pdfminto.com/) |
 
-## Table 69: Product Profiles & Verified Pricing Index (789 Products, No Cross-Task Average)
+## Table 69: Product Profiles & Verified Pricing Index (494 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
 | 11zon | `11zon.com` | Completely free | 4 | pdf-merge-split (95/100), image-compressor (81/100), pdf-compress (75/100), pdf-to-word (72/100) | [11zon.com](https://realtest.org/tools/11zon.com/) |
 | 123apps | `123apps.com` | Free tier + subscription | 4 | pdf-to-word (97/100), pdf-compress (97/100), video-compressor (76/100), video-watermark-remover (94/100) | [123apps.com](https://realtest.org/tools/123apps.com/) |
-| AccurateScribe.ai | `accuratescribe.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [accuratescribe.ai](https://realtest.org/tools/accuratescribe.ai/) |
 | Aconvert | `aconvert.com` | Completely free | 4 | image-compressor (86/100), pdf-to-word (79/100), pdf-compress (96/100), video-compressor (85/100) | [aconvert.com](https://realtest.org/tools/aconvert.com/) |
 | Adobe | `adobe.com` | Free tier + subscription | 4 | background-remover (77/100), image-generator (90/100), object-remover (89/100), image-upscaler (88/100) | [adobe.com](https://realtest.org/tools/adobe.com/) |
 | Ad Studio by Brevo | `ads.brevo.com` | 3 free one-time generations (no card required); paid plans from $19/month ($180/year billed annually) | 1 | image-resizer (94/100) | [ads.brevo.com](https://realtest.org/tools/ads.brevo.com/) |
 | Aesthetic Bio Maker | `aestheticbiomaker.net` | 100% Free (Ad-supported via Google AdSense; no login required, browser-local bio editor and micro-tools) | 1 | unicode-text-styler (94/100) | [aestheticbiomaker.net](https://realtest.org/tools/aestheticbiomaker.net/) |
 | AI Image to Image | `ai-image-to-image.net` | Subscription + credits | 1 | image-to-image (82/100) | [ai-image-to-image.net](https://realtest.org/tools/ai-image-to-image.net/) |
-| Meigen AI | `ai-meigen.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [ai-meigen.com](https://realtest.org/tools/ai-meigen.com/) |
 | AI Video Download | `ai-video-download.com` | Free no-login web converter; optional per-call x402 API (0.05 USDC/call) | 2 | audio-extractor (93/100), audio-converter (91/100) | [ai-video-download.com](https://realtest.org/tools/ai-video-download.com/) |
 | Nero AI | `ai.nero.com` | Subscription + credits | 6 | photo-restoration (79/100), image-generator (91/100), background-remover (80/100), image-compressor (88/100), image-upscaler (84/100), object-remover (77/100) | [ai.nero.com](https://realtest.org/tools/ai.nero.com/) |
-| AI Age Changer | `aiagechanger.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [aiagechanger.com](https://realtest.org/tools/aiagechanger.com/) |
 | AI Arch Generator | `aiarchgenerator.com` | Watermarked guest/free trial + 12-month one-time credit packs ($6–$29; $4.50+ on 25% promo) and monthly subscriptions ($19/$49/$99) | 1 | ai-room-redesign (41/100) | [aiarchgenerator.com](https://realtest.org/tools/aiarchgenerator.com/) |
-| AIBanner | `aibanner.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [aibanner.ai](https://realtest.org/tools/aibanner.ai/) |
-| AI Character Swap | `aicharacterswap.org` | Paid-only credits & subscriptions (no free signup credits; one-time packs from $8.99 never expire, or $11.99–$99.99/mo & $119.99–$999.99/yr) | 0 | Pricing & capability edges indexed | [aicharacterswap.org](https://realtest.org/tools/aicharacterswap.org/) |
-| AI Clothes Change | `aiclotheschange.org` | Free tier + credits | 0 | Pricing & capability edges indexed | [aiclotheschange.org](https://realtest.org/tools/aiclotheschange.org/) |
-| AI Dance Flow | `aidanceflow.com` | Paid plans only | 0 | Pricing & capability edges indexed | [aidanceflow.com](https://realtest.org/tools/aidanceflow.com/) |
 | AIdeaFlow AI Podcast Generator | `aideaflowpodcast.com` | 3 free trial podcasts up to 3 min (no sign-in) + Monthly $9.99–$99.99/mo ($8.25–$73.99/mo billed annually) | 1 | text-to-speech (87/100) | [aideaflowpodcast.com](https://realtest.org/tools/aideaflowpodcast.com/) |
 | AI Ease | `aiease.ai` | Free tier + subscription | 3 | background-remover (79/100), image-upscaler (70/100), image-generator (83/100) | [aiease.ai](https://realtest.org/tools/aiease.ai/) |
-| Reletter | `aiedittextinimage.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [aiedittextinimage.com](https://realtest.org/tools/aiedittextinimage.com/) |
-| AI Effect Studio | `aieffectstudio.com` | Paid plans only | 0 | Pricing & capability edges indexed | [aieffectstudio.com](https://realtest.org/tools/aieffectstudio.com/) |
-| AI Effects Video | `aieffectsvideo.com` | Paid plans only | 0 | Pricing & capability edges indexed | [aieffectsvideo.com](https://realtest.org/tools/aieffectsvideo.com/) |
 | AIFontGen | `aifontgenerator.net` | Free 100 one-time credits (preview only; paid plan required to download created fonts); Pro $19/mo ($180/yr), Studio $49/mo ($468/yr), or one-time personal Font Pass $4.99; free /tools including Image to SVG | 1 | image-vectorizer (95/100) | [aifontgenerator.net](https://realtest.org/tools/aifontgenerator.net/) |
-| Genjutsu AI | `aigenjutsu.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [aigenjutsu.app](https://realtest.org/tools/aigenjutsu.app/) |
-| AI Genjutsu | `aigenjutsu.io` | Paid-only (no free tier): subscriptions $5.99–$24.99/mo (yearly save 20%: $57.50–$239.90/yr) plus non-expiring one-time credit packs $1.99–$34.99 | 0 | Pricing & capability edges indexed | [aigenjutsu.io](https://realtest.org/tools/aigenjutsu.io/) |
 | AIGPTZero | `aigptzero.com` | Free 2 scans/day (10k chars/check) + Subscriptions ($19.99–$99.99/mo or $179.88–$599.88/yr; PDF export paid) | 1 | ai-detector (84/100) | [aigptzero.com](https://realtest.org/tools/aigptzero.com/) |
-| Hotel Lobby AI | `aihotellobby.dev` | Paid plans only | 0 | Pricing & capability edges indexed | [aihotellobby.dev](https://realtest.org/tools/aihotellobby.dev/) |
 | AI Image Generator | `aiimagegenerator.org` | Completely free | 1 | image-generator (79/100) | [aiimagegenerator.org](https://realtest.org/tools/aiimagegenerator.org/) |
-| AI Image to Video | `aiimagetovideo.video` | Subs $9.99–$99.99/mo (annual 2 mos free); one-time packs $12.99–$199.99 | 0 | Pricing & capability edges indexed | [aiimagetovideo.video](https://realtest.org/tools/aiimagetovideo.video/) |
 | AI Label Remover | `ailabelremover.me` | Completely free, no sign-up, browser-local processing (no paid tiers or credit walls) | 1 | remove-exif-data (97/100) | [ailabelremover.me](https://realtest.org/tools/ailabelremover.me/) |
-| AI Mashup Maker | `aimashupmaker.com` | Free no-signup previews; unlocking full WAV export requires Google sign-in and paid credits ($4.99 once, $14.99/5 packs, or $4.99 first-mo / $9.90/mo plans) | 0 | Pricing & capability edges indexed | [aimashupmaker.com](https://realtest.org/tools/aimashupmaker.com/) |
-| AI Music Gen | `aimusicgen.me` | Free tier + subscription | 0 | Pricing & capability edges indexed | [aimusicgen.me](https://realtest.org/tools/aimusicgen.me/) |
 | AI Outfit Changer | `aioutfitchanger.app` | Banner advertises 10 free signup credits (30-day validity, 1 image); one-time credit packs US$9.90–$39.90 (10 credits/image, no subscription) | 1 | ai-outfit-changer (86/100) | [aioutfitchanger.app](https://realtest.org/tools/aioutfitchanger.app/) |
 | AI Producer Tag | `aiproducertag.com` | Free no-login tier (3 AI MP3 tags/day + 4 local audio tools); one-time $6.90 Starter Pack (30 never-expiring credits, 24-bit WAV + commercial license) | 2 | audio-pitch-tempo (94/100), audio-trimmer (95/100) | [aiproducertag.com](https://realtest.org/tools/aiproducertag.com/) |
 | AI Prompt Free | `aipromptfree.com` | 100% Free (No signup, ad-supported with daily IP rate limits) | 1 | image-to-prompt (92/100) | [aipromptfree.com](https://realtest.org/tools/aipromptfree.com/) |
-| AIRAP | `airap.io` | Free utilities & +4 cr/day check-in (1 dual-take rap song) + Subscriptions ($39–$159/mo; annual $372–$1,524/yr) + Never-expiring packs ($9.90–$249) | 0 | Pricing & capability edges indexed | [airap.io](https://realtest.org/tools/airap.io/) |
-| AIRapMaker | `airapmaker.net` | Paid plans only | 0 | Pricing & capability edges indexed | [airapmaker.net](https://realtest.org/tools/airapmaker.net/) |
-| Rapframe | `airapvideos.net` | Paid one-time credit packs ($9.90 for 99 credits, no subscription) | 0 | Pricing & capability edges indexed | [airapvideos.net](https://realtest.org/tools/airapvideos.net/) |
-| Airender | `airender.app` | Free tier + subscription | 0 | Pricing & capability edges indexed | [airender.app](https://realtest.org/tools/airender.app/) |
 | AI Room Design | `airoomdesign.co` | Subscription + credits | 1 | ai-room-redesign (52/100) | [airoomdesign.co](https://realtest.org/tools/airoomdesign.co/) |
-| AI Room Redesign | `airoomredesign.ai` | Free tier + one-time unlock | 0 | Pricing & capability edges indexed | [airoomredesign.ai](https://realtest.org/tools/airoomredesign.ai/) |
 | AI Room Redesign | `airoomredesign.net` | Subscription + credits | 1 | ai-room-redesign (50/100) | [airoomredesign.net](https://realtest.org/tools/airoomredesign.net/) |
 | Aiseesoft | `aiseesoft.com` | Completely free | 4 | image-upscaler (83/100), background-remover (84/100), image-compressor (87/100), object-remover (72/100) | [aiseesoft.com](https://realtest.org/tools/aiseesoft.com/) |
 | AI Trend Club | `aitrendclub.com` | Subscription + credits | 1 | image-generator (97/100) | [aitrendclub.com](https://realtest.org/tools/aitrendclub.com/) |
-| AI Trend Video | `aitrendvideo.net` | Paid plans only | 0 | Pricing & capability edges indexed | [aitrendvideo.net](https://realtest.org/tools/aitrendvideo.net/) |
-| AI Try On | `aitryon.net` | Built-in example & local preview free without login; live try-on requires Google sign-in at 1 credit/run (no credit packs or subscriptions currently sold; sign-up credit grant not stated upfront) | 0 | Pricing & capability edges indexed | [aitryon.net](https://realtest.org/tools/aitryon.net/) |
-| AI Undetectable | `aiundetectable.com` | Paid-only subscription (no free trial); $9.99–$31/mo or $60–$189/yr billed via PayPal | 0 | Pricing & capability edges indexed | [aiundetectable.com](https://realtest.org/tools/aiundetectable.com/) |
-| aivd.ai | `aivd.ai` | 1 free HappyWan trial pass on sign-up (+30 Google sign-up credits) + 1-year one-time credit packs from US$4.9 + Annual from US$19.9/yr & Monthly from US$12.9/mo | 0 | Pricing & capability edges indexed | [aivd.ai](https://realtest.org/tools/aivd.ai/) |
-| AIVideoFree | `aivideofree.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [aivideofree.com](https://realtest.org/tools/aivideofree.com/) |
 | Amberscript | `amberscript.com` | Free tier + subscription | 1 | audio-transcription (86/100) | [amberscript.com](https://realtest.org/tools/amberscript.com/) |
-| Animate Picture | `animatepicture.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [animatepicture.app](https://realtest.org/tools/animatepicture.app/) |
 | AnyConv | `anyconv.com` | Completely free | 1 | pdf-to-word (80/100) | [anyconv.com](https://realtest.org/tools/anyconv.com/) |
 | Nano Image | `anyimageai.com` | Free 8 cr/mo (no watermark, personal eval); Starter $9.90/mo & Pro $49.90/mo (rollover) plus non-expiring packs from $2.99 | 1 | image-resizer (95/100) | [anyimageai.com](https://realtest.org/tools/anyimageai.com/) |
 | AnyPose | `anypose.art` | Free tier + credits | 1 | ai-video-object-swap (79/100) | [anypose.art](https://realtest.org/tools/anypose.art/) |
-| AnyToWav | `anytowav.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [anytowav.com](https://realtest.org/tools/anytowav.com/) |
 | APIXO | `apixo.ai` | Subscription + credits | 2 | image-generator (89/100), ai-video-creation (88/100) | [apixo.ai](https://realtest.org/tools/apixo.ai/) |
 | Apowersoft | `apowersoft.com` | Free tier + subscription | 1 | video-compressor (95/100) | [apowersoft.com](https://realtest.org/tools/apowersoft.com/) |
 | APPLORE | `applore.app` | Free tier + subscription | 1 | image-generator (92/100) | [applore.app](https://realtest.org/tools/applore.app/) |
 | Asciiwave | `asciiwave.com` | Completely free | 1 | pixel-art-converter (81/100) | [asciiwave.com](https://realtest.org/tools/asciiwave.com/) |
-| audio2clean | `audio2clean.org` | Paid-only server AI cleanup (one-time minute packs $2.99/30m, $9.99/2h; monthly $9.99–$39.99/mo, yearly $99.90–$399.90/yr; no free trial); browser-local Loudness Normalizer free up to 20 min WAV | 0 | Pricing & capability edges indexed | [audio2clean.org](https://realtest.org/tools/audio2clean.org/) |
-| Audio2Text.io | `audio2text.io` | Free tier + credits | 0 | Pricing & capability edges indexed | [audio2text.io](https://realtest.org/tools/audio2text.io/) |
 | Audioalter | `audioalter.com` | Completely free | 1 | voice-isolator (96/100) | [audioalter.com](https://realtest.org/tools/audioalter.com/) |
 | Audio Convert | `audioconvert.app` | Hybrid subscriptions & one-time minute packs ($9.90/mo, $58.80/yr, or $20/200-min one-time; homepage advertises free transcription omitted from /pricing) | 1 | audio-transcription (73/100) | [audioconvert.app](https://realtest.org/tools/audioconvert.app/) |
 | AudioMIDI | `audiomidi.app` | Completely free | 1 | audio-to-midi (92/100) | [audiomidi.app](https://realtest.org/tools/audiomidi.app/) |
-| AudioStrip | `audiostrip.co.uk` | Free tier + subscription | 0 | Pricing & capability edges indexed | [audiostrip.co.uk](https://realtest.org/tools/audiostrip.co.uk/) |
 | Audio Transcriber | `audiotranscriber.org` | Subscription + credits | 2 | audio-extractor (97/100), audio-converter (95/100) | [audiotranscriber.org](https://realtest.org/tools/audiotranscriber.org/) |
 | Audo AI | `audo.ai` | Free tier + credits | 1 | audio-transcription (89/100) | [audo.ai](https://realtest.org/tools/audo.ai/) |
 | Auphonic | `auphonic.com` | Subscription + credits | 1 | voice-isolator (81/100) | [auphonic.com](https://realtest.org/tools/auphonic.com/) |
-| Autober | `autober.net` | Paid plans only | 0 | Pricing & capability edges indexed | [autober.net](https://realtest.org/tools/autober.net/) |
 | Autotracer | `autotracer.org` | Completely free | 1 | image-vectorizer (93/100) | [autotracer.org](https://realtest.org/tools/autotracer.org/) |
 | AVCLabs | `avclabs.com` | Subscription + credits | 1 | background-remover (82/100) | [avclabs.com](https://realtest.org/tools/avclabs.com/) |
 | avepdf.com | `avepdf.com` | Free tier + subscription | 4 | pdf-compress (95/100), pdf-ocr (94/100), pdf-merge-split (94/100), pdf-to-word (76/100) | [avepdf.com](https://realtest.org/tools/avepdf.com/) |
 | AxiomOrdo | `axiomordo.com` | Free tier + one-time unlock | 1 | pdf-merge-split (99/100) | [axiomordo.com](https://realtest.org/tools/axiomordo.com/) |
 | BackGone | `backgone.com` | Subscription + credits | 1 | background-remover (80/100) | [backgone.com](https://realtest.org/tools/backgone.com/) |
 | Background Audio Remover | `backgroundaudioremover.com` | Subscription + credits | 1 | voice-isolator (90/100) | [backgroundaudioremover.com](https://realtest.org/tools/backgroundaudioremover.com/) |
-| Background Noise Remover | `backgroundnoiseremover.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [backgroundnoiseremover.net](https://realtest.org/tools/backgroundnoiseremover.net/) |
 | Banana Pro AI | `bananaproai.app` | Subscription + credits | 1 | ai-product-background (58/100) | [bananaproai.app](https://realtest.org/tools/bananaproai.app/) |
-| BandLab | `bandlab.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [bandlab.com](https://realtest.org/tools/bandlab.com/) |
 | BeadSketch | `beadsketch.art` | Completely free | 1 | pixel-art-converter (93/100) | [beadsketch.art](https://realtest.org/tools/beadsketch.art/) |
 | BeamPetal | `beampetal.com` | Subscription + credits | 1 | image-resizer (94/100) | [beampetal.com](https://realtest.org/tools/beampetal.com/) |
 | BeFunky | `befunky.com` | Free tier + subscription | 1 | image-generator (91/100) | [befunky.com](https://realtest.org/tools/befunky.com/) |
@@ -1296,38 +1263,23 @@
 | BIRME | `birme.net` | Completely free | 3 | background-remover (83/100), image-compressor (83/100), image-upscaler (94/100) | [birme.net](https://realtest.org/tools/birme.net/) |
 | BiznTools | `bizntools.com` | Completely free | 3 | pdf-merge-split (97/100), image-resizer (94/100), image-to-pdf (97/100) | [bizntools.com](https://realtest.org/tools/bizntools.com/) |
 | Black to Colour | `blacktocolor.com` | 2 free on signup; one-time credits from $9.9 | 1 | photo-colorizer (53/100) | [blacktocolor.com](https://realtest.org/tools/blacktocolor.com/) |
-| BlessingTune | `blessingtune.com` | Free no-login 60s sung preview & printable lyric card + one-time non-expiring full MP3 unlocks (1 Song US$29.99 / 3 Songs US$49.99 / 6 Songs US$79.99, no subscription) | 0 | Pricing & capability edges indexed | [blessingtune.com](https://realtest.org/tools/blessingtune.com/) |
-| Blinkvid | `blinkvid.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [blinkvid.net](https://realtest.org/tools/blinkvid.net/) |
 | Bulk Resize Photos | `bulkresizephotos.com` | Completely free | 2 | image-compressor (82/100), image-resizer (95/100) | [bulkresizephotos.com](https://realtest.org/tools/bulkresizephotos.com/) |
 | Burning Bridges AI | `burningbridgesai.com` | Free tier + subscription | 1 | image-generator (94/100) | [burningbridgesai.com](https://realtest.org/tools/burningbridgesai.com/) |
 | ByteScrub | `bytescrub.com` | Freemium local cleaner + one-time 7-day pass ($4.99) and Pro subscription ($9/mo or $59/yr) | 1 | remove-exif-data (97/100) | [bytescrub.com](https://realtest.org/tools/bytescrub.com/) |
 | CADMorph | `cadmorph.com` | 100% Free ($0 local browser engine; unlimited sign-up-free AutoCAD 2000 .DXF and layered .SVG exports, watermark-free with commercial use) | 1 | image-vectorizer (80/100) | [cadmorph.com](https://realtest.org/tools/cadmorph.com/) |
-| CAMB.AI | `camb.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [camb.ai](https://realtest.org/tools/camb.ai/) |
-| Cantesse | `cantesse.com` | Free 30-second real preview; Single $19 / Trio $59 one-time purchase (no subscription) | 0 | Pricing & capability edges indexed | [cantesse.com](https://realtest.org/tools/cantesse.com/) |
 | Canva | `canva.com` | Free tier + subscription | 1 | background-remover (95/100) | [canva.com](https://realtest.org/tools/canva.com/) |
-| CapCut | `capcut.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [capcut.com](https://realtest.org/tools/capcut.com/) |
-| Cartoon Video AI | `cartoonvideoai.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [cartoonvideoai.com](https://realtest.org/tools/cartoonvideoai.com/) |
-| China AI | `chinaai.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [chinaai.app](https://realtest.org/tools/chinaai.app/) |
-| Christmas Dance AI | `christmasdanceai.com` | Paid plans only | 0 | Pricing & capability edges indexed | [christmasdanceai.com](https://realtest.org/tools/christmasdanceai.com/) |
-| Cicadas.ai | `cicadas.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [cicadas.ai](https://realtest.org/tools/cicadas.ai/) |
-| Cicilili | `cicilili.com` | Paid plans only | 0 | Pricing & capability edges indexed | [cicilili.com](https://realtest.org/tools/cicilili.com/) |
 | Claid.ai | `claid.ai` | Free tier + subscription | 3 | background-remover (82/100), image-upscaler (96/100), ai-product-background (62/100) | [claid.ai](https://realtest.org/tools/claid.ai/) |
 | Cleanup.pictures | `cleanup.pictures` | Free tier + subscription | 1 | object-remover (80/100) | [cleanup.pictures](https://realtest.org/tools/cleanup.pictures/) |
 | Cleanvoice AI | `cleanvoice.ai` | Subscription + credits | 2 | audio-transcription (70/100), voice-isolator (91/100) | [cleanvoice.ai](https://realtest.org/tools/cleanvoice.ai/) |
-| Clean Voice | `cleanvoice.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [cleanvoice.app](https://realtest.org/tools/cleanvoice.app/) |
 | Clearclip | `clearclip-video-to-mp3.wuj63446.chatgpt.site` | 100% free with no account, pure on-device browser processing (no paid plans, no login, no ads) | 2 | image-to-pdf (95/100), audio-extractor (96/100) | [clearclip-video-to-mp3.wuj63446.chatgpt.site](https://realtest.org/tools/clearclip-video-to-mp3.wuj63446.chatgpt.site/) |
 | CleverPDF | `cleverpdf.com` | Completely free | 3 | pdf-to-word (83/100), pdf-compress (73/100), pdf-merge-split (96/100) | [cleverpdf.com](https://realtest.org/tools/cleverpdf.com/) |
 | Clideo | `clideo.com` | Free tier + subscription | 4 | text-to-speech (87/100), video-compressor (84/100), subtitle-generator (79/100), audio-translation (80/100) | [clideo.com](https://realtest.org/tools/clideo.com/) |
-| Clipchamp | `clipchamp.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [clipchamp.com](https://realtest.org/tools/clipchamp.com/) |
 | Clipdrop | `clipdrop.co` | Free tier + subscription | 3 | background-remover (91/100), object-remover (84/100), image-upscaler (88/100) | [clipdrop.co](https://realtest.org/tools/clipdrop.co/) |
 | Clipfly | `clipfly.ai` | Free tier + subscription | 1 | image-to-video (70/100) | [clipfly.ai](https://realtest.org/tools/clipfly.ai/) |
-| ClipMorph | `clipmorph.app` | Paid plans only | 0 | Pricing & capability edges indexed | [clipmorph.app](https://realtest.org/tools/clipmorph.app/) |
 | Clipping Magic | `clippingmagic.com` | Free tier + subscription | 1 | background-remover (76/100) | [clippingmagic.com](https://realtest.org/tools/clippingmagic.com/) |
 | ClipScript | `clipscript.app` | Free tier + credits | 2 | audio-transcription (77/100), subtitle-generator (84/100) | [clipscript.app](https://realtest.org/tools/clipscript.app/) |
-| CloneCut | `clonecut.net` | Paid credit-based (Monthly from $19.9 / Yearly from $118.8 / 365-day credit packs from $9.90) | 0 | Pricing & capability edges indexed | [clonecut.net](https://realtest.org/tools/clonecut.net/) |
 | CloudConvert | `cloudconvert.com` | Subscription + credits | 5 | pdf-compress (98/100), pdf-merge-split (98/100), pdf-to-markdown (96/100), image-compressor (93/100), pdf-to-word (93/100) | [cloudconvert.com](https://realtest.org/tools/cloudconvert.com/) |
 | Cocuyo | `cocuyo.ai` | Free local tools; flexible top-ups from $1 (100 cr/$) or Basic $5/mo | 6 | background-remover (89/100), image-compressor (92/100), audio-transcription (74/100), image-resizer (95/100), audio-extractor (97/100), audio-trimmer (97/100) | [cocuyo.ai](https://realtest.org/tools/cocuyo.ai/) |
-| Collart AI | `collart.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [collart.ai](https://realtest.org/tools/collart.ai/) |
 | Coloring Parade | `coloringparade.com` | Subscription + credits | 1 | image-to-pdf (84/100) | [coloringparade.com](https://realtest.org/tools/coloringparade.com/) |
 | ComicStory AI | `comicstoryai.com` | Subscription + credits | 1 | tattoo-stencil-maker (97/100) | [comicstoryai.com](https://realtest.org/tools/comicstoryai.com/) |
 | Compress2Go | `compress2go.com` | Free tier + subscription | 3 | image-compressor (84/100), pdf-compress (97/100), video-compressor (84/100) | [compress2go.com](https://realtest.org/tools/compress2go.com/) |
@@ -1340,8 +1292,6 @@
 | Copyleaks | `copyleaks.com` | Free tier + subscription | 1 | ai-detector (94/100) | [copyleaks.com](https://realtest.org/tools/copyleaks.com/) |
 | Create Image | `createimage.online` | Paid plans only | 3 | ai-video-creation (88/100), image-generator (84/100), image-to-video (83/100) | [createimage.online](https://realtest.org/tools/createimage.online/) |
 | NightCafe Creator | `creator.nightcafe.studio` | Free tier + subscription | 1 | image-generator (86/100) | [creator.nightcafe.studio](https://realtest.org/tools/creator.nightcafe.studio/) |
-| Creatune AI | `creatune.ai` | 15 free signup credits; monthly/annual subscriptions plus non-expiring one-time credit packs | 0 | Pricing & capability edges indexed | [creatune.ai](https://realtest.org/tools/creatune.ai/) |
-| CubistAI | `cubistai.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [cubistai.app](https://realtest.org/tools/cubistai.app/) |
 | CueConvert | `cueconvert.com` | Completely free | 1 | subtitle-generator (77/100) | [cueconvert.com](https://realtest.org/tools/cueconvert.com/) |
 | Cursivify | `cursivify.com` | Completely free | 1 | unicode-text-styler (96/100) | [cursivify.com](https://realtest.org/tools/cursivify.com/) |
 | Cut AI | `cutai.ai` | Subscription + credits | 1 | video-compressor (90/100) | [cutai.ai](https://realtest.org/tools/cutai.ai/) |
@@ -1352,57 +1302,31 @@
 | Dance Generator | `dancegenerator.video` | Subscription + credits | 1 | image-generator (85/100) | [dancegenerator.video](https://realtest.org/tools/dancegenerator.video/) |
 | DapplePilot | `dapplepilot.com` | 63 browser tools 100% free & no signup; separate inquiry/invite-only consulting services | 1 | pdf-merge-split (98/100) | [dapplepilot.com](https://realtest.org/tools/dapplepilot.com/) |
 | DataHub Tools | `datahub.ac.cn` | Completely free | 2 | pdf-merge-split (98/100), pdf-to-image (98/100) | [datahub.ac.cn](https://realtest.org/tools/datahub.ac.cn/) |
-| Datalab | `datalab.to` | Free tier + subscription | 0 | Pricing & capability edges indexed | [datalab.to](https://realtest.org/tools/datalab.to/) |
-| DaVinci Resolve Online (davinciresolve.lol) | `davinciresolve.lol` | Paid subscription only; $9–$99/mo (yearly shows $7.50–$82.50/mo equivalent) | 0 | Pricing & capability edges indexed | [davinciresolve.lol](https://realtest.org/tools/davinciresolve.lol/) |
-| Days in Song | `daysinsong.com` | Free previews; US$14.99 one-time unlock | 0 | Pricing & capability edges indexed | [daysinsong.com](https://realtest.org/tools/daysinsong.com/) |
 | DeepAI | `deepai.org` | Free tier + subscription | 1 | background-remover (65/100) | [deepai.org](https://realtest.org/tools/deepai.org/) |
 | DeftPDF | `deftpdf.com` | Free tier + subscription | 4 | pdf-to-word (97/100), pdf-compress (97/100), pdf-ocr (97/100), pdf-merge-split (91/100) | [deftpdf.com](https://realtest.org/tools/deftpdf.com/) |
 | DELKARO | `delkaro.de` | Free tier + subscription | 2 | pdf-merge-split (99/100), audio-trimmer (98/100) | [delkaro.de](https://realtest.org/tools/delkaro.de/) |
 | Denoisa | `denoisa.com` | Free 30s no-login preview + 2 free min on sign-up; Weekly $4.99 / Monthly $14.99 or never-expiring packs from $4.99 | 1 | audio-extractor (96/100) | [denoisa.com](https://realtest.org/tools/denoisa.com/) |
 | Depositphotos | `depositphotos.com` | Completely free | 2 | image-upscaler (81/100), background-remover (69/100) | [depositphotos.com](https://realtest.org/tools/depositphotos.com/) |
 | DescribeImage.ai | `describeimage.ai` | Free tier + subscription | 1 | image-to-prompt (90/100) | [describeimage.ai](https://realtest.org/tools/describeimage.ai/) |
-| Describe Music | `describemusic.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [describemusic.net](https://realtest.org/tools/describemusic.net/) |
 | Describe Picture | `describepicture.org` | Subscription + credits | 1 | image-to-prompt (82/100) | [describepicture.org](https://realtest.org/tools/describepicture.org/) |
 | Descript | `descript.com` | Free tier + subscription | 2 | audio-transcription (73/100), text-to-speech (89/100) | [descript.com](https://realtest.org/tools/descript.com/) |
-| DeskConcert AI | `deskconcert.com` | Paid plans only | 0 | Pricing & capability edges indexed | [deskconcert.com](https://realtest.org/tools/deskconcert.com/) |
 | DeWatermark | `dewatermark.ai` | Subscription + credits | 4 | watermark-remover (62/100), background-remover (76/100), image-upscaler (81/100), object-remover (74/100) | [dewatermark.ai](https://realtest.org/tools/dewatermark.ai/) |
-| Doc2X | `doc2x.noedgeai.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [doc2x.noedgeai.com](https://realtest.org/tools/doc2x.noedgeai.com/) |
 | DocFly | `docfly.com` | Free tier + subscription | 3 | pdf-to-word (95/100), pdf-compress (97/100), pdf-merge-split (96/100) | [docfly.com](https://realtest.org/tools/docfly.com/) |
 | docsmall | `docsmall.com` | Completely free | 1 | image-compressor (92/100) | [docsmall.com](https://realtest.org/tools/docsmall.com/) |
-| DocTranslator | `doctranslator.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [doctranslator.com](https://realtest.org/tools/doctranslator.com/) |
 | DomoAI | `domoai.app` | Free tier + subscription | 1 | photo-restoration (81/100) | [domoai.app](https://realtest.org/tools/domoai.app/) |
-| DomoAI (domoai.lol) | `domoai.lol` | 100 welcome credits on sign-up; $9–$49/mo ($90–$490/yr) | 0 | Pricing & capability edges indexed | [domoai.lol](https://realtest.org/tools/domoai.lol/) |
-| Dubbing AI | `dubbingai.io` | Free tier + subscription | 0 | Pricing & capability edges indexed | [dubbingai.io](https://realtest.org/tools/dubbingai.io/) |
 | DubbingNow | `dubbingnow.com` | Free tier + subscription | 1 | ai-dubbing (94/100) | [dubbingnow.com](https://realtest.org/tools/dubbingnow.com/) |
-| Dubverse | `dubverse.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [dubverse.ai](https://realtest.org/tools/dubverse.ai/) |
 | DupliChecker | `duplichecker.com` | Completely free | 1 | image-compressor (90/100) | [duplichecker.com](https://realtest.org/tools/duplichecker.com/) |
-| Dzine | `dzine.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [dzine.ai](https://realtest.org/tools/dzine.ai/) |
-| EaseMate AI | `easemate.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [easemate.net](https://realtest.org/tools/easemate.net/) |
 | EasyTo3D | `easyto3d.com` | Subscription + credits | 1 | glb-model-viewer (92/100) | [easyto3d.com](https://realtest.org/tools/easyto3d.com/) |
-| EasyVideoAI | `easyvideoai.com` | Paid plans only | 0 | Pricing & capability edges indexed | [easyvideoai.com](https://realtest.org/tools/easyvideoai.com/) |
 | EditBright | `editbright.com` | Subscription + credits | 1 | background-remover (77/100) | [editbright.com](https://realtest.org/tools/editbright.com/) |
 | Editpad (iLoveNote) | `editpad.org` | Free tier + subscription | 1 | ai-paraphraser (88/100) | [editpad.org](https://realtest.org/tools/editpad.org/) |
-| EditPhotoText | `editphototext.app` | Free tier + credits | 0 | Pricing & capability edges indexed | [editphototext.app](https://realtest.org/tools/editphototext.app/) |
-| EditTextImage | `edittextimage.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [edittextimage.com](https://realtest.org/tools/edittextimage.com/) |
-| Eleven AI | `elevenai.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [elevenai.app](https://realtest.org/tools/elevenai.app/) |
 | ElevenLabs | `elevenlabs.io` | Free tier + subscription | 2 | text-to-speech (99/100), voice-isolator (97/100) | [elevenlabs.io](https://realtest.org/tools/elevenlabs.io/) |
-| EpubToAudio | `epubtoaudio.org` | Unlimited free browser device-voice read-aloud; AI narration and MP3/M4B downloads paid-only (Monthly $9.99–$49.99/mo, Yearly $99–$499/yr, 12-mo credit packs $9.99–$49.99) | 0 | Pricing & capability edges indexed | [epubtoaudio.org](https://realtest.org/tools/epubtoaudio.org/) |
 | Erase.bg | `erase.bg` | Free tier + credits | 1 | background-remover (60/100) | [erase.bg](https://realtest.org/tools/erase.bg/) |
 | EraseClip | `eraseclip.com` | Subscription + credits | 2 | object-remover (88/100), ai-video-editing (91/100) | [eraseclip.com](https://realtest.org/tools/eraseclip.com/) |
-| EveryGen AI | `everyaigen.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [everyaigen.com](https://realtest.org/tools/everyaigen.com/) |
-| EverygenAI | `everygenai.im` | Subscription + credits | 0 | Pricing & capability edges indexed | [everygenai.im](https://realtest.org/tools/everygenai.im/) |
-| Everygen AI | `everygenai.lol` | Paid plans only | 0 | Pricing & capability edges indexed | [everygenai.lol](https://realtest.org/tools/everygenai.lol/) |
 | EveryTool4U | `everytool4u.com` | Completely free | 6 | image-compressor (80/100), pdf-to-word (81/100), pdf-compress (81/100), pdf-ocr (96/100), pdf-merge-split (97/100), background-remover (73/100) | [everytool4u.com](https://realtest.org/tools/everytool4u.com/) |
 | EXIF Remover | `exifremover.com` | Completely free | 1 | remove-exif-data (96/100) | [exifremover.com](https://realtest.org/tools/exifremover.com/) |
-| ExportAlpha | `exportalpha.com` | 5 trial credits for most new Google sign-ins (watermark-free, 1 cr = 1s video or 1 still) + subscriptions $19/$39/$79/mo ($190/$390/$790/yr) + non-expiring packs from $8.99/60 cr | 0 | Pricing & capability edges indexed | [exportalpha.com](https://realtest.org/tools/exportalpha.com/) |
 | Ezgif | `ezgif.com` | Completely free | 2 | image-compressor (91/100), video-compressor (89/100) | [ezgif.com](https://realtest.org/tools/ezgif.com/) |
 | Fabbo | `fabbo.ai` | Subscription + credits | 3 | image-upscaler (50/100), image-generator (79/100), image-to-video (82/100) | [fabbo.ai](https://realtest.org/tools/fabbo.ai/) |
-| Face & Color | `faceandcolor.com` | Paid only (no free tier); one-time plans ($9.99–$39.99), monthly/annual subscriptions ($9.99–$39.99/mo, 40% off yearly), plus extra credit packs | 0 | Pricing & capability edges indexed | [faceandcolor.com](https://realtest.org/tools/faceandcolor.com/) |
-| Faceless Reels | `faceless-reels.video` | Paid-only subscription (no free tier): Monthly $19/$39/$69 (1,200–5,100 cr/mo) or Yearly $168/$348/$624 (credits roll over while subscribed) | 0 | Pricing & capability edges indexed | [faceless-reels.video](https://realtest.org/tools/faceless-reels.video/) |
-| Faceless Reels Studio | `facelessreels.studio` | Subscription + credits | 0 | Pricing & capability edges indexed | [facelessreels.studio](https://realtest.org/tools/facelessreels.studio/) |
 | FacelessSeries | `facelessseries.com` | Subscription + credits | 1 | ai-video-creation (82/100) | [facelessseries.com](https://realtest.org/tools/facelessseries.com/) |
-| FaceSwapAI | `faceswapai.com` | Paid-only one-time credit packs (no free trial, no subscription: from $19.99 / 600 credits, never expire) | 0 | Pricing & capability edges indexed | [faceswapai.com](https://realtest.org/tools/faceswapai.com/) |
-| Fadr | `fadr.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [fadr.com](https://realtest.org/tools/fadr.com/) |
 | Fancy Text Generator | `fancy-text-generator.app` | 100% Free (No ads, no sign-up, no paid tiers; browser-local Unicode conversion and copy) | 1 | unicode-text-styler (98/100) | [fancy-text-generator.app](https://realtest.org/tools/fancy-text-generator.app/) |
 | Fancy Img | `fancyimg.com` | 100% Free (all 53 local-first browser image tools and desktop app are free with no sign-up or watermarks) | 1 | image-compressor (89/100) | [fancyimg.com](https://realtest.org/tools/fancyimg.com/) |
 | Fancy Text Generator | `fancytextgenerator.dev` | Completely free | 1 | unicode-text-styler (96/100) | [fancytextgenerator.dev](https://realtest.org/tools/fancytextgenerator.dev/) |
@@ -1412,94 +1336,56 @@
 | FileNest WorkTools | `filenest-pages.pages.dev` | Subscription + credits | 4 | image-compressor (91/100), pdf-merge-split (98/100), image-resizer (94/100), image-to-pdf (98/100) | [filenest-pages.pages.dev](https://realtest.org/tools/filenest-pages.pages.dev/) |
 | FilmLune | `filmlune.com` | Free 30 Agent chats/day + 30 eligible signup credits (GPT Image 2 1K); Monthly $19.99–$119.99 / Annual $199.90–$1,199.90 / 1-yr packs $9.99–$49.99 | 2 | image-compressor (94/100), image-resizer (95/100) | [filmlune.com](https://realtest.org/tools/filmlune.com/) |
 | Fine Voice (finevoice.org) | `finevoice.org` | 120-char guest demo + 15 welcome credits; $9.9–$49.9/mo & $9.9–$59.9 credit packs (annual shows /mo equiv.) | 1 | ai-voice-cloning (77/100) | [finevoice.org](https://realtest.org/tools/finevoice.org/) |
-| Cantarte | `finzi.me` | One-time purchase per song (free lyrics & 45s preview; full ~3-min dual MP3 & gift page US$9.99 one-time, no subscription) | 0 | Pricing & capability edges indexed | [finzi.me](https://realtest.org/tools/finzi.me/) |
-| Fireflies.ai | `fireflies.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [fireflies.ai](https://realtest.org/tools/fireflies.ai/) |
 | Fish Audio | `fish.audio` | Free tier + subscription | 2 | audio-transcription (87/100), text-to-speech (94/100) | [fish.audio](https://realtest.org/tools/fish.audio/) |
-| Fish Audio (fishaudio.lol) | `fishaudio.lol` | One-time credit packs without subscriptions ($9–$99 per pack, valid 12 months; web demo workspace available) | 0 | Pricing & capability edges indexed | [fishaudio.lol](https://realtest.org/tools/fishaudio.lol/) |
-| Fish Voice | `fishvoices.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [fishvoices.com](https://realtest.org/tools/fishvoices.com/) |
-| Flair.ai | `flair.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [flair.ai](https://realtest.org/tools/flair.ai/) |
 | FlexClip | `flexclip.com` | Free tier + subscription | 1 | video-compressor (87/100) | [flexclip.com](https://realtest.org/tools/flexclip.com/) |
 | Fliki | `fliki.ai` | Free tier + subscription | 1 | text-to-speech (95/100) | [fliki.ai](https://realtest.org/tools/fliki.ai/) |
-| Flow Music AI | `flow-music.org` | Subscription + credits | 0 | Pricing & capability edges indexed | [flow-music.org](https://realtest.org/tools/flow-music.org/) |
 | Flow AI Video | `flowaivideo.net` | Subscription + credits | 1 | image-generator (89/100) | [flowaivideo.net](https://realtest.org/tools/flowaivideo.net/) |
 | Flow Music AI | `flowmusicai.pro` | Subscription + credits | 2 | ai-song-generator (90/100), audio-to-midi (93/100) | [flowmusicai.pro](https://realtest.org/tools/flowmusicai.pro/) |
-| Flying Car AI | `flyingcarai.io` | Free tier + credits | 0 | Pricing & capability edges indexed | [flyingcarai.io](https://realtest.org/tools/flyingcarai.io/) |
 | Font Generator Pros | `fontgeneratorpros.com` | Completely free | 1 | unicode-text-styler (98/100) | [fontgeneratorpros.com](https://realtest.org/tools/fontgeneratorpros.com/) |
 | FotoApta | `fotoapta.com` | Free tier + one-time unlock | 1 | ai-portrait-stylizer (98/100) | [fotoapta.com](https://realtest.org/tools/fotoapta.com/) |
 | Fotor | `fotor.com` | Subscription + credits | 4 | image-generator (83/100), image-upscaler (81/100), background-remover (74/100), image-compressor (49/100) | [fotor.com](https://realtest.org/tools/fotor.com/) |
 | FOVATA | `fovata.com` | Free 100 pages/mo Excel + 50 AI credits/30d; paid $19–$300/mo | 1 | pdf-to-excel (95/100) | [fovata.com](https://realtest.org/tools/fovata.com/) |
 | Foxit | `foxit.com` | Subscription + credits | 3 | pdf-compress (71/100), pdf-merge-split (96/100), pdf-to-word (94/100) | [foxit.com](https://realtest.org/tools/foxit.com/) |
 | FrAIFlow | `fraiflow.com` | 100% Free (Google AdSense supported; no sign-up required, browser-local PDF, image, audio, and file-privacy tools) | 2 | pdf-merge-split (98/100), remove-exif-data (99/100) | [fraiflow.com](https://realtest.org/tools/fraiflow.com/) |
-| Frameow | `frameow.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [frameow.com](https://realtest.org/tools/frameow.com/) |
 | Free AI Image Editor | `free-ai-image-editor.com` | 3 free daily 1K edits without sign-up (6 cr/day) plus free on-device text editing; +10 daily credits with Google sign-in; non-expiring one-time packs $9.90–$59 | 2 | object-remover (80/100), photo-text-editor (89/100) | [free-ai-image-editor.com](https://realtest.org/tools/free-ai-image-editor.com/) |
 | FreeAIGenerator.ai | `freeaigenerator.ai` | 1 guest image/30d + 30 trial credits on email verification (7d) + $9.99–$59.99/mo or $99.90–$599.90/yr | 1 | image-generator (92/100) | [freeaigenerator.ai](https://realtest.org/tools/freeaigenerator.ai/) |
 | FreeConvert | `freeconvert.com` | Subscription + credits | 3 | pdf-compress (93/100), image-compressor (84/100), pdf-to-word (92/100) | [freeconvert.com](https://realtest.org/tools/freeconvert.com/) |
 | FreeCreate | `freecreate.app` | Free starter & daily login credits + Subscriptions ($10–$80/mo; 50% off annual $60–$480/yr) + Never-expiring credit packs ($4.99–$80) | 1 | image-compressor (92/100) | [freecreate.app](https://realtest.org/tools/freecreate.app/) |
 | FreeFileConvert | `freefileconvert.com` | Free tier + subscription | 1 | image-compressor (86/100) | [freefileconvert.com](https://realtest.org/tools/freefileconvert.com/) |
-| FreeGenVideo | `freegen.video` | Completely free | 0 | Pricing & capability edges indexed | [freegen.video](https://realtest.org/tools/freegen.video/) |
 | Free Music Creator | `freemusiccreator.ai` | Subscription + credits | 1 | voice-isolator (94/100) | [freemusiccreator.ai](https://realtest.org/tools/freemusiccreator.ai/) |
 | FreePDFConvert | `freepdfconvert.com` | Subscription + credits | 3 | pdf-compress (93/100), pdf-to-word (89/100), pdf-merge-split (93/100) | [freepdfconvert.com](https://realtest.org/tools/freepdfconvert.com/) |
 | Freepik | `freepik.com` | Free tier + subscription | 3 | background-remover (84/100), object-remover (76/100), image-generator (86/100) | [freepik.com](https://realtest.org/tools/freepik.com/) |
-| Froging AI | `froging.ai` | Subs $14.99–$199.99/mo (annual $149–$1,999); one-time packs $9.99–$199.99 | 0 | Pricing & capability edges indexed | [froging.ai](https://realtest.org/tools/froging.ai/) |
 | FujinAI | `fujindeai.com` | Free tier + credits | 2 | image-compressor (91/100), image-resizer (94/100) | [fujindeai.com](https://realtest.org/tools/fujindeai.com/) |
-| FullCastBook | `fullcastbook.com` | Paid plans only | 0 | Pricing & capability edges indexed | [fullcastbook.com](https://realtest.org/tools/fullcastbook.com/) |
-| GenBay | `genbay.io` | Paid plans only | 0 | Pricing & capability edges indexed | [genbay.io](https://realtest.org/tools/genbay.io/) |
 | Generador de Lettering | `generadordelettering.org` | 100% Free (no sign-up, client-side browser editor; supported by Google AdSense auto ads) | 1 | unicode-text-styler (92/100) | [generadordelettering.org](https://realtest.org/tools/generadordelettering.org/) |
 | generowanieobrazow.com | `generowanieobrazow.com` | Subscription + credits | 1 | image-generator (81/100) | [generowanieobrazow.com](https://realtest.org/tools/generowanieobrazow.com/) |
-| Genjutsu AI | `genjutsu.video` | Paid plans only | 0 | Pricing & capability edges indexed | [genjutsu.video](https://realtest.org/tools/genjutsu.video/) |
-| Genjutsu AI | `genjutsuai.dev` | Free tier + credits | 0 | Pricing & capability edges indexed | [genjutsuai.dev](https://realtest.org/tools/genjutsuai.dev/) |
 | GeoSolver | `geosolver.app` | Free browser EXIF/ELA utilities + Paid AI geolocation subscriptions ($24.99/mo or $89.99/yr) | 1 | remove-exif-data (90/100) | [geosolver.app](https://realtest.org/tools/geosolver.app/) |
-| Audio Transcription | `getaudiotranscription.com` | Guest trial (1 file <=5 min; login for TXT export) + Free ($0, 3 hrs/mo) + Pro ($6/mo or $60/yr, 20 hrs/mo) | 0 | Pricing & capability edges indexed | [getaudiotranscription.com](https://realtest.org/tools/getaudiotranscription.com/) |
-| Get Hotel Lobby | `gethotellobby.com` | Paid plans only | 0 | Pricing & capability edges indexed | [gethotellobby.com](https://realtest.org/tools/gethotellobby.com/) |
-| getimg.ai | `getimg.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [getimg.ai](https://realtest.org/tools/getimg.ai/) |
-| Get Img AI | `getimgai.org` | Subscription + credits | 0 | Pricing & capability edges indexed | [getimgai.org](https://realtest.org/tools/getimgai.org/) |
 | Glitch Text Generators | `glitchtextgenerators.com` | Completely free | 1 | unicode-text-styler (96/100) | [glitchtextgenerators.com](https://realtest.org/tools/glitchtextgenerators.com/) |
-| Nitro PDF | `gonitro.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [gonitro.com](https://realtest.org/tools/gonitro.com/) |
-| Goodbye Well | `goodbyewell.com` | Free writers & previews + one-time purchases (no subscription: free obituary/eulogy drafts, $14.99 print-ready funeral program PDF, $29.99 custom AI memorial song) | 0 | Pricing & capability edges indexed | [goodbyewell.com](https://realtest.org/tools/goodbyewell.com/) |
-| GoShortsAI | `goshortsai.com` | Daily free login credits + Monthly/Annual subscriptions + Never-expiring credit packs | 0 | Pricing & capability edges indexed | [goshortsai.com](https://realtest.org/tools/goshortsai.com/) |
-| Winston AI | `gowinston.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [gowinston.ai](https://realtest.org/tools/gowinston.ai/) |
 | GPTZero | `gptzero.me` | Free tier + subscription | 1 | ai-detector (96/100) | [gptzero.me](https://realtest.org/tools/gptzero.me/) |
 | Grammarly | `grammarly.com` | Free tier + subscription | 2 | ai-paraphraser (92/100), ai-detector (96/100) | [grammarly.com](https://realtest.org/tools/grammarly.com/) |
-| Grok Imagine | `grokimgai.com` | Paid plans only | 0 | Pricing & capability edges indexed | [grokimgai.com](https://realtest.org/tools/grokimgai.com/) |
 | GTA6 AI Video | `gta6ai.video` | Subscription + credits | 1 | image-generator (86/100) | [gta6ai.video](https://realtest.org/tools/gta6ai.video/) |
 | GTA 6 AI Picture Generator (GTA6 Mandy) | `gta6mandy.lol` | Completely free | 1 | ai-portrait-stylizer (90/100) | [gta6mandy.lol](https://realtest.org/tools/gta6mandy.lol/) |
-| GTA 6 Filter | `gtafilter.app` | Free tier + credits | 0 | Pricing & capability edges indexed | [gtafilter.app](https://realtest.org/tools/gtafilter.app/) |
 | GummyType | `gummytype.com` | Completely free | 1 | unicode-text-styler (86/100) | [gummytype.com](https://realtest.org/tools/gummytype.com/) |
-| H3Gen | `h3gen.io` | Subscription + credits | 0 | Pricing & capability edges indexed | [h3gen.io](https://realtest.org/tools/h3gen.io/) |
-| Hailuo AI | `hailuoai.video` | Free tier + subscription | 0 | Pricing & capability edges indexed | [hailuoai.video](https://realtest.org/tools/hailuoai.video/) |
 | Hama | `hama.app` | Completely free | 1 | object-remover (74/100) | [hama.app](https://realtest.org/tools/hama.app/) |
 | Hand On Web | `handonweb.com` | Completely free | 1 | image-compressor (68/100) | [handonweb.com](https://realtest.org/tools/handonweb.com/) |
 | Happy Scribe | `happyscribe.com` | Free tier + subscription | 1 | subtitle-generator (84/100) | [happyscribe.com](https://realtest.org/tools/happyscribe.com/) |
-| HappyShrimp | `happyshrimp.homes` | Paid-only credits (no free tier; early-access build with generation not yet enabled): Pay-as-you-go US$9/US$19/US$39 (100/250/600 credits), Monthly US$9/US$19/US$39, Annual shows US$7/US$15/US$32/mo eq. without annual invoice totals | 0 | Pricing & capability edges indexed | [happyshrimp.homes](https://realtest.org/tools/happyshrimp.homes/) |
-| HappyWan AI | `happywan-ai.art` | No public free tier; monthly $14.90–$89.90/mo (annual $149–$949/yr, monthly credits expire monthly); one-time non-expiring packs $9.90–$69.90 | 0 | Pricing & capability edges indexed | [happywan-ai.art](https://realtest.org/tools/happywan-ai.art/) |
-| HappyWan | `happywan-ai.org` | Subscription + credits | 0 | Pricing & capability edges indexed | [happywan-ai.org](https://realtest.org/tools/happywan-ai.org/) |
-| Happy Wan | `happywanvideo.pro` | Subscription + credits | 0 | Pricing & capability edges indexed | [happywanvideo.pro](https://realtest.org/tools/happywanvideo.pro/) |
-| Hedra | `hedra.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [hedra.com](https://realtest.org/tools/hedra.com/) |
 | Hemingway Editor | `hemingwayapp.com` | Free tier + subscription | 1 | ai-paraphraser (65/100) | [hemingwayapp.com](https://realtest.org/tools/hemingwayapp.com/) |
-| HeyGen | `heygen.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [heygen.com](https://realtest.org/tools/heygen.com/) |
-| Higgsfield Genjutsu (higgsfieldgenjutsu.lol) | `higgsfieldgenjutsu.lol` | Paid monthly subscriptions only ($19–$299/month for 100–3,000 credits/month; no free tier) | 0 | Pricing & capability edges indexed | [higgsfieldgenjutsu.lol](https://realtest.org/tools/higgsfieldgenjutsu.lol/) |
 | hipdf.com | `hipdf.com` | Completely free | 4 | pdf-compress (86/100), pdf-merge-split (89/100), pdf-to-word (70/100), pdf-ocr (77/100) | [hipdf.com](https://realtest.org/tools/hipdf.com/) |
-| Hotel Lobby | `hotel-lobby.app` | Free tier + credits | 0 | Pricing & capability edges indexed | [hotel-lobby.app](https://realtest.org/tools/hotel-lobby.app/) |
 | Hotpot.ai | `hotpot.ai` | Subscription + credits | 1 | image-generator (92/100) | [hotpot.ai](https://realtest.org/tools/hotpot.ai/) |
 | HubVanta AI | `hubvanta.com` | Subscription + credits | 1 | watermark-remover (53/100) | [hubvanta.com](https://realtest.org/tools/hubvanta.com/) |
 | HumanizePhoto | `humanizephoto.com` | Subscription + credits | 1 | image-to-image (82/100) | [humanizephoto.com](https://realtest.org/tools/humanizephoto.com/) |
 | Humbot | `humbot.ai` | Free tier + subscription | 1 | ai-paraphraser (76/100) | [humbot.ai](https://realtest.org/tools/humbot.ai/) |
-| i2OCR | `i2ocr.com` | Completely free | 0 | Pricing & capability edges indexed | [i2ocr.com](https://realtest.org/tools/i2ocr.com/) |
 | Icons8 | `icons8.com` | Subscription + credits | 2 | background-remover (73/100), image-upscaler (66/100) | [icons8.com](https://realtest.org/tools/icons8.com/) |
 | Ideogram | `ideogram.ai` | Subscription + credits | 1 | image-generator (88/100) | [ideogram.ai](https://realtest.org/tools/ideogram.ai/) |
-| Idol Max | `idolmax.net` | Free tier + credits | 0 | Pricing & capability edges indexed | [idolmax.net](https://realtest.org/tools/idolmax.net/) |
 | IDPhotoSize | `idphotosize.com` | 100% Free (no account, no watermark, no paywall; ad-supported via Google AdSense) | 1 | image-resizer (95/100) | [idphotosize.com](https://realtest.org/tools/idphotosize.com/) |
 | IDPouch | `idpouch.app` | Completely free | 2 | image-compressor (85/100), image-to-pdf (98/100) | [idpouch.app](https://realtest.org/tools/idpouch.app/) |
 | iloveaudio | `iloveaudio.tools` | Completely free | 2 | audio-extractor (98/100), audio-converter (98/100) | [iloveaudio.tools](https://realtest.org/tools/iloveaudio.tools/) |
 | iLoveIMG | `iloveimg.com` | Free tier + subscription | 3 | image-upscaler (96/100), background-remover (83/100), image-compressor (92/100) | [iloveimg.com](https://realtest.org/tools/iloveimg.com/) |
 | iLovePDF | `ilovepdf.com` | Free tier + subscription | 4 | pdf-to-word (93/100), pdf-compress (97/100), pdf-ocr (95/100), pdf-merge-split (97/100) | [ilovepdf.com](https://realtest.org/tools/ilovepdf.com/) |
 | Image to Image | `image-2-image.com` | Free tier + credits | 2 | background-remover (61/100), image-generator (87/100) | [image-2-image.com](https://realtest.org/tools/image-2-image.com/) |
-| Image Describer | `image-describer.app` | Completely free | 0 | Pricing & capability edges indexed | [image-describer.app](https://realtest.org/tools/image-describer.app/) |
 | ImageToImageAI | `image-to-image-ai.app` | 10 free signup credits + monthly/yearly plans + non-expiring one-time credit packs | 1 | image-to-image (79/100) | [image-to-image-ai.app](https://realtest.org/tools/image-to-image-ai.app/) |
 | Image To Image | `image2image.app` | Hybrid subscriptions & one-time credit packs (advertises free starter credits omitted from /pricing; annual tab displays monthly equivalents only) | 1 | image-to-image (68/100) | [image2image.app](https://realtest.org/tools/image2image.app/) |
 | Image to Layers | `image2layers.org` | Subscription + credits | 1 | image-to-pdf (99/100) | [image2layers.org](https://realtest.org/tools/image2layers.org/) |
 | Optimizilla | `imagecompressor.com` | Completely free | 1 | image-compressor (88/100) | [imagecompressor.com](https://realtest.org/tools/imagecompressor.com/) |
-| Image Describer | `imagedescriber.dev` | Subscription + credits | 0 | Pricing & capability edges indexed | [imagedescriber.dev](https://realtest.org/tools/imagedescriber.dev/) |
 | Imagedify | `imagedify.com` | Free 5 credits/day (1024px watermarked, personal use; 0-credit browser tools) + Pro/Ultimate/Max $20/$40/$80/mo ($120/$240/$480/yr) + non-expiring credit packs from $29.90 | 1 | image-compressor (93/100) | [imagedify.com](https://realtest.org/tools/imagedify.com/) |
 | ImageEditText | `imageedittext.com` | Subscription + credits | 1 | photo-text-editor (77/100) | [imageedittext.com](https://realtest.org/tools/imageedittext.com/) |
 | ImageResizer | `imageresizer.com` | Free tier + subscription | 2 | image-compressor (91/100), image-upscaler (90/100) | [imageresizer.com](https://realtest.org/tools/imageresizer.com/) |
@@ -1508,157 +1394,85 @@
 | Image Size Finder | `imagesizefinder.net` | Completely free | 1 | image-compressor (90/100) | [imagesizefinder.net](https://realtest.org/tools/imagesizefinder.net/) |
 | Reduce Image Size in KB | `imagesizeinkb.com` | Completely free | 1 | image-compressor (76/100) | [imagesizeinkb.com](https://realtest.org/tools/imagesizeinkb.com/) |
 | ImageSplitterLab | `imagesplitterlab.com` | Completely free | 1 | image-resizer (95/100) | [imagesplitterlab.com](https://realtest.org/tools/imagesplitterlab.com/) |
-| imagesv2.ai | `imagesv2.ai` | 3 free signup credits (no card) + 13 free tools; subscriptions from $8.4/mo ($49.9/yr), non-expiring packs from $9.9 | 0 | Pricing & capability edges indexed | [imagesv2.ai](https://realtest.org/tools/imagesv2.ai/) |
 | ImageSVG | `imagesvg.com` | Free tier + subscription | 1 | image-vectorizer (98/100) | [imagesvg.com](https://realtest.org/tools/imagesvg.com/) |
-| Image Text Editor | `imagetexteditor.dev` | 1 free on Google signup; $9.99/mo+ or $4.99+ credits | 0 | Pricing & capability edges indexed | [imagetexteditor.dev](https://realtest.org/tools/imagetexteditor.dev/) |
 | Image to 3D Model | `imageto3dmodel.io` | Subscription + credits | 1 | glb-model-viewer (90/100) | [imageto3dmodel.io](https://realtest.org/tools/imageto3dmodel.io/) |
 | Image to Image | `imagetoimage.tools` | Subscription + credits | 1 | ai-product-background (62/100) | [imagetoimage.tools](https://realtest.org/tools/imagetoimage.tools/) |
 | Image to Image AI | `imagetoimageai.run` | Subscription + credits | 2 | image-upscaler (77/100), image-to-image (78/100) | [imagetoimageai.run](https://realtest.org/tools/imagetoimageai.run/) |
 | ImageToSVG | `imagetosvg.app` | Subscription + credits | 1 | image-vectorizer (94/100) | [imagetosvg.app](https://realtest.org/tools/imagetosvg.app/) |
 | Image To Video AI | `imagetovideo-ai.org` | Subscription + credits | 1 | watermark-remover (53/100) | [imagetovideo-ai.org](https://realtest.org/tools/imagetovideo-ai.org/) |
-| Image to Video AI | `imagetovideoai.pro` | Free tier + subscription | 0 | Pricing & capability edges indexed | [imagetovideoai.pro](https://realtest.org/tools/imagetovideoai.pro/) |
 | ImageUpscale | `imageupscale.com` | 30 one-time free signup credits (~3 upscales up to 24 MP); subscriptions $4.90–$18.90/mo or $40.80–$166.80/yr | 1 | image-upscaler (82/100) | [imageupscale.com](https://realtest.org/tools/imageupscale.com/) |
-| Imagivid | `imagivid.com` | Paid plans only | 0 | Pricing & capability edges indexed | [imagivid.com](https://realtest.org/tools/imagivid.com/) |
 | Img2Go | `img2go.com` | Free tier + subscription | 5 | photo-restoration (89/100), image-generator (87/100), background-remover (88/100), image-compressor (80/100), image-upscaler (84/100) | [img2go.com](https://realtest.org/tools/img2go.com/) |
-| Img2Img | `img2img-ai.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [img2img-ai.com](https://realtest.org/tools/img2img-ai.com/) |
-| Img2STL | `img2stl.org` | Free browser preview + paid downloads & AI credits (Try Pack $2.99 unlocks all downloads + 40 credits; Monthly from $14.99 / Yearly from $149 / Top-up packs from $6.99) | 0 | Pricing & capability edges indexed | [img2stl.org](https://realtest.org/tools/img2stl.org/) |
 | ImgAI | `imgai.ai` | Subscription + credits | 1 | image-generator (76/100) | [imgai.ai](https://realtest.org/tools/imgai.ai/) |
-| IMG AI | `imgai.pro` | Subscription + credits | 0 | Pricing & capability edges indexed | [imgai.pro](https://realtest.org/tools/imgai.pro/) |
-| ImgEnhance | `imgenhance.com` | Google login +4 credits once (0 on email); one-time packs $9.9–$99.9 | 0 | Pricing & capability edges indexed | [imgenhance.com](https://realtest.org/tools/imgenhance.com/) |
 | imgmov | `imgmov.com` | Free tier + subscription | 1 | image-resizer (91/100) | [imgmov.com](https://realtest.org/tools/imgmov.com/) |
 | ImgUpscaler | `imgupscaler.com` | Free tier + subscription | 1 | image-upscaler (85/100) | [imgupscaler.com](https://realtest.org/tools/imgupscaler.com/) |
-| ImgUpscaler | `imgupscaler.net` | Freemium + One-Time Credit Packs (2 free images/day up to 8 MP no signup/watermark; Small Pack $4.90/50 cr, Regular Pack $9.90/150 cr valid 12 months; no subscription) | 0 | Pricing & capability edges indexed | [imgupscaler.net](https://realtest.org/tools/imgupscaler.net/) |
 | Immersive Translate | `immersivetranslate.com` | Free tier + subscription | 1 | doc-translator (85/100) | [immersivetranslate.com](https://realtest.org/tools/immersivetranslate.com/) |
 | Inpaint-web | `inpaintweb.lxfater.com` | Completely free | 1 | object-remover (83/100) | [inpaintweb.lxfater.com](https://realtest.org/tools/inpaintweb.lxfater.com/) |
 | inPixio | `inpixio.com` | Subscription + credits | 3 | image-generator (82/100), object-remover (71/100), background-remover (60/100) | [inpixio.com](https://realtest.org/tools/inpixio.com/) |
 | insMind | `insmind.com` | Free tier + subscription | 2 | background-remover (81/100), ai-product-background (68/100) | [insmind.com](https://realtest.org/tools/insmind.com/) |
-| invideo | `invideo.io` | Free tier + subscription | 0 | Pricing & capability edges indexed | [invideo.io](https://realtest.org/tools/invideo.io/) |
 | Invisible Character | `invisiblecharacter.io` | Subscription + credits | 1 | ai-summarizer (76/100) | [invisiblecharacter.io](https://realtest.org/tools/invisiblecharacter.io/) |
 | JPEG-Optimizer | `jpeg-optimizer.com` | Completely free | 1 | image-compressor (95/100) | [jpeg-optimizer.com](https://realtest.org/tools/jpeg-optimizer.com/) |
 | JPEG to PDF | `jpegtopdf.org` | Completely free | 1 | image-to-pdf (97/100) | [jpegtopdf.org](https://realtest.org/tools/jpegtopdf.org/) |
 | JPG to PDF | `jpg2pdf.com` | Completely free | 1 | image-to-pdf (97/100) | [jpg2pdf.com](https://realtest.org/tools/jpg2pdf.com/) |
 | JustDone | `justdone.com` | Free tier + subscription | 2 | ai-summarizer (69/100), ai-paraphraser (83/100) | [justdone.com](https://realtest.org/tools/justdone.com/) |
-| Jynno | `jynno.com` | Hybrid: Monthly/Annual memberships (from $9.99/mo or $95.88/yr) plus 365-day universal credit packs (from $3.99) | 0 | Pricing & capability edges indexed | [jynno.com](https://realtest.org/tools/jynno.com/) |
-| Kaiber | `kaiber.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [kaiber.ai](https://realtest.org/tools/kaiber.ai/) |
 | Kapwing | `kapwing.com` | Free tier + subscription | 3 | text-to-speech (95/100), video-compressor (89/100), ai-dubbing (94/100) | [kapwing.com](https://realtest.org/tools/kapwing.com/) |
-| Kissing AI | `kissingai.net` | Paid plans only | 0 | Pricing & capability edges indexed | [kissingai.net](https://realtest.org/tools/kissingai.net/) |
-| Kits.ai | `kits.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [kits.ai](https://realtest.org/tools/kits.ai/) |
-| Kling 4.0 (kling-4.art) | `kling-4.art` | Free tier + credits | 0 | Pricing & capability edges indexed | [kling-4.art](https://realtest.org/tools/kling-4.art/) |
-| Kling 4.0 AI | `kling4.pro` | Subscription + credits | 0 | Pricing & capability edges indexed | [kling4.pro](https://realtest.org/tools/kling4.pro/) |
-| Kling AI | `klingai.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [klingai.com](https://realtest.org/tools/klingai.com/) |
-| K4 Image Studio | `klingimage4.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [klingimage4.net](https://realtest.org/tools/klingimage4.net/) |
-| Kling Motion Control (klingmotioncontrol.com) | `klingmotioncontrol.com` | Subscriptions $29.9–$99.9/mo (yearly shows $22.42–$74.92/mo equiv.) + non-expiring top-ups (unpriced publicly) | 0 | Pricing & capability edges indexed | [klingmotioncontrol.com](https://realtest.org/tools/klingmotioncontrol.com/) |
-| KolmoPDF | `kolmopdf.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [kolmopdf.com](https://realtest.org/tools/kolmopdf.com/) |
 | komopdf | `komopdf.com` | Free tier + subscription | 1 | pdf-editor (87/100) | [komopdf.com](https://realtest.org/tools/komopdf.com/) |
 | Konvertus | `konvertus.co` | Completely free | 2 | background-remover (72/100), pdf-merge-split (96/100) | [konvertus.co](https://realtest.org/tools/konvertus.co/) |
 | Kraken.io | `kraken.io` | Free tier + subscription | 1 | image-compressor (47/100) | [kraken.io](https://realtest.org/tools/kraken.io/) |
 | Krea | `krea.ai` | Free tier + subscription | 4 | image-upscaler (71/100), image-generator (93/100), background-remover (84/100), object-remover (91/100) | [krea.ai](https://realtest.org/tools/krea.ai/) |
-| LALAL.AI | `lalal.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [lalal.ai](https://realtest.org/tools/lalal.ai/) |
 | LanguageTool | `languagetool.org` | Free tier + subscription | 1 | ai-paraphraser (88/100) | [languagetool.org](https://realtest.org/tools/languagetool.org/) |
 | LensUp | `lensup.ai` | All browser-local scanning & PDF tools free without watermarks (ad-supported, <=50 MB/file); optional Pro at $8/mo or $70/yr (ad-free, 10 GB storage, 50-file batches) | 1 | pdf-merge-split (98/100) | [lensup.ai](https://realtest.org/tools/lensup.ai/) |
 | Leonardo.Ai | `leonardo.ai` | Free tier + subscription | 4 | image-generator (88/100), background-remover (86/100), image-upscaler (78/100), object-remover (88/100) | [leonardo.ai](https://realtest.org/tools/leonardo.ai/) |
 | Let's Enhance | `letsenhance.io` | Subscription + credits | 2 | image-generator (80/100), image-upscaler (76/100) | [letsenhance.io](https://realtest.org/tools/letsenhance.io/) |
-| Lexica | `lexica.art` | Paid plans only | 0 | Pricing & capability edges indexed | [lexica.art](https://realtest.org/tools/lexica.art/) |
 | lightpdf.com | `lightpdf.com` | Subscription + credits | 4 | pdf-to-word (78/100), pdf-compress (88/100), pdf-ocr (82/100), pdf-merge-split (90/100) | [lightpdf.com](https://realtest.org/tools/lightpdf.com/) |
 | LightX | `lightxeditor.com` | Subscription + credits | 4 | background-remover (64/100), object-remover (66/100), image-generator (83/100), image-upscaler (86/100) | [lightxeditor.com](https://realtest.org/tools/lightxeditor.com/) |
 | Visemix | `lipsync.vip` | Subscription + credits | 1 | lip-sync (93/100) | [lipsync.vip](https://realtest.org/tools/lipsync.vip/) |
-| Listing Photo Editing | `listingphotoediting.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [listingphotoediting.com](https://realtest.org/tools/listingphotoediting.com/) |
-| Live Portrait AI | `liveportrait.org` | Subscription + credits | 0 | Pricing & capability edges indexed | [liveportrait.org](https://realtest.org/tools/liveportrait.org/) |
-| Look Atlas | `lookatlas.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [lookatlas.com](https://realtest.org/tools/lookatlas.com/) |
-| Lovevoice AI | `lovevoice.ai` | One-time character credit packs (free guest box up to 1,000 chars; non-expiring packs from $6.99/800K to $49.99/20M chars, no subscription) | 0 | Pricing & capability edges indexed | [lovevoice.ai](https://realtest.org/tools/lovevoice.ai/) |
-| Luma AI | `lumalabs.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [lumalabs.ai](https://realtest.org/tools/lumalabs.ai/) |
 | Lumin PDF | `luminpdf.com` | Free tier + subscription | 3 | pdf-compress (95/100), pdf-ocr (89/100), pdf-merge-split (89/100) | [luminpdf.com](https://realtest.org/tools/luminpdf.com/) |
 | Luvvoice | `luvvoice.com` | Subscription + credits | 1 | text-to-speech (87/100) | [luvvoice.com](https://realtest.org/tools/luvvoice.com/) |
 | Maestra | `maestra.ai` | Free tier + subscription | 1 | ai-dubbing (96/100) | [maestra.ai](https://realtest.org/tools/maestra.ai/) |
 | Mage | `mage.space` | Subscription + credits | 4 | image-to-video (90/100), image-upscaler (90/100), image-generator (85/100), object-remover (89/100) | [mage.space](https://realtest.org/tools/mage.space/) |
-| MAGI-2 | `magi-2.si` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi-2.si](https://realtest.org/tools/magi-2.si/) |
-| Magi-2 AI | `magi-2ai.io` | 50 free on Google signup; packs $9.90+ / subs $14.90/mo+ (checkout opens soon) | 0 | Pricing & capability edges indexed | [magi-2ai.io](https://realtest.org/tools/magi-2ai.io/) |
-| MAGI-2.AI Studio | `magi-2ai.online` | Paid plans only | 0 | Pricing & capability edges indexed | [magi-2ai.online](https://realtest.org/tools/magi-2ai.online/) |
-| MAGI 2 AI Video Generator | `magi-2aivideo.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi-2aivideo.com](https://realtest.org/tools/magi-2aivideo.com/) |
-| Magi2AI (magi2-ai.app) | `magi2-ai.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2-ai.app](https://realtest.org/tools/magi2-ai.app/) |
-| Magi 2 AI | `magi2-ai.video` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2-ai.video](https://realtest.org/tools/magi2-ai.video/) |
-| Magi2 | `magi2.info` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2.info](https://realtest.org/tools/magi2.info/) |
-| Magi-2 Video | `magi2.video` | 10 free signup credits (watermarked); plans $14.90/mo or $12.90+ packs | 0 | Pricing & capability edges indexed | [magi2.video](https://realtest.org/tools/magi2.video/) |
-| Magi2AI | `magi2ai.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [magi2ai.com](https://realtest.org/tools/magi2ai.com/) |
-| MAGI-2 Video | `magi2video.com` | Hybrid subscriptions & 180-day credit packs ($19–$69/mo, $180–$588/yr, $29.90+ packs; 6 welcome credits insufficient for 4s video) | 0 | Pricing & capability edges indexed | [magi2video.com](https://realtest.org/tools/magi2video.com/) |
-| Magi 2 AI | `magiaimaker.com` | Paid-only credit packs from $9.99 (no free credits) | 0 | Pricing & capability edges indexed | [magiaimaker.com](https://realtest.org/tools/magiaimaker.com/) |
 | MagicEraser.org | `magiceraser.org` | Subscription + credits | 4 | object-remover (89/100), background-remover (85/100), image-upscaler (89/100), image-generator (82/100) | [magiceraser.org](https://realtest.org/tools/magiceraser.org/) |
 | Magic Hour | `magichour.ai` | Free trial + subscriptions (from NT$777/mo or NT$5,880/yr) & non-expiring credit packs (from NT$329.42; TW localized pricing) | 1 | background-remover (88/100) | [magichour.ai](https://realtest.org/tools/magichour.ai/) |
 | MagicSky AI | `magicsky.ai` | Subscription + credits | 1 | image-to-image (88/100) | [magicsky.ai](https://realtest.org/tools/magicsky.ai/) |
 | Magic Studio | `magicstudio.com` | Free tier + subscription | 3 | object-remover (72/100), image-generator (44/100), background-remover (79/100) | [magicstudio.com](https://realtest.org/tools/magicstudio.com/) |
-| MagiV2 | `magiv2.com` | Paid plans only | 0 | Pricing & capability edges indexed | [magiv2.com](https://realtest.org/tools/magiv2.com/) |
 | Magnific | `magnific.ai` | Free tier + subscription | 1 | image-generator (95/100) | [magnific.ai](https://realtest.org/tools/magnific.ai/) |
 | MAGODUCK | `magoduck.com` | Completely free | 1 | image-compressor (89/100) | [magoduck.com](https://realtest.org/tools/magoduck.com/) |
-| Maixiang | `maixiangpro.com` | Paid plans only | 0 | Pricing & capability edges indexed | [maixiangpro.com](https://realtest.org/tools/maixiangpro.com/) |
-| AI Rap Video | `makeairapvideo.com` | Paid-only single-video & one-time credit packs (no subscription): $4.49–$7.49/video; non-expiring packs Starter $7.79/100 cr, Creator $19.99/265 cr, Studio $39.99/550 cr | 0 | Pricing & capability edges indexed | [makeairapvideo.com](https://realtest.org/tools/makeairapvideo.com/) |
 | Make an Audiobook | `makeanaudiobook.com` | Completely free | 1 | document-to-mp3 (86/100) | [makeanaudiobook.com](https://realtest.org/tools/makeanaudiobook.com/) |
-| MakeDogSing | `makedogsing.com` | Paid plans only | 0 | Pricing & capability edges indexed | [makedogsing.com](https://realtest.org/tools/makedogsing.com/) |
 | MakeHalftone | `makehalftone.com` | Core browser editor & PNG/SVG exports 100% free ($0 zero-upload, watermark-free); optional non-expiring AI Parameter Packs ($19/25, $39/75) and Mac Offline Photo Suite ($19.99 one-time) | 1 | image-resizer (95/100) | [makehalftone.com](https://realtest.org/tools/makehalftone.com/) |
 | MakeRapVideo | `makerapvideo.com` | Free tier + credits | 1 | ai-template-video (84/100) | [makerapvideo.com](https://realtest.org/tools/makerapvideo.com/) |
-| MakeRapVideo | `makerapvideo.org` | Subscription + credits | 0 | Pricing & capability edges indexed | [makerapvideo.org](https://realtest.org/tools/makerapvideo.org/) |
 | MakeVideoSmaller | `makevideosmaller.com` | 100% free, no-signup, browser-local video compressor without watermarks | 1 | video-compressor (92/100) | [makevideosmaller.com](https://realtest.org/tools/makevideosmaller.com/) |
 | MangaTranslate | `mangatranslate.com` | Free tier + subscription | 1 | manga-comic-translator (84/100) | [mangatranslate.com](https://realtest.org/tools/mangatranslate.com/) |
 | Matecat | `matecat.com` | Completely free | 1 | doc-translator (86/100) | [matecat.com](https://realtest.org/tools/matecat.com/) |
-| Mathpix | `mathpix.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [mathpix.com](https://realtest.org/tools/mathpix.com/) |
 | MConverter | `mconverter.eu` | Free tier + subscription | 2 | pdf-to-word (88/100), pdf-compress (92/100) | [mconverter.eu](https://realtest.org/tools/mconverter.eu/) |
 | MCSkinTools | `mcskintools.com` | Free tier + one-time unlock | 1 | pixel-art-converter (82/100) | [mcskintools.com](https://realtest.org/tools/mcskintools.com/) |
 | MCToolLab | `mctoollab.com` | 100% Free (no account, local browser tools; ad-supported via Google AdSense and Adsterra Social Bar) | 1 | pixel-art-converter (82/100) | [mctoollab.com](https://realtest.org/tools/mctoollab.com/) |
 | media.io | `media.io` | Subscription + credits | 4 | background-remover (62/100), image-generator (75/100), image-upscaler (78/100), object-remover (71/100) | [media.io](https://realtest.org/tools/media.io/) |
 | Meimeng AI | `meimengai.cn` | Free tier + credits | 1 | image-compressor (77/100) | [meimengai.cn](https://realtest.org/tools/meimengai.cn/) |
-| MemeBoing | `memeboing.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [memeboing.com](https://realtest.org/tools/memeboing.com/) |
-| Memebop | `memebop.com` | One-time credit packs (from $4.99 first-time pack, valid 1 yr) + optional Monthly (from $11.90/mo) & Yearly (from $119/yr) plans | 0 | Pricing & capability edges indexed | [memebop.com](https://realtest.org/tools/memebop.com/) |
-| Memelry | `memelry.com` | Paid plans only | 0 | Pricing & capability edges indexed | [memelry.com](https://realtest.org/tools/memelry.com/) |
-| MendPhoto | `mendphoto.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [mendphoto.com](https://realtest.org/tools/mendphoto.com/) |
 | MeshPic | `meshpic.com` | Free tier + credits | 1 | image-to-3d-model (93/100) | [meshpic.com](https://realtest.org/tools/meshpic.com/) |
 | MeshSprout | `meshsprout.com` | Free local 3D utilities + credit subscriptions (20 sign-up credits + daily check-in; Monthly $12/$29/$79; yearly shows per-month equivalents without invoice totals) | 1 | glb-model-viewer (86/100) | [meshsprout.com](https://realtest.org/tools/meshsprout.com/) |
 | MetadataCleaner | `metadatacleaner.org` | Hybrid (unlimited free local single-file cleaning ≤25 MB with no login; non-renewing 365-day credit packs $4.90–$59; Pro $9/mo or $69/yr; REST API & MCP $39/mo or $29.08/mo billed annually; excl. tax) | 1 | remove-exif-data (96/100) | [metadatacleaner.org](https://realtest.org/tools/metadatacleaner.org/) |
 | MetadataRemover.ai | `metadataremover.ai` | Completely free | 1 | remove-exif-data (90/100) | [metadataremover.ai](https://realtest.org/tools/metadataremover.ai/) |
-| Mianvo | `mianvo.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [mianvo.com](https://realtest.org/tools/mianvo.com/) |
 | Miso One | `miso-one.com` | Subscription + credits | 1 | ai-voice-cloning (69/100) | [miso-one.com](https://realtest.org/tools/miso-one.com/) |
-| Modelfy 3D | `modelfy.art` | Subscription + credits | 0 | Pricing & capability edges indexed | [modelfy.art](https://realtest.org/tools/modelfy.art/) |
 | Moises | `moises.ai` | Free tier + subscription | 3 | audio-transcription (73/100), audio-stem-splitter (91/100), audio-pitch-tempo (95/100) | [moises.ai](https://realtest.org/tools/moises.ai/) |
-| Mokker AI | `mokker.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [mokker.ai](https://realtest.org/tools/mokker.ai/) |
-| MomentRescue | `momentrescue.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [momentrescue.com](https://realtest.org/tools/momentrescue.com/) |
 | Monipix | `monipix.com` | Subscription + credits | 2 | image-upscaler (86/100), image-resizer (95/100) | [monipix.com](https://realtest.org/tools/monipix.com/) |
 | Motion Control | `motion-control.app` | Subscription + credits | 1 | ai-video-creation (82/100) | [motion-control.app](https://realtest.org/tools/motion-control.app/) |
-| Motion Transfer | `motiontransfer.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [motiontransfer.app](https://realtest.org/tools/motiontransfer.app/) |
 | MT Video | `motiontransfer.video` | Subscription + credits | 2 | image-generator (85/100), ai-video-creation (84/100) | [motiontransfer.video](https://realtest.org/tools/motiontransfer.video/) |
 | Audio Cutter (123apps) | `mp3cut.net` | Free tier + subscription | 1 | audio-pitch-tempo (95/100) | [mp3cut.net](https://realtest.org/tools/mp3cut.net/) |
-| Muart API | `muart.ai` | Free tier + credits | 0 | Pricing & capability edges indexed | [muart.ai](https://realtest.org/tools/muart.ai/) |
-| Murf AI | `murf.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [murf.ai](https://realtest.org/tools/murf.ai/) |
 | MusePDF | `musepdf.app` | Completely free | 2 | pdf-compress (81/100), pdf-merge-split (96/100) | [musepdf.app](https://realtest.org/tools/musepdf.app/) |
 | MusicAura AI | `musicaura.ai` | Subscription + credits | 1 | voice-isolator (94/100) | [musicaura.ai](https://realtest.org/tools/musicaura.ai/) |
 | MUSICTOOL | `musictool.tools` | Subscription + credits | 1 | audio-pitch-tempo (97/100) | [musictool.tools](https://realtest.org/tools/musictool.tools/) |
 | MVSep | `mvsep.com` | Free tier + credits | 2 | voice-isolator (94/100), audio-stem-splitter (94/100) | [mvsep.com](https://realtest.org/tools/mvsep.com/) |
 | MyEdit | `myedit.online` | Subscription + credits | 5 | image-generator (88/100), image-upscaler (67/100), object-remover (57/100), background-remover (67/100), photo-restoration (54/100) | [myedit.online](https://realtest.org/tools/myedit.online/) |
 | MyEnhancer | `myenhancer.com` | Subscription + credits | 2 | image-upscaler (86/100), photo-restoration (89/100) | [myenhancer.com](https://realtest.org/tools/myenhancer.com/) |
-| My Look Story | `mylookstory.com` | Hybrid subscriptions & one-time credit packs: Weekly Pro $5.99/wk (25 cr), Monthly Pro $12.99/mo (100 cr); one-time packs $6.99–$129.99 (valid 6 mos) | 0 | Pricing & capability edges indexed | [mylookstory.com](https://realtest.org/tools/mylookstory.com/) |
 | MyOnlineImages | `myonlineimages.top` | Completely free | 3 | image-compressor (88/100), image-resizer (93/100), image-to-pdf (98/100) | [myonlineimages.top](https://realtest.org/tools/myonlineimages.top/) |
 | MyOnlineTools | `myonlinetools.top` | Completely free | 1 | qr-code-generator (95/100) | [myonlinetools.top](https://realtest.org/tools/myonlinetools.top/) |
-| MyPetClip | `mypetclip.com` | Paid plans only | 0 | Pricing & capability edges indexed | [mypetclip.com](https://realtest.org/tools/mypetclip.com/) |
-| MyStyleLens | `mystylelens.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [mystylelens.com](https://realtest.org/tools/mystylelens.com/) |
-| My Tattoo Generator | `mytattoogenerator.com` | 8 welcome credits on first Google sign-in; one-time packs $4.99–$19.99 | 0 | Pricing & capability edges indexed | [mytattoogenerator.com](https://realtest.org/tools/mytattoogenerator.com/) |
-| Nano Banana 3 AI Studio | `nano-banana3ai.art` | Includes Free tier (1K/1 ref/3d history; tasks from 6 cr); Monthly $9.99–$89.99 (Annual $59.88–$539.88 upfront credits); non-expiring packs $2.99–$24.99 | 0 | Pricing & capability edges indexed | [nano-banana3ai.art](https://realtest.org/tools/nano-banana3ai.art/) |
-| NanoAPI | `nanoapi.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [nanoapi.ai](https://realtest.org/tools/nanoapi.ai/) |
-| Nano Banana 3 (nanobanana-3.io) | `nanobanana-3.io` | 15 free credits with Google sign-in (3× 1K images, no visible watermark); non-expiring credit packs from $9.90/100 cr; Monthly $29.90–$99.90/mo or Yearly $100–$599/yr | 0 | Pricing & capability edges indexed | [nanobanana-3.io](https://realtest.org/tools/nanobanana-3.io/) |
-| Nano Banana 3 (nanobanana-3ai.com) | `nanobanana-3ai.com` | 1 free 1K credit with Google sign-in; 365-day one-time packs from $4.99/25 cr; Monthly $9.99/80 cr or $19.99/170 cr | 0 | Pricing & capability edges indexed | [nanobanana-3ai.com](https://realtest.org/tools/nanobanana-3ai.com/) |
-| Nano Banana Pro | `nanobananai.pro` | Hybrid subscriptions & one-time credit packs (homepage claims Free Trial Available, but /pricing omits any free tier or trial credit count) | 0 | Pricing & capability edges indexed | [nanobananai.pro](https://realtest.org/tools/nanobananai.pro/) |
-| Nano Banana 3 Studio | `nanobananapro3.org` | 6 free signup credits (1/IP lifetime; covers one 1K run); $19/$39/$69 monthly, $180/$234/$588 yearly, plus 180-day credit packs $29.90–$99.90 | 0 | Pricing & capability edges indexed | [nanobananapro3.org](https://realtest.org/tools/nanobananapro3.org/) |
-| Nanonets | `nanonets.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [nanonets.com](https://realtest.org/tools/nanonets.com/) |
-| NaturalReader | `naturalreaders.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [naturalreaders.com](https://realtest.org/tools/naturalreaders.com/) |
 | Neatbo | `neatbo.com` | 345 browser-local file tools 100% free ($0, no sign-in, zero uploads); optional CSV Studio Pro $6.00/mo or $48.00/yr for saved workflow configs and history | 1 | pdf-merge-split (98/100) | [neatbo.com](https://realtest.org/tools/neatbo.com/) |
-| NeonBanana | `neon-banana.art` | Subscription + credits | 0 | Pricing & capability edges indexed | [neon-banana.art](https://realtest.org/tools/neon-banana.art/) |
 | Neon Banana | `neonbanana.online` | Free Guest Preview (1 free 1K generation, photo edit, or layer split per browser without sign-up; does not reset daily; subject to daily site cap & Turnstile verification; local sticker/postcard editors free) | 1 | image-generator (87/100) | [neonbanana.online](https://realtest.org/tools/neonbanana.online/) |
 | Netus AI | `netus.ai` | Free tier + subscription | 3 | ai-paraphraser (83/100), ai-detector (47/100), ai-summarizer (68/100) | [netus.ai](https://realtest.org/tools/netus.ai/) |
 | neural.love | `neural.love` | Subscription + credits | 2 | image-upscaler (65/100), image-generator (86/100) | [neural.love](https://realtest.org/tools/neural.love/) |
 | NewOCR | `newocr.com` | Completely free | 1 | pdf-ocr (78/100) | [newocr.com](https://realtest.org/tools/newocr.com/) |
-| New Year's With Friends | `newyearswithfriends.com` | Free core capsule & 9:16 Story exports; optional one-time keepsake packs from $9.99 (no subscription) | 0 | Pricing & capability edges indexed | [newyearswithfriends.com](https://realtest.org/tools/newyearswithfriends.com/) |
-| Next3D | `next3d.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [next3d.ai](https://realtest.org/tools/next3d.ai/) |
 | Nightcore Tools | `nightcore.tools` | Completely free, no sign-up, browser-local processing (no paid tiers) | 1 | audio-pitch-tempo (98/100) | [nightcore.tools](https://realtest.org/tools/nightcore.tools/) |
 | NocoDocs (NOCO) | `nocoai.co.kr` | Free, no-signup (ad-supported via Google AdSense; viewer, converter, and AI text check run locally on-device) | 2 | pdf-merge-split (95/100), pdf-editor (47/100) | [nocoai.co.kr](https://realtest.org/tools/nocoai.co.kr/) |
-| No Scrubs Dance AI | `noscrubsdanceai.com` | Paid plans only | 0 | Pricing & capability edges indexed | [noscrubsdanceai.com](https://realtest.org/tools/noscrubsdanceai.com/) |
 | NoteGPT | `notegpt.io` | Free tier + subscription | 1 | doc-translator (80/100) | [notegpt.io](https://realtest.org/tools/notegpt.io/) |
-| Notevibes | `notevibes.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [notevibes.com](https://realtest.org/tools/notevibes.com/) |
 | No Trace Share | `notraceshare.com` | Completely free | 1 | remove-exif-data (99/100) | [notraceshare.com](https://realtest.org/tools/notraceshare.com/) |
 | Notta | `notta.ai` | Free tier + subscription | 1 | audio-transcription (76/100) | [notta.ai](https://realtest.org/tools/notta.ai/) |
 | ObjectRemover | `objectremover.com` | Completely free | 1 | object-remover (84/100) | [objectremover.com](https://realtest.org/tools/objectremover.com/) |
@@ -1668,23 +1482,13 @@
 | Ocr4you | `ocr4you.com` | Completely free | 1 | image-to-text (89/100) | [ocr4you.com](https://realtest.org/tools/ocr4you.com/) |
 | OCRMind | `ocrmind.com` | 100% free & unlimited (no sign-up, unlimited runs, batches up to 10 images / 80 MiB, local TXT / Word .docx / Markdown export) | 1 | image-to-text (91/100) | [ocrmind.com](https://realtest.org/tools/ocrmind.com/) |
 | OCRRouter | `ocrrouter.ai` | Subscription + credits | 1 | pdf-ocr (95/100) | [ocrrouter.ai](https://realtest.org/tools/ocrrouter.ai/) |
-| Ombak | `ombak.ai` | Free tier + credits | 0 | Pricing & capability edges indexed | [ombak.ai](https://realtest.org/tools/ombak.ai/) |
 | Online-Convert | `online-convert.com` | Subscription + credits | 5 | pdf-compress (94/100), pdf-ocr (94/100), video-compressor (85/100), pdf-to-word (79/100), image-compressor (90/100) | [online-convert.com](https://realtest.org/tools/online-convert.com/) |
 | DocTranslator | `onlinedoctranslator.com` | Completely free | 1 | doc-translator (76/100) | [onlinedoctranslator.com](https://realtest.org/tools/onlinedoctranslator.com/) |
 | OnlineOCR | `onlineocr.net` | Free tier + subscription | 2 | pdf-ocr (92/100), pdf-to-word (91/100) | [onlineocr.net](https://realtest.org/tools/onlineocr.net/) |
-| OpenArt | `openart.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [openart.ai](https://realtest.org/tools/openart.ai/) |
 | ClearPDF | `openclawhirehuman.com` | Completely free | 5 | pdf-to-word (92/100), pdf-compress (74/100), pdf-ocr (88/100), pdf-merge-split (96/100), pdf-to-excel (86/100) | [openclawhirehuman.com](https://realtest.org/tools/openclawhirehuman.com/) |
-| OpusClip | `opus.pro` | Free tier + subscription | 0 | Pricing & capability edges indexed | [opus.pro](https://realtest.org/tools/opus.pro/) |
-| Opus 5.5 Video | `opus55video.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [opus55video.com](https://realtest.org/tools/opus55video.com/) |
-| Originality.ai | `originality.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [originality.ai](https://realtest.org/tools/originality.ai/) |
-| O.Translator | `otranslator.com` | Pay-as-you-go Credits (No subscription, lifetime credits; 15-credit minimum $1.95, bundles $5 / $15 / $60 / $500) | 0 | Pricing & capability edges indexed | [otranslator.com](https://realtest.org/tools/otranslator.com/) |
-| Outstanding Tiny Desk | `outstanding-tiny-desk.app` | Paid plans only | 0 | Pricing & capability edges indexed | [outstanding-tiny-desk.app](https://realtest.org/tools/outstanding-tiny-desk.app/) |
-| Ozil Goal AI | `ozilgoalai.io` | Subscription + credits | 0 | Pricing & capability edges indexed | [ozilgoalai.io](https://realtest.org/tools/ozilgoalai.io/) |
-| Pain in the Agent | `painintheagent.com` | Free trial (3 runs × 500 chars) + $5/month subscription (100K chars/month) | 0 | Pricing & capability edges indexed | [painintheagent.com](https://realtest.org/tools/painintheagent.com/) |
 | Palette | `palette.fm` | Subscription + credits | 1 | photo-colorizer (76/100) | [palette.fm](https://realtest.org/tools/palette.fm/) |
 | Pangram | `pangram.com` | Free tier + subscription | 1 | ai-detector (95/100) | [pangram.com](https://realtest.org/tools/pangram.com/) |
 | Patchwork Tattoos | `patchwork-tattoos.com` | 2 free concepts without login (standard watermarked download); Monthly $9.99–$49, Annual $96–$468, or one-time Credit Packs $5.99–$49.99 | 1 | tattoo-stencil-maker (98/100) | [patchwork-tattoos.com](https://realtest.org/tools/patchwork-tattoos.com/) |
-| Pavo AI Video | `pavoai.video` | Subscription + credits | 0 | Pricing & capability edges indexed | [pavoai.video](https://realtest.org/tools/pavoai.video/) |
 | PDF-File.com | `pdf-file.com` | All 100+ PDF tools completely free without sign-up (no watermarks, no paid plans; 25 MB typical limit) | 1 | pdf-to-word (82/100) | [pdf-file.com](https://realtest.org/tools/pdf-file.com/) |
 | PDF Ready | `pdf-ready.com` | Subscription + credits | 1 | pdf-merge-split (98/100) | [pdf-ready.com](https://realtest.org/tools/pdf-ready.com/) |
 | PDF to MD | `pdf-to-md.app` | Unlimited free local browser conversion (no login); Pro $7.90/mo ($69/yr) and $5 prepaid 500-page OCR pack (12-mo validity) | 1 | pdf-to-markdown (97/100) | [pdf-to-md.app](https://realtest.org/tools/pdf-to-md.app/) |
@@ -1699,7 +1503,6 @@
 | PDF Candy | `pdfcandy.com` | Subscription + credits | 4 | pdf-ocr (87/100), pdf-merge-split (94/100), pdf-compress (92/100), pdf-to-word (90/100) | [pdfcandy.com](https://realtest.org/tools/pdfcandy.com/) |
 | PDF Compressor | `pdfcompressor.com` | Completely free | 1 | pdf-compress (79/100) | [pdfcompressor.com](https://realtest.org/tools/pdfcompressor.com/) |
 | PDFescape | `pdfescape.com` | Free tier + subscription | 3 | pdf-compress (93/100), pdf-merge-split (92/100), pdf-to-word (76/100) | [pdfescape.com](https://realtest.org/tools/pdfescape.com/) |
-| pdfFiller | `pdffiller.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [pdffiller.com](https://realtest.org/tools/pdffiller.com/) |
 | PDFgear | `pdfgear.com` | Completely free | 3 | pdf-to-word (82/100), pdf-compress (99/100), pdf-merge-split (99/100) | [pdfgear.com](https://realtest.org/tools/pdfgear.com/) |
 | PDF Jetty | `pdfjetty.com` | Completely free | 4 | pdf-to-word (96/100), pdf-compress (98/100), pdf-ocr (96/100), pdf-merge-split (99/100) | [pdfjetty.com](https://realtest.org/tools/pdfjetty.com/) |
 | PDFKit | `pdfkit.uk` | Free tier + subscription | 2 | pdf-to-word (77/100), pdf-merge-split (94/100) | [pdfkit.uk](https://realtest.org/tools/pdfkit.uk/) |
@@ -1707,18 +1510,11 @@
 | PDF Resizer | `pdfresizer.com` | Completely free | 2 | pdf-compress (75/100), pdf-merge-split (99/100) | [pdfresizer.com](https://realtest.org/tools/pdfresizer.com/) |
 | PDF SealBox | `pdfsealbox.com` | Completely free | 1 | image-to-pdf (75/100) | [pdfsealbox.com](https://realtest.org/tools/pdfsealbox.com/) |
 | PDF Set Go | `pdfsetgo.com` | Completely free | 1 | pdf-merge-split (98/100) | [pdfsetgo.com](https://realtest.org/tools/pdfsetgo.com/) |
-| PDFSimpli | `pdfsimpli.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [pdfsimpli.com](https://realtest.org/tools/pdfsimpli.com/) |
 | PDFtoMD | `pdftomd.page` | Completely free | 1 | pdf-to-markdown (88/100) | [pdftomd.page](https://realtest.org/tools/pdftomd.page/) |
 | PDFtoWord.com | `pdftoword.com` | Subscription + credits | 1 | pdf-to-word (91/100) | [pdftoword.com](https://realtest.org/tools/pdftoword.com/) |
-| Pebblely | `pebblely.com` | Paid plans only | 0 | Pricing & capability edges indexed | [pebblely.com](https://realtest.org/tools/pebblely.com/) |
 | PeelMix | `peelmix.com` | Subscription + credits | 1 | audio-pitch-tempo (98/100) | [peelmix.com](https://realtest.org/tools/peelmix.com/) |
-| People Remover | `peopleremover.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [peopleremover.com](https://realtest.org/tools/peopleremover.com/) |
-| PersonalizedSongGifts | `personalizedsonggifts.com` | Free tier + one-time unlock | 0 | Pricing & capability edges indexed | [personalizedsonggifts.com](https://realtest.org/tools/personalizedsonggifts.com/) |
-| PetMona | `petmona.app` | Paid plans only | 0 | Pricing & capability edges indexed | [petmona.app](https://realtest.org/tools/petmona.app/) |
-| PetPicto | `petpicto.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [petpicto.com](https://realtest.org/tools/petpicto.com/) |
 | PFPMaker | `pfpmaker.com` | Subscription + credits | 1 | background-remover (56/100) | [pfpmaker.com](https://realtest.org/tools/pfpmaker.com/) |
 | PhotoAiD | `photoaid.com` | Completely free | 2 | background-remover (48/100), photo-colorizer (64/100) | [photoaid.com](https://realtest.org/tools/photoaid.com/) |
-| Photo to Art | `photointoart.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [photointoart.com](https://realtest.org/tools/photointoart.com/) |
 | Photopea | `photopea.com` | Free tier + subscription | 3 | background-remover (93/100), image-compressor (94/100), image-vectorizer (99/100) | [photopea.com](https://realtest.org/tools/photopea.com/) |
 | Photoroom | `photoroom.com` | Free tier + subscription | 5 | background-remover (86/100), image-generator (86/100), object-remover (88/100), image-upscaler (87/100), ai-product-background (81/100) | [photoroom.com](https://realtest.org/tools/photoroom.com/) |
 | PhotoScissors | `photoscissors.com` | Free tier + credits | 1 | background-remover (85/100) | [photoscissors.com](https://realtest.org/tools/photoscissors.com/) |
@@ -1727,23 +1523,15 @@
 | PhotoToSticker | `phototosticker.org` | Free tier + one-time unlock | 1 | background-remover (55/100) | [phototosticker.org](https://realtest.org/tools/phototosticker.org/) |
 | PIAX | `piax.org` | Hybrid free browser utilities + Monthly/Annual subscriptions + non-expiring Top-Up packs (Monthly $9.9/$19.9/$49.9; Yearly $95/$167/$467; Top Up $10–$500 via Paddle) | 1 | glb-model-viewer (95/100) | [piax.org](https://realtest.org/tools/piax.org/) |
 | PicFina | `picfina.pro` | Free browser-local tools (compress/resize/convert/print size, $0, no login); paid AI Studio via non-expiring credits ($9/100 cr pack, $19/mo 300 cr, $180/yr 3,600 cr) | 1 | image-compressor (94/100) | [picfina.pro](https://realtest.org/tools/picfina.pro/) |
-| PicMaestro | `picmaestro.com` | One-Time Credit Packs (Starter $4.90/500 cr, Popular $14.90/2,000 cr, Value $29.90/5,000 cr; credits never expire, no subscription; Terms note 25 welcome credits for eligible new accounts) | 0 | Pricing & capability edges indexed | [picmaestro.com](https://realtest.org/tools/picmaestro.com/) |
-| PicOnTap | `picontap.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [picontap.com](https://realtest.org/tools/picontap.com/) |
 | PicResize | `picresize.com` | Free tier + subscription | 1 | image-compressor (95/100) | [picresize.com](https://realtest.org/tools/picresize.com/) |
 | Picsart | `picsart.com` | Free tier + subscription | 3 | photo-restoration (69/100), image-upscaler (87/100), background-remover (88/100) | [picsart.com](https://realtest.org/tools/picsart.com/) |
 | Picsvg | `picsvg.com` | Completely free | 1 | image-vectorizer (82/100) | [picsvg.com](https://realtest.org/tools/picsvg.com/) |
 | PicToHD | `pictohd.com` | Free tier + one-time unlock | 1 | image-upscaler (87/100) | [pictohd.com](https://realtest.org/tools/pictohd.com/) |
-| PictureToVideo | `picturetovideo.org` | Paid-only per-second credits (no free trial; 180-day packs from $6.99 / Monthly from $12.90 / Yearly from $139.32) | 0 | Pricing & capability edges indexed | [picturetovideo.org](https://realtest.org/tools/picturetovideo.org/) |
 | PicWish | `picwish.com` | Subscription + credits | 6 | photo-restoration (56/100), image-generator (85/100), background-remover (83/100), image-upscaler (82/100), object-remover (84/100), image-compressor (73/100) | [picwish.com](https://realtest.org/tools/picwish.com/) |
 | PicYep | `picyep.com` | Subscription + credits | 1 | image-generator (83/100) | [picyep.com](https://realtest.org/tools/picyep.com/) |
-| Pika | `pika.art` | Free tier + subscription | 0 | Pricing & capability edges indexed | [pika.art](https://realtest.org/tools/pika.art/) |
-| Pika H3 Flex | `pikah3flex.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [pikah3flex.com](https://realtest.org/tools/pikah3flex.com/) |
 | Pimg.pro | `pimg.pro` | Completely free | 1 | image-resizer (96/100) | [pimg.pro](https://realtest.org/tools/pimg.pro/) |
 | Pitch Tempo | `pitch-tempo.online` | Completely free | 1 | audio-pitch-tempo (97/100) | [pitch-tempo.online](https://realtest.org/tools/pitch-tempo.online/) |
-| Pixel Avatar Generator | `pixelavatargenerator.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [pixelavatargenerator.com](https://realtest.org/tools/pixelavatargenerator.com/) |
-| Pixelbin (Fynd Pixelbin) | `pixelbin.io` | Subscription + credits | 0 | Pricing & capability edges indexed | [pixelbin.io](https://realtest.org/tools/pixelbin.io/) |
 | Pixelcut | `pixelcut.ai` | Free tier + subscription | 5 | image-generator (87/100), image-upscaler (89/100), object-remover (88/100), ai-product-background (79/100), background-remover (91/100) | [pixelcut.ai](https://realtest.org/tools/pixelcut.ai/) |
-| Pixelied | `pixelied.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [pixelied.com](https://realtest.org/tools/pixelied.com/) |
 | Pixlr | `pixlr.com` | Subscription + credits | 6 | photo-restoration (69/100), image-generator (92/100), ai-product-background (69/100), object-remover (90/100), image-upscaler (88/100), background-remover (68/100) | [pixlr.com](https://realtest.org/tools/pixlr.com/) |
 | Pixmage | `pixmage.org` | Free tier + credits | 1 | background-remover (82/100) | [pixmage.org](https://realtest.org/tools/pixmage.org/) |
 | PixShrinks | `pixshrinks.com` | Completely free | 1 | image-compressor (72/100) | [pixshrinks.com](https://realtest.org/tools/pixshrinks.com/) |
@@ -1755,8 +1543,7 @@
 | PocketPDFs | `pocketpdfs.com` | Free tier + subscription | 2 | pdf-compress (98/100), pdf-merge-split (98/100) | [pocketpdfs.com](https://realtest.org/tools/pocketpdfs.com/) |
 | Pokecut | `pokecut.com` | Free tier + subscription | 4 | background-remover (89/100), image-upscaler (89/100), image-generator (89/100), ai-product-background (82/100) | [pokecut.com](https://realtest.org/tools/pokecut.com/) |
 | PoseLoop | `poseloop.app` | Subscription + credits | 3 | image-generator (83/100), image-to-video (85/100), ai-video-creation (85/100) | [poseloop.app](https://realtest.org/tools/poseloop.app/) |
-| Prayer Song Maker | `prayersong.xyz` | Free tier + credits | 0 | Pricing & capability edges indexed | [prayersong.xyz](https://realtest.org/tools/prayersong.xyz/) |
-| Prepostseo | `prepostseo.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [prepostseo.com](https://realtest.org/tools/prepostseo.com/) |
+| PrintLilt | `printlilt.site` | 100% free ($0, no account, ad-free, browser-local photo print size calculator, crop preview, and physical paper-layout PDF exporter) | 1 | image-to-pdf (97/100) | [printlilt.site](https://realtest.org/tools/printlilt.site/) |
 | PrivacyImg | `privacyimg.com` | Completely free | 2 | image-compressor (91/100), remove-exif-data (99/100) | [privacyimg.com](https://realtest.org/tools/privacyimg.com/) |
 | Aspose Free Online Apps | `products.aspose.app` | Free tier + subscription | 3 | pdf-compress (96/100), pdf-ocr (37/100), pdf-merge-split (97/100) | [products.aspose.app](https://realtest.org/tools/products.aspose.app/) |
 | GroupDocs Free Online Apps | `products.groupdocs.app` | Free tier + subscription | 1 | pdf-compress (97/100) | [products.groupdocs.app](https://realtest.org/tools/products.groupdocs.app/) |
@@ -1766,41 +1553,26 @@
 | Holaha QR | `qr.holaha.com` | Free during early access (unlimited no-login static QR; 50 dynamic codes with free account; planned paid tiers not active) | 1 | qr-code-generator (98/100) | [qr.holaha.com](https://realtest.org/tools/qr.holaha.com/) |
 | Quick Image Kit | `quickimagekit.com` | Completely free | 1 | image-compressor (92/100) | [quickimagekit.com](https://realtest.org/tools/quickimagekit.com/) |
 | QuillBot | `quillbot.com` | Free tier + subscription | 1 | ai-detector (97/100) | [quillbot.com](https://realtest.org/tools/quillbot.com/) |
-| Qwen3 TTS | `qwen3tts.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [qwen3tts.com](https://realtest.org/tools/qwen3tts.com/) |
 | RainSleep | `rainsleep.net` | Free no-signup ambient library & 4-track mixer + 3 free AI credits on sign-up + non-expiring one-time credit packs ($9.99/30 cr, $17.99/60 cr via Creem) | 1 | text-to-speech (90/100) | [rainsleep.net](https://realtest.org/tools/rainsleep.net/) |
 | Raphael AI | `raphael.app` | Subscription + credits | 1 | image-generator (75/100) | [raphael.app](https://realtest.org/tools/raphael.app/) |
-| Raphael AI | `raphaelai.pl` | Free tier + credits | 0 | Pricing & capability edges indexed | [raphaelai.pl](https://realtest.org/tools/raphaelai.pl/) |
-| Rapsona | `rapsona.com` | Paid plans only | 0 | Pricing & capability edges indexed | [rapsona.com](https://realtest.org/tools/rapsona.com/) |
 | Ready Studio | `readystudio.co` | Subscription + credits | 2 | background-remover (59/100), image-resizer (92/100) | [readystudio.co](https://realtest.org/tools/readystudio.co/) |
 | Reclip | `reclip.io` | Subscription + credits | 1 | audio-extractor (84/100) | [reclip.io](https://realtest.org/tools/reclip.io/) |
 | Recraft | `recraft.ai` | Free tier + subscription | 4 | object-remover (89/100), background-remover (75/100), image-upscaler (92/100), image-generator (94/100) | [recraft.ai](https://realtest.org/tools/recraft.ai/) |
 | RedKetchup | `redketchup.io` | Free tier + subscription | 1 | image-compressor (92/100) | [redketchup.io](https://realtest.org/tools/redketchup.io/) |
-| ReelCraze | `reelcraze.app` | 18 one-time signup credits + monthly/yearly subscriptions and non-expiring credit packs | 0 | Pricing & capability edges indexed | [reelcraze.app](https://realtest.org/tools/reelcraze.app/) |
-| Reeling | `reeling.app` | Paid plans only | 0 | Pricing & capability edges indexed | [reeling.app](https://realtest.org/tools/reeling.app/) |
-| ReelTada | `reeltada.com` | Paid plans only | 0 | Pricing & capability edges indexed | [reeltada.com](https://realtest.org/tools/reeltada.com/) |
-| Reference2Video | `reference2video.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [reference2video.com](https://realtest.org/tools/reference2video.com/) |
-| Remini | `remini.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [remini.ai](https://realtest.org/tools/remini.ai/) |
 | Removal.AI | `removal.ai` | Subscription + credits | 1 | background-remover (82/100) | [removal.ai](https://realtest.org/tools/removal.ai/) |
 | remove.bg | `remove.bg` | Subscription + credits | 1 | background-remover (89/100) | [remove.bg](https://realtest.org/tools/remove.bg/) |
 | RemovePhotos | `remove.photos` | Completely free | 1 | background-remover (75/100) | [remove.photos](https://realtest.org/tools/remove.photos/) |
 | RemoveBackgroundMusic | `removebackgroundmusic.com` | Subscription + credits | 1 | audio-extractor (94/100) | [removebackgroundmusic.com](https://realtest.org/tools/removebackgroundmusic.com/) |
 | RemoveFree | `removefree.app` | 100% free & unlimited (no signup, full original W×H PNG/WebP & Batch ZIP, no watermark, commercial use allowed) | 1 | background-remover (84/100) | [removefree.app](https://realtest.org/tools/removefree.app/) |
 | remover.work | `remover.work` | Free tier + credits | 1 | background-remover (72/100) | [remover.work](https://realtest.org/tools/remover.work/) |
-| Remove Text From Video | `removetextfromvideo.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [removetextfromvideo.net](https://realtest.org/tools/removetextfromvideo.net/) |
-| Remove Watermark from Video | `removewatermarkfromvideo.org` | Subscription + credits | 0 | Pricing & capability edges indexed | [removewatermarkfromvideo.org](https://realtest.org/tools/removewatermarkfromvideo.org/) |
 | ResizeBatch | `resizebatch.com` | 100% Free ($0, no account, browser-local zero-upload batch processing with no watermarks) | 2 | image-compressor (69/100), image-resizer (95/100) | [resizebatch.com](https://realtest.org/tools/resizebatch.com/) |
 | ResizePixel | `resizepixel.com` | Completely free | 1 | image-compressor (85/100) | [resizepixel.com](https://realtest.org/tools/resizepixel.com/) |
 | Restream | `restream.io` | Free tier + subscription | 1 | audio-extractor (97/100) | [restream.io](https://realtest.org/tools/restream.io/) |
 | RetextImage | `retextimage.com` | Free tier + subscription | 1 | photo-text-editor (92/100) | [retextimage.com](https://realtest.org/tools/retextimage.com/) |
 | Retoucher Online | `retoucher.online` | Subscription + credits | 1 | background-remover (70/100) | [retoucher.online](https://realtest.org/tools/retoucher.online/) |
-| Retouchia | `retouchia.com` | Free daily credit top-up + one-time credit packs (no subscription; free login topped up to 5 cr/day; Basic $9.99/350 cr, Pro $29.99/1,200 cr, 365-day validity) | 0 | Pricing & capability edges indexed | [retouchia.com](https://realtest.org/tools/retouchia.com/) |
 | RetypeWords | `retypewords.com` | Free tier + subscription | 1 | photo-text-editor (78/100) | [retypewords.com](https://realtest.org/tools/retypewords.com/) |
-| Reverso | `reverso.net` | Free tier + subscription | 0 | Pricing & capability edges indexed | [reverso.net](https://realtest.org/tools/reverso.net/) |
 | Riverside | `riverside.fm` | Free tier + subscription | 1 | audio-transcription (95/100) | [riverside.fm](https://realtest.org/tools/riverside.fm/) |
-| RMBG Video | `rmbgvideo.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [rmbgvideo.com](https://realtest.org/tools/rmbgvideo.com/) |
 | AI Room Design | `roomdesign-ai.online` | 2 free trial designs (30d); one-time packs $9.99/60 or $19.99/200 | 1 | ai-room-redesign (89/100) | [roomdesign-ai.online](https://realtest.org/tools/roomdesign-ai.online/) |
-| RoomMaker AI | `roommakerai.org` | Paid plans only | 0 | Pricing & capability edges indexed | [roommakerai.org](https://realtest.org/tools/roommakerai.org/) |
-| roompano | `roompano.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [roompano.com](https://realtest.org/tools/roompano.com/) |
 | Rotato | `rotato.app` | Subscription + credits | 1 | video-compressor (98/100) | [rotato.app](https://realtest.org/tools/rotato.app/) |
 | Runway | `runway.com` | Free tier + subscription | 2 | object-remover (82/100), image-generator (89/100) | [runway.com](https://realtest.org/tools/runway.com/) |
 | Sapling | `sapling.ai` | Free tier + subscription | 2 | ai-paraphraser (79/100), ai-detector (98/100) | [sapling.ai](https://realtest.org/tools/sapling.ai/) |
@@ -1808,13 +1580,10 @@
 | Scanfile | `scanfile.online` | Free tier + credits | 1 | doc-translator (84/100) | [scanfile.online](https://realtest.org/tools/scanfile.online/) |
 | Scribbr | `scribbr.com` | Subscription + credits | 2 | ai-detector (98/100), ai-paraphraser (88/100) | [scribbr.com](https://realtest.org/tools/scribbr.com/) |
 | SeaArt | `seaart.ai` | Free tier + subscription | 4 | background-remover (84/100), image-generator (83/100), image-upscaler (79/100), object-remover (86/100) | [seaart.ai](https://realtest.org/tools/seaart.ai/) |
-| Seedance 2.5 | `seedance25ai.cc` | Free tier + credits | 0 | Pricing & capability edges indexed | [seedance25ai.cc](https://realtest.org/tools/seedance25ai.cc/) |
 | SeedAudio | `seedaudio.now` | Subscription + credits | 1 | text-to-speech (59/100) | [seedaudio.now](https://realtest.org/tools/seedaudio.now/) |
 | Sejda | `sejda.com` | Subscription + credits | 5 | pdf-editor (95/100), pdf-ocr (95/100), pdf-merge-split (97/100), pdf-compress (95/100), pdf-to-word (74/100) | [sejda.com](https://realtest.org/tools/sejda.com/) |
 | SeparateVocals | `separatevocals.com` | Free browser-local Standard mode (up to 5 min, no sign-up, zero-upload 16-bit WAV) + Enhanced HD cloud stems (2 free min on sign-up; Weekly US$4.90/wk, Monthly US$14.99/mo, or non-expiring Pay As You Go from US$4.90/60 min) | 1 | voice-isolator (96/100) | [separatevocals.com](https://realtest.org/tools/separatevocals.com/) |
 | SFXScene | `sfxscene.com` | Subscription + credits | 1 | audio-stem-splitter (85/100) | [sfxscene.com](https://realtest.org/tools/sfxscene.com/) |
-| SharkFoto | `sharkfoto.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [sharkfoto.com](https://realtest.org/tools/sharkfoto.com/) |
-| Sheru Bhai Photo | `sherubhaiphoto.net` | Paid plans only | 0 | Pricing & capability edges indexed | [sherubhaiphoto.net](https://realtest.org/tools/sherubhaiphoto.net/) |
 | ShortPixel | `shortpixel.com` | Subscription + credits | 1 | image-compressor (86/100) | [shortpixel.com](https://realtest.org/tools/shortpixel.com/) |
 | Shrink a PDF | `shrinkapdf.com` | Subscription + credits | 1 | pdf-compress (92/100) | [shrinkapdf.com](https://realtest.org/tools/shrinkapdf.com/) |
 | Simple Image Resizer | `simpleimageresizer.com` | Free tier + subscription | 2 | image-resizer (96/100), pdf-compress (96/100) | [simpleimageresizer.com](https://realtest.org/tools/simpleimageresizer.com/) |
@@ -1824,7 +1593,6 @@
 | Slazzer | `slazzer.com` | Subscription + credits | 1 | background-remover (82/100) | [slazzer.com](https://realtest.org/tools/slazzer.com/) |
 | SlideSpeak | `slidespeak.co` | Subscription + credits | 1 | doc-translator (90/100) | [slidespeak.co](https://realtest.org/tools/slidespeak.co/) |
 | Smallpdf | `smallpdf.com` | Free tier + subscription | 4 | pdf-to-word (89/100), pdf-compress (90/100), pdf-ocr (89/100), pdf-merge-split (92/100) | [smallpdf.com](https://realtest.org/tools/smallpdf.com/) |
-| Smalltown Boy AI | `smalltownboyai.io` | Paid-only generation (free browsing, no free video on sign-up): one-time packs from US$9.90 / 50 credits; Monthly from US$17.91/mo; Yearly from US$191.04/yr | 0 | Pricing & capability edges indexed | [smalltownboyai.io](https://realtest.org/tools/smalltownboyai.io/) |
 | Smodin | `smodin.io` | Free tier + subscription | 2 | ai-detector (91/100), ai-paraphraser (82/100) | [smodin.io](https://realtest.org/tools/smodin.io/) |
 | SnapEdit | `snapedit.app` | Free tier + subscription | 4 | photo-restoration (85/100), image-upscaler (77/100), background-remover (70/100), object-remover (71/100) | [snapedit.app](https://realtest.org/tools/snapedit.app/) |
 | SocialEcho | `socialecho.net` | Free tier + subscription | 3 | ai-paraphraser (79/100), background-remover (49/100), image-resizer (94/100) | [socialecho.net](https://realtest.org/tools/socialecho.net/) |
@@ -1835,163 +1603,101 @@
 | Sonix | `sonix.ai` | Free tier + subscription | 1 | audio-transcription (61/100) | [sonix.ai](https://realtest.org/tools/sonix.ai/) |
 | Sound Tools | `soundtools.app` | Completely free | 7 | audio-transcription (74/100), text-to-speech (87/100), voice-isolator (92/100), audio-stem-splitter (92/100), audio-pitch-tempo (98/100), audio-trimmer (98/100), audio-converter (97/100) | [soundtools.app](https://realtest.org/tools/soundtools.app/) |
 | Speechify | `speechify.com` | Free tier + subscription | 2 | audio-transcription (86/100), text-to-speech (92/100) | [speechify.com](https://realtest.org/tools/speechify.com/) |
-| Speech Text | `speechtext.co` | Subscription + credits | 0 | Pricing & capability edges indexed | [speechtext.co](https://realtest.org/tools/speechtext.co/) |
 | SpeedPainter | `speedpainter.org` | Subscription + credits | 1 | image-to-video (79/100) | [speedpainter.org](https://realtest.org/tools/speedpainter.org/) |
-| Splitter.ai | `splitter.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [splitter.ai](https://realtest.org/tools/splitter.ai/) |
-| SpokesX | `spokesx.com` | Paid plans only | 0 | Pricing & capability edges indexed | [spokesx.com](https://realtest.org/tools/spokesx.com/) |
 | Squoosh | `squoosh.app` | Completely free | 1 | image-compressor (97/100) | [squoosh.app](https://realtest.org/tools/squoosh.app/) |
 | StealthGPT | `stealthgpt.ai` | Free tier + subscription | 2 | ai-paraphraser (79/100), ai-detector (56/100) | [stealthgpt.ai](https://realtest.org/tools/stealthgpt.ai/) |
 | StealthWriter | `stealthwriter.ai` | Free tier + subscription | 2 | ai-paraphraser (87/100), ai-detector (96/100) | [stealthwriter.ai](https://realtest.org/tools/stealthwriter.ai/) |
-| StemTab | `stemtab.app` | 5-min free online preview (exports require paid minutes); non-expiring web packs from $9.98/15 min, no subscription | 0 | Pricing & capability edges indexed | [stemtab.app](https://realtest.org/tools/stemtab.app/) |
 | StencilMaker.app | `stencilmaker.app` | Subscription + credits | 1 | tattoo-stencil-maker (98/100) | [stencilmaker.app](https://realtest.org/tools/stencilmaker.app/) |
 | Stenciltool | `stenciltool.com` | Completely free | 1 | tattoo-stencil-maker (97/100) | [stenciltool.com](https://realtest.org/tools/stenciltool.com/) |
 | Stivio | `stivio.ai` | Subscription + credits | 1 | image-to-video (86/100) | [stivio.ai](https://realtest.org/tools/stivio.ai/) |
 | StyleQRCode | `styleqrcode.com` | Subscription + credits | 1 | qr-code-generator (96/100) | [styleqrcode.com](https://realtest.org/tools/styleqrcode.com/) |
-| StyleSVG | `stylesvg.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [stylesvg.com](https://realtest.org/tools/stylesvg.com/) |
 | Submagic | `submagic.co` | Free tier + subscription | 1 | subtitle-generator (72/100) | [submagic.co](https://realtest.org/tools/submagic.co/) |
 | SubtitleWise | `subtitlewise.com` | Completely free | 1 | subtitle-translator (96/100) | [subtitlewise.com](https://realtest.org/tools/subtitlewise.com/) |
 | Sum | `sumtranscribe.com` | Free tier + subscription | 1 | audio-transcription (85/100) | [sumtranscribe.com](https://realtest.org/tools/sumtranscribe.com/) |
-| Suno | `suno.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [suno.com](https://realtest.org/tools/suno.com/) |
 | SvgTrace | `svgtrace.com` | Free tier + subscription | 1 | image-vectorizer (82/100) | [svgtrace.com](https://realtest.org/tools/svgtrace.com/) |
-| TalkPix | `talkpix.ai` | Prepaid one-time credit packs (no subscription, no free trial) | 0 | Pricing & capability edges indexed | [talkpix.ai](https://realtest.org/tools/talkpix.ai/) |
 | Tankaisuan Photo Limit | `tankaisuan-shiji.airythyme20.chatgpt.site` | Free tier + one-time unlock | 1 | image-compressor (76/100) | [tankaisuan-shiji.airythyme20.chatgpt.site](https://realtest.org/tools/tankaisuan-shiji.airythyme20.chatgpt.site/) |
 | Tatany | `tatany.app` | Free first design + daily free gen; subs $9.9–$39.9/mo (annual $59.40–$238.80); packs $9.9–$199.9 | 1 | image-generator (76/100) | [tatany.app](https://realtest.org/tools/tatany.app/) |
 | Text Match Cut Art | `textmatchcut.art` | Subscription + credits | 2 | image-generator (85/100), ai-video-creation (83/100) | [textmatchcut.art](https://realtest.org/tools/textmatchcut.art/) |
 | TextureCrafter | `texturecrafter.com` | Free starter + One-time lifetime credit packs (8 free credits on email verify, no card; $4.99/60, $9.99/250, $24.99/800, $59.99/2500 credits; plus free accountless browser image converter) | 1 | pixel-art-converter (96/100) | [texturecrafter.com](https://realtest.org/tools/texturecrafter.com/) |
-| Therefor | `therefor.us` | Free tier text-only (40 messages, no card); voice cloning & live calls on Stripe monthly subscriptions: Lite $19/mo, Pro $39/mo | 0 | Pricing & capability edges indexed | [therefor.us](https://realtest.org/tools/therefor.us/) |
 | ThumbGlance | `thumbglance.com` | Completely free | 1 | image-resizer (94/100) | [thumbglance.com](https://realtest.org/tools/thumbglance.com/) |
 | Tidykit | `tidykit.io` | Subscription + credits | 3 | background-remover (59/100), image-vectorizer (95/100), image-to-pdf (99/100) | [tidykit.io](https://realtest.org/tools/tidykit.io/) |
-| Tintmill | `tintmill.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [tintmill.com](https://realtest.org/tools/tintmill.com/) |
-| Tiny Desk AI | `tinydeskai.dev` | Paid plans only | 0 | Pricing & capability edges indexed | [tinydeskai.dev](https://realtest.org/tools/tinydeskai.dev/) |
-| TinyMast | `tinymast.com` | Free, no-login online PDF and image processing toolkit (24-hour auto-deletion) | 0 | Pricing & capability edges indexed | [tinymast.com](https://realtest.org/tools/tinymast.com/) |
 | TinyMusic | `tinymusic.ai` | Subscription + credits | 1 | ai-lyrics-generator (88/100) | [tinymusic.ai](https://realtest.org/tools/tinymusic.ai/) |
 | TinyPNG | `tinypng.com` | Subscription + credits | 1 | image-compressor (93/100) | [tinypng.com](https://realtest.org/tools/tinypng.com/) |
 | TinyWow | `tinywow.com` | Free tier + subscription | 5 | pdf-compress (93/100), pdf-merge-split (95/100), image-compressor (82/100), background-remover (62/100), pdf-to-word (71/100) | [tinywow.com](https://realtest.org/tools/tinywow.com/) |
-| ToneStave | `tonestave.com` | Free 1 full preview/day (no export) + Subscriptions ($19.99/mo+) or Non-expiring Credit Packs ($9.99/1 cr+) | 0 | Pricing & capability edges indexed | [tonestave.com](https://realtest.org/tools/tonestave.com/) |
 | ToolBada | `toolbada.com` | Completely free | 2 | image-compressor (88/100), pdf-merge-split (96/100) | [toolbada.com](https://realtest.org/tools/toolbada.com/) |
 | ToolifyHub.tools | `toolifyhub.tools` | Completely free | 2 | background-remover (69/100), pdf-to-word (93/100) | [toolifyhub.tools](https://realtest.org/tools/toolifyhub.tools/) |
 | ALink Tools | `tools.alinkgram.com` | Completely free | 1 | background-remover (60/100) | [tools.alinkgram.com](https://realtest.org/tools/tools.alinkgram.com/) |
 | Hello Keyboard Tools | `tools.hellokeyboard.com` | Completely free | 2 | background-remover (89/100), image-compressor (92/100) | [tools.hellokeyboard.com](https://realtest.org/tools/tools.hellokeyboard.com/) |
-| ToonBee | `toonbee.app` | Paid plans only | 0 | Pricing & capability edges indexed | [toonbee.app](https://realtest.org/tools/toonbee.app/) |
-| ToonBee AI | `toonbeeai.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [toonbeeai.net](https://realtest.org/tools/toonbeeai.net/) |
-| ToonLilt | `toonlilt.com` | Paid plans only | 0 | Pricing & capability edges indexed | [toonlilt.com](https://realtest.org/tools/toonlilt.com/) |
-| Topaz Labs | `topazlabs.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [topazlabs.com](https://realtest.org/tools/topazlabs.com/) |
 | Trace2SVG | `trace2svg.com` | Completely free | 2 | background-remover (73/100), image-vectorizer (96/100) | [trace2svg.com](https://realtest.org/tools/trace2svg.com/) |
 | Transcreva | `transcreva.net` | Free tier + subscription | 1 | audio-transcription (81/100) | [transcreva.net](https://realtest.org/tools/transcreva.net/) |
 | TranscribeNest | `transcribenest.com` | Free tier (60 min/calendar month, 10 min/file, 3 files/day) + non-expiring pay-as-you-go ($1.99 single-file finish, $6/10h, $12/30h) + Pro subscription ($15/mo or $96/yr for 60h per rolling 30 days) | 2 | audio-transcription (80/100), audio-extractor (98/100) | [transcribenest.com](https://realtest.org/tools/transcribenest.com/) |
 | TransToText | `transtotext.com` | 3 free tasks/day without login (≤30 min); Pro $8/mo | 1 | audio-transcription (77/100) | [transtotext.com](https://realtest.org/tools/transtotext.com/) |
-| TRELLIS 2 | `trellis2.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [trellis2.com](https://realtest.org/tools/trellis2.com/) |
-| TrendSwap | `trendswap.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [trendswap.app](https://realtest.org/tools/trendswap.app/) |
-| TryBuzzcut | `trybuzzcut.com` | 1 free no-signup guard preview (standard res) + no-subscription never-expiring one-time credit packs ($2.99 / $6.99 / $14.99) | 0 | Pricing & capability edges indexed | [trybuzzcut.com](https://realtest.org/tools/trybuzzcut.com/) |
-| Try On Up | `tryonup.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [tryonup.com](https://realtest.org/tools/tryonup.com/) |
 | PlaceMe | `tryplaceme.app` | Subscription + credits | 1 | ai-product-background (71/100) | [tryplaceme.app](https://realtest.org/tools/tryplaceme.app/) |
 | TTSKit | `ttskit.com` | Free tier + one-time unlock | 1 | text-to-speech (86/100) | [ttskit.com](https://realtest.org/tools/ttskit.com/) |
 | ttsMP3 | `ttsmp3.com` | Free tier + subscription | 1 | text-to-speech (90/100) | [ttsmp3.com](https://realtest.org/tools/ttsmp3.com/) |
-| TTSStudio.ai | `ttsstudio.ai` | Paid Subscriptions ($9.99–$99.99/mo or $59.99–$599.99/yr; no free plan on /pricing; export paywalled) | 0 | Pricing & capability edges indexed | [ttsstudio.ai](https://realtest.org/tools/ttsstudio.ai/) |
-| TunedGift | `tunedgift.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [tunedgift.com](https://realtest.org/tools/tunedgift.com/) |
 | Tunenoodle | `tunenoodle.com` | Subscription + credits | 1 | audio-pitch-tempo (96/100) | [tunenoodle.com](https://realtest.org/tools/tunenoodle.com/) |
 | TurboScribe | `turboscribe.ai` | Free tier + subscription | 2 | audio-transcription (72/100), subtitle-generator (66/100) | [turboscribe.ai](https://realtest.org/tools/turboscribe.ai/) |
 | TypePatch | `typepatch.com` | Completely free | 1 | photo-text-editor (85/100) | [typepatch.com](https://realtest.org/tools/typepatch.com/) |
-| TypeWeld | `typeweld.com` | First Standard edit free without sign-up (1 credit) + non-expiring one-time credit packs (Single US$0.99 / 2 credits up to Studio US$39.90 / 300 credits; Standard 1 credit, Pro 4K 2 credits; no subscription) | 0 | Pricing & capability edges indexed | [typeweld.com](https://realtest.org/tools/typeweld.com/) |
-| Udio | `udio.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [udio.com](https://realtest.org/tools/udio.com/) |
 | Sharpniq | `unblurimage.me` | Free tier + credits | 1 | photo-restoration (68/100) | [unblurimage.me](https://realtest.org/tools/unblurimage.me/) |
 | Uncrop AI | `uncropai.pro` | 15 free sign-up credits (30-day expiry) + Monthly $9.9–$44.9/mo + One-time packs $14.9–$99.9 + Annual (per-month equiv $4.9–$35.9/mo, annual total unstated) | 1 | ai-image-extender (82/100) | [uncropai.pro](https://realtest.org/tools/uncropai.pro/) |
 | Undetectable AI | `undetectable.ai` | Free tier + subscription | 2 | ai-paraphraser (81/100), ai-detector (95/100) | [undetectable.ai](https://realtest.org/tools/undetectable.ai/) |
-| Unlimited SVG | `unlimited-svg.net` | Subscription + credits | 0 | Pricing & capability edges indexed | [unlimited-svg.net](https://realtest.org/tools/unlimited-svg.net/) |
 | Unlimited:Waifu2x | `unlimited.waifu2x.net` | Completely free | 1 | image-upscaler (89/100) | [unlimited.waifu2x.net](https://realtest.org/tools/unlimited.waifu2x.net/) |
 | Upscale.media | `upscale.media` | Subscription + credits | 1 | image-upscaler (89/100) | [upscale.media](https://realtest.org/tools/upscale.media/) |
 | Upscalepics | `upscalepics.com` | Free tier + subscription | 3 | background-remover (55/100), image-compressor (92/100), image-upscaler (80/100) | [upscalepics.com](https://realtest.org/tools/upscalepics.com/) |
 | Utility Lab | `utility-lab-preview.zoeejada0033.workers.dev` | Completely free, no-signup client-side browser image resizer & compressor prototype (no paid tiers) | 1 | image-resizer (92/100) | [utility-lab-preview.zoeejada0033.workers.dev](https://realtest.org/tools/utility-lab-preview.zoeejada0033.workers.dev/) |
 | Utilorca | `utilorca.com` | Completely free | 3 | image-compressor (93/100), image-upscaler (82/100), background-remover (75/100) | [utilorca.com](https://realtest.org/tools/utilorca.com/) |
 | UVR Online | `uvr.online` | Unlimited free tracks without login (≤6 min); credit packs $3–$1,000 (also lists $6.50/$12.50 monthly tiers) | 1 | audio-stem-splitter (93/100) | [uvr.online](https://realtest.org/tools/uvr.online/) |
-| Uydi | `uydi.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [uydi.com](https://realtest.org/tools/uydi.com/) |
-| Valmera | `valmera.io` | Free tier + subscription | 0 | Pricing & capability edges indexed | [valmera.io](https://realtest.org/tools/valmera.io/) |
 | VanceAI | `vanceai.com` | Subscription + credits | 3 | photo-restoration (77/100), background-remover (84/100), image-upscaler (88/100) | [vanceai.com](https://realtest.org/tools/vanceai.com/) |
-| Vectorizer.AI | `vectorizer.ai` | Subscription + credits | 0 | Pricing & capability edges indexed | [vectorizer.ai](https://realtest.org/tools/vectorizer.ai/) |
 | Vectorizer.com | `vectorizer.com` | Completely free | 1 | image-vectorizer (94/100) | [vectorizer.com](https://realtest.org/tools/vectorizer.com/) |
-| Vectorizer.io | `vectorizer.io` | Subscription + credits | 0 | Pricing & capability edges indexed | [vectorizer.io](https://realtest.org/tools/vectorizer.io/) |
-| Vector Magic | `vectormagic.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [vectormagic.com](https://realtest.org/tools/vectormagic.com/) |
 | Vectormaker | `vectormaker.co` | Completely free | 1 | image-vectorizer (83/100) | [vectormaker.co](https://realtest.org/tools/vectormaker.co/) |
 | Vectorpea | `vectorpea.com` | Free tier + subscription | 1 | image-vectorizer (98/100) | [vectorpea.com](https://realtest.org/tools/vectorpea.com/) |
-| Vectr | `vectr.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [vectr.com](https://realtest.org/tools/vectr.com/) |
 | VEED | `veed.io` | Free tier + subscription | 1 | video-compressor (86/100) | [veed.io](https://realtest.org/tools/veed.io/) |
-| Vellm | `vellm.app` | AI video/image generation has no free trial and uses non-expiring one-time credit packs ($4.99–$54.99 USD for 30–600 credits, no subscription); free browser-local utilities include Extract Audio & Safe Zone Checker | 0 | Pricing & capability edges indexed | [vellm.app](https://realtest.org/tools/vellm.app/) |
-| Vertopal | `vertopal.com` | Free tier + credits | 0 | Pricing & capability edges indexed | [vertopal.com](https://realtest.org/tools/vertopal.com/) |
 | Vheer | `vheer.com` | Completely free | 2 | image-generator (89/100), background-remover (79/100) | [vheer.com](https://realtest.org/tools/vheer.com/) |
 | VidBreak | `vidbreak.com` | Free tier + credits | 1 | audio-transcription (70/100) | [vidbreak.com](https://realtest.org/tools/vidbreak.com/) |
-| Video Background Remover | `videobackgroundremover.ai` | Free tier + credits | 0 | Pricing & capability edges indexed | [videobackgroundremover.ai](https://realtest.org/tools/videobackgroundremover.ai/) |
 | VideoBee | `videobee.ai` | Free guest video/audio tools (no watermark, 5 GB per file; 30 credits/mo on Free tier) with monthly/yearly subscriptions ($12–$65/mo; $84–$504/yr) | 2 | video-compressor (85/100), audio-extractor (90/100) | [videobee.ai](https://realtest.org/tools/videobee.ai/) |
 | VideoBGCut | `videobgcut.com` | Completely free | 1 | video-background-remover (92/100) | [videobgcut.com](https://realtest.org/tools/videobgcut.com/) |
 | VideoCompress.io | `videocompress.io` | Guest up to 1GB + Free account $0/mo (150 credits, 1.5GB, no 4K) + Monthly $4.99–$59.99/mo (3GB–10GB, 4K) | 1 | video-compressor (93/100) | [videocompress.io](https://realtest.org/tools/videocompress.io/) |
-| VideoEditor AI | `videoeditorai.app` | Subscription + credits | 0 | Pricing & capability edges indexed | [videoeditorai.app](https://realtest.org/tools/videoeditorai.app/) |
 | Video Noise Remover | `videonoiseremover.com` | Free up to 10 min (no login, browser-local, no watermark) + Pro for long files ($9.9/mo, $79/yr, or $4.9 non-expiring 5h pack) | 1 | voice-isolator (86/100) | [videonoiseremover.com](https://realtest.org/tools/videonoiseremover.com/) |
-| videosi | `videosi.io` | 1 free watermarked trial image per account (videos paid-only); packs from $8.90 (10 cr), plans from $29.90/mo (unused credits never expire) | 0 | Pricing & capability edges indexed | [videosi.io](https://realtest.org/tools/videosi.io/) |
 | VideoSmaller | `videosmaller.com` | Completely free | 1 | video-compressor (94/100) | [videosmaller.com](https://realtest.org/tools/videosmaller.com/) |
-| Video Transcriber | `videotranscriber.pro` | Free tier + subscription | 0 | Pricing & capability edges indexed | [videotranscriber.pro](https://realtest.org/tools/videotranscriber.pro/) |
-| Video Upscaler | `videoupscaler.video` | Paid plans only | 0 | Pricing & capability edges indexed | [videoupscaler.video](https://realtest.org/tools/videoupscaler.video/) |
 | VidFixr | `vidfixr.com` | Pay-per-video second-billed pricing without subscriptions (optional free watermarked short preview) | 1 | video-upscaler (71/100) | [vidfixr.com](https://realtest.org/tools/vidfixr.com/) |
 | Vidnoz | `vidnoz.com` | Free tier + subscription | 3 | video-compressor (91/100), voice-isolator (96/100), subtitle-generator (77/100) | [vidnoz.com](https://realtest.org/tools/vidnoz.com/) |
 | ViewMax Studio | `viewmax.studio` | Subscription + credits | 1 | image-generator (82/100) | [viewmax.studio](https://realtest.org/tools/viewmax.studio/) |
 | Viggle | `viggle.ai` | Free tier + subscription | 1 | ai-video-motion-transfer (77/100) | [viggle.ai](https://realtest.org/tools/viggle.ai/) |
-| Viral Rap Video | `viralrapvideo.org` | Paid plans only | 0 | Pricing & capability edges indexed | [viralrapvideo.org](https://realtest.org/tools/viralrapvideo.org/) |
-| Virtual Influ | `virtualinflu.ai` | 50 free signup credits + monthly plans ($29 / $59 / $99 per month) | 0 | Pricing & capability edges indexed | [virtualinflu.ai](https://realtest.org/tools/virtualinflu.ai/) |
 | VirtualStaging.tools | `virtualstaging.tools` | Subscription + credits | 1 | image-resizer (76/100) | [virtualstaging.tools](https://realtest.org/tools/virtualstaging.tools/) |
 | Virvy | `virvy.app` | Subscription + credits | 1 | image-generator (90/100) | [virvy.app](https://realtest.org/tools/virvy.app/) |
 | VisionCortex VTracer | `visioncortex.org` | Completely free | 1 | image-vectorizer (95/100) | [visioncortex.org](https://realtest.org/tools/visioncortex.org/) |
 | VisualFormat | `visualformat.tools` | Completely free | 1 | image-vectorizer (97/100) | [visualformat.tools](https://realtest.org/tools/visualformat.tools/) |
-| VocalRemover | `vocalremover.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [vocalremover.com](https://realtest.org/tools/vocalremover.com/) |
 | Stemivo | `vocalremover.me` | Completely free | 1 | audio-stem-splitter (97/100) | [vocalremover.me](https://realtest.org/tools/vocalremover.me/) |
-| Vocal Remover | `vocalremover.org` | Completely free | 0 | Pricing & capability edges indexed | [vocalremover.org](https://realtest.org/tools/vocalremover.org/) |
 | VocalRemoverApp | `vocalremoverapp.com` | Subscription + credits | 1 | voice-isolator (91/100) | [vocalremoverapp.com](https://realtest.org/tools/vocalremoverapp.com/) |
 | Vocal Remover Online | `vocalremoveronline.com` | Free no-login browser audio editing and local separation; cloud AI offers 2 free trial runs (10 min total), $9.99 one-time pack, or plans from $14.99/mo ($149/yr) | 1 | audio-pitch-tempo (98/100) | [vocalremoveronline.com](https://realtest.org/tools/vocalremoveronline.com/) |
 | Vocal Separator | `vocalseparator.com` | Free tier + credits | 1 | voice-isolator (91/100) | [vocalseparator.com](https://realtest.org/tools/vocalseparator.com/) |
 | Voice.ai | `voice.ai` | Free tier + subscription | 2 | voice-isolator (97/100), audio-stem-splitter (97/100) | [voice.ai](https://realtest.org/tools/voice.ai/) |
-| VoiceEnhancer | `voiceenhancer.co` | Subscription + credits | 0 | Pricing & capability edges indexed | [voiceenhancer.co](https://realtest.org/tools/voiceenhancer.co/) |
 | Voicemaker | `voicemaker.in` | Free tier + subscription | 2 | audio-transcription (78/100), audio-stem-splitter (93/100) | [voicemaker.in](https://realtest.org/tools/voicemaker.in/) |
-| VoiceTestLab | `voicetestlab.com` | Free on-device voice tests + AI hybrid credits (12 vocal tests free forever; AI subscriptions $8.90–$39.90/mo or $85.44–$383.04/yr; one-time credit packs $3.49–$24.90 valid 365 days) | 0 | Pricing & capability edges indexed | [voicetestlab.com](https://realtest.org/tools/voicetestlab.com/) |
 | Voysum | `voysum.com` | Free tier + subscription | 2 | audio-transcription (70/100), video-compressor (93/100) | [voysum.com](https://realtest.org/tools/voysum.com/) |
-| Wan30.net (Independent Wan 3.0 AI Video Platform) | `wan30.net` | Welcome trial credits for new accounts; one-time credit packs US$9.9–$99.9 (100–1,250 credits, no subscription) | 0 | Pricing & capability edges indexed | [wan30.net](https://realtest.org/tools/wan30.net/) |
 | WatchTranslate | `watchtranslate.com` | 20 free signup points; Starter/Plus/Pro $4.99–$19.99/mo ($39.99–$159.99/yr) or $3.99 one-time 200-point pack | 1 | subtitle-translator (97/100) | [watchtranslate.com](https://realtest.org/tools/watchtranslate.com/) |
 | WatermarkClear | `watermarkclear.app` | 100% free, no-account, client-side in-browser watermark & mark removal tool | 1 | watermark-remover (64/100) | [watermarkclear.app](https://realtest.org/tools/watermarkclear.app/) |
 | Watermarkly | `watermarkly.com` | Free tier + subscription | 2 | background-remover (65/100), image-upscaler (78/100) | [watermarkly.com](https://realtest.org/tools/watermarkly.com/) |
 | WatermarkRemover.io | `watermarkremover.io` | Subscription + credits | 2 | watermark-remover (93/100), object-remover (77/100) | [watermarkremover.io](https://realtest.org/tools/watermarkremover.io/) |
 | WatermarkRemover.org | `watermarkremover.org` | Free ≤640px tier (1/day Auto Standard, zero added watermark) + non-expiring one-time credit packs (US$2.99/15 cr to US$29.90/500 cr) + optional Monthly US$9.90 / Yearly US$99.00 subscriptions | 1 | watermark-remover (69/100) | [watermarkremover.org](https://realtest.org/tools/watermarkremover.org/) |
-| WatermarkRemoverVideo | `watermarkremovervideo.com` | Subscription + credits | 0 | Pricing & capability edges indexed | [watermarkremovervideo.com](https://realtest.org/tools/watermarkremovervideo.com/) |
 | Wave.video | `wave.video` | Free tier + subscription | 1 | subtitle-generator (63/100) | [wave.video](https://realtest.org/tools/wave.video/) |
-| Wavel AI | `wavel.ai` | Free tier + subscription | 0 | Pricing & capability edges indexed | [wavel.ai](https://realtest.org/tools/wavel.ai/) |
-| Web2Labs | `web2labs.com` | Free 60 credits/mo (1st export watermark-free); $20/$50/mo subscriptions, $800 one-time Legend, and $12–$270 non-expiring credit packs | 0 | Pricing & capability edges indexed | [web2labs.com](https://realtest.org/tools/web2labs.com/) |
-| websiteplanet.com | `websiteplanet.com` | Completely free | 0 | Pricing & capability edges indexed | [websiteplanet.com](https://realtest.org/tools/websiteplanet.com/) |
 | WeCompress | `wecompress.com` | Completely free | 2 | pdf-compress (96/100), image-compressor (92/100) | [wecompress.com](https://realtest.org/tools/wecompress.com/) |
 | Whisk AI | `whiskailabs.io` | Subscription + credits | 1 | image-generator (86/100) | [whiskailabs.io](https://realtest.org/tools/whiskailabs.io/) |
 | Whisper AI | `whisper-ai.app` | Subscription + credits | 1 | audio-transcription (75/100) | [whisper-ai.app](https://realtest.org/tools/whisper-ai.app/) |
-| Whisper AI Transcribe | `whisperaitranscribe.com` | Paid Subscriptions ($19.99–$109.99/mo or $119.99–$883.99/yr; $9.99/5h add-on for active subscribers; no free plan on /pricing) | 0 | Pricing & capability edges indexed | [whisperaitranscribe.com](https://realtest.org/tools/whisperaitranscribe.com/) |
-| WhisperTranscribe.ai | `whispertranscribe.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [whispertranscribe.ai](https://realtest.org/tools/whispertranscribe.ai/) |
-| WhisperTranscript.ai | `whispertranscript.ai` | Paid plans only | 0 | Pricing & capability edges indexed | [whispertranscript.ai](https://realtest.org/tools/whispertranscript.ai/) |
 | Whisper Web | `whisperweb.art` | Subscription + credits | 1 | audio-extractor (87/100) | [whisperweb.art](https://realtest.org/tools/whisperweb.art/) |
 | Whisper Web | `whisperwebfree.com` | Completely free | 1 | audio-extractor (96/100) | [whisperwebfree.com](https://realtest.org/tools/whisperwebfree.com/) |
 | WhiteBackground | `whitebackground.com` | Subscription + credits | 1 | background-remover (75/100) | [whitebackground.com](https://realtest.org/tools/whitebackground.com/) |
-| WordAi | `wordai.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [wordai.com](https://realtest.org/tools/wordai.com/) |
-| Wordtune | `wordtune.com` | Free tier + subscription | 0 | Pricing & capability edges indexed | [wordtune.com](https://realtest.org/tools/wordtune.com/) |
 | WorkinTool | `workintool.com` | Completely free | 3 | pdf-compress (96/100), pdf-merge-split (91/100), pdf-to-word (85/100) | [workintool.com](https://realtest.org/tools/workintool.com/) |
-| WorldGen (worldgen.lol) | `worldgen.lol` | Free welcome credits on sign-up; subscriptions $19–$199/mo ($190–$1,990/yr) | 0 | Pricing & capability edges indexed | [worldgen.lol](https://realtest.org/tools/worldgen.lol/) |
 | WriteHuman | `writehuman.ai` | Free tier + subscription | 2 | ai-paraphraser (83/100), ai-detector (97/100) | [writehuman.ai](https://realtest.org/tools/writehuman.ai/) |
 | WXSTACK | `wxstack.cn` | Guest no-login 20 one-time trial credits + task credits / membership (paid pricing gated behind WeChat Mini Program sign-in) | 1 | image-upscaler (74/100) | [wxstack.cn](https://realtest.org/tools/wxstack.cn/) |
 | XConvert | `xconvert.com` | Free tier + subscription | 5 | pdf-compress (94/100), pdf-merge-split (94/100), image-compressor (88/100), pdf-to-word (93/100), video-compressor (83/100) | [xconvert.com](https://realtest.org/tools/xconvert.com/) |
-| Xmas Dance AI | `xmasdanceai.com` | Paid only; one-time credits from $3.99 | 0 | Pricing & capability edges indexed | [xmasdanceai.com](https://realtest.org/tools/xmasdanceai.com/) |
 | Xodo | `xodo.com` | Free tier + subscription | 4 | pdf-compress (94/100), pdf-merge-split (95/100), pdf-ocr (90/100), pdf-to-word (91/100) | [xodo.com](https://realtest.org/tools/xodo.com/) |
-| yeha.ai | `yeha.ai` | Free 1/day (Z-Image Turbo); subs $20/mo+ or packs $9.90+ | 0 | Pricing & capability edges indexed | [yeha.ai](https://realtest.org/tools/yeha.ai/) |
 | YIX | `yix.ai` | Subscription + credits | 1 | image-vectorizer (95/100) | [yix.ai](https://realtest.org/tools/yix.ai/) |
 | YouCompress | `youcompress.com` | Completely free | 3 | image-compressor (89/100), pdf-compress (78/100), video-compressor (95/100) | [youcompress.com](https://realtest.org/tools/youcompress.com/) |
-| YourMelody | `yourmelody.ai` | Free 40s preview + one-time song packs (no subscription) | 0 | Pricing & capability edges indexed | [yourmelody.ai](https://realtest.org/tools/yourmelody.ai/) |
 | Transparrot Transcript (YouTube Transcript Generator) | `youtubetranscriptgenerator.org` | Free web tools, no sign-up (server rate limits apply) | 1 | audio-transcription (64/100) | [youtubetranscriptgenerator.org](https://realtest.org/tools/youtubetranscriptgenerator.org/) |
-| YupPop | `yuppop.com` | Local GIF/video tools free; AI dance videos paid-only from $9.99 | 0 | Pricing & capability edges indexed | [yuppop.com](https://realtest.org/tools/yuppop.com/) |
 | YUQUE | `yuque.ai` | 100% Free (No signup, local-first processing) | 1 | pdf-merge-split (97/100) | [yuque.ai](https://realtest.org/tools/yuque.ai/) |
-| Z Video | `z-video.co` | Subscription + credits | 0 | Pricing & capability edges indexed | [z-video.co](https://realtest.org/tools/z-video.co/) |
 | Zamzar | `zamzar.com` | Free tier + subscription | 2 | document-to-mp3 (87/100), pdf-to-word (90/100) | [zamzar.com](https://realtest.org/tools/zamzar.com/) |
 | Zapmatte | `zapmatte.com` | Free tier + credits | 1 | video-background-remover (76/100) | [zapmatte.com](https://realtest.org/tools/zapmatte.com/) |
 | Zeemo | `zeemo.ai` | Free tier + subscription | 1 | image-generator (71/100) | [zeemo.ai](https://realtest.org/tools/zeemo.ai/) |
 | ZequnWeb (Tools & Proportion Calculator) | `zequnweb.com` | Free no-login web tools (studio design packages from $1,800) | 1 | image-to-text (96/100) | [zequnweb.com](https://realtest.org/tools/zequnweb.com/) |
 | ZeroGPT | `zerogpt.com` | Free tier + subscription | 2 | ai-paraphraser (87/100), ai-detector (96/100) | [zerogpt.com](https://realtest.org/tools/zerogpt.com/) |
-| Zoivu | `zoivu.com` | 60 free signup credits (valid 14 days), monthly/annual subscriptions, and 365-day top-up packs | 0 | Pricing & capability edges indexed | [zoivu.com](https://realtest.org/tools/zoivu.com/) |
-| Zombie Couple Video | `zombiecouplevideo.pro` | Free tier + credits | 0 | Pricing & capability edges indexed | [zombiecouplevideo.pro](https://realtest.org/tools/zombiecouplevideo.pro/) |
 | Zubtitle | `zubtitle.com` | Free tier + subscription | 1 | subtitle-generator (72/100) | [zubtitle.com](https://realtest.org/tools/zubtitle.com/) |
