@@ -1,10 +1,10 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 499,
-  "total_benchmarks": 836,
+  "total_platforms": 501,
+  "total_benchmarks": 838,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -4491,6 +4491,41 @@
     {
       "category": "image-compressor",
       "rank": 47,
+      "domain": "imgfitkb.com",
+      "name": "Image to KB",
+      "tested_url": "https://imgfitkb.com/",
+      "tested_at": "2026-12-29",
+      "anchor_id": "anchor_compress_v1",
+      "total_score": 84.1,
+      "honesty_score": 96,
+      "capability_score": 79,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2048x2048 native watermark-free PNG (1,612.7 KB, -61.03% at 2 MB preset, transparency preserved)",
+      "server_speed_s": 32.6,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 39.61,
+        "ssim": 0.9985,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": 61.03,
+        "compression_ratio": 2.57,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-compressor/imgfitkb.com/",
+      "panorama_url": "https://realtest.org/tools/imgfitkb.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-compressor/imgfitkb.com.svg"
+    },
+    {
+      "category": "image-compressor",
+      "rank": 48,
       "domain": "freeconvert.com",
       "name": "FreeConvert Image Compressor",
       "tested_url": "https://www.freeconvert.com/image-compressor",
@@ -4525,7 +4560,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 48,
+      "rank": 49,
       "domain": "birme.net",
       "name": "BIRME",
       "tested_url": "https://www.birme.net/",
@@ -4560,7 +4595,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 49,
+      "rank": 50,
       "domain": "compressnow.com",
       "name": "CompressNow",
       "tested_url": "https://compressnow.com/",
@@ -4595,7 +4630,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 50,
+      "rank": 51,
       "domain": "bulkresizephotos.com",
       "name": "Bulk Resize Photos",
       "tested_url": "https://bulkresizephotos.com/",
@@ -4630,7 +4665,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 51,
+      "rank": 52,
       "domain": "tinywow.com",
       "name": "TinyWow Compress Image Size",
       "tested_url": "https://tinywow.com/image/compress",
@@ -4665,7 +4700,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 52,
+      "rank": 53,
       "domain": "11zon.com",
       "name": "11zon Image Compressor",
       "tested_url": "https://imagecompressor.11zon.com/en/image-compressor/",
@@ -4700,7 +4735,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 53,
+      "rank": 54,
       "domain": "img2go.com",
       "name": "IMG2GO Compress Image",
       "tested_url": "https://www.img2go.com/compress-image",
@@ -4735,7 +4770,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 54,
+      "rank": 55,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/compress-image",
@@ -4770,7 +4805,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 55,
+      "rank": 56,
       "domain": "meimengai.cn",
       "name": "Meimeng AI",
       "tested_url": "https://www.meimengai.cn/image-compression/",
@@ -4805,7 +4840,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 56,
+      "rank": 57,
       "domain": "imagesizeinkb.com",
       "name": "Reduce Image Size in KB",
       "tested_url": "https://imagesizeinkb.com/",
@@ -4840,7 +4875,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 57,
+      "rank": 58,
       "domain": "tankaisuan-shiji.airythyme20.chatgpt.site",
       "name": "Tankaisuan Photo Limit",
       "tested_url": "https://tankaisuan-shiji.airythyme20.chatgpt.site/photo.html",
@@ -4875,7 +4910,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 58,
+      "rank": 59,
       "domain": "picwish.com",
       "name": "PicWish Image Compressor",
       "tested_url": "https://picwish.com/compress-image",
@@ -4910,7 +4945,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 59,
+      "rank": 60,
       "domain": "pixshrinks.com",
       "name": "PixShrinks",
       "tested_url": "https://pixshrinks.com/bulk-image-compressor",
@@ -4945,7 +4980,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 60,
+      "rank": 61,
       "domain": "resizebatch.com",
       "name": "ResizeBatch",
       "tested_url": "https://resizebatch.com/image-compressor",
@@ -4980,7 +5015,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 61,
+      "rank": 62,
       "domain": "handonweb.com",
       "name": "Hand On Web Image Compressor",
       "tested_url": "https://www.handonweb.com/tools/image-compressor",
@@ -5015,7 +5050,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 62,
+      "rank": 63,
       "domain": "qdcto.com",
       "name": "Qdcto",
       "tested_url": "https://qdcto.com/pages/image_compressor.html",
@@ -5050,7 +5085,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 63,
+      "rank": 64,
       "domain": "fotor.com",
       "name": "Fotor Free Image Compressor",
       "tested_url": "https://www.fotor.com/features/image-compressor/",
@@ -5085,7 +5120,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 64,
+      "rank": 65,
       "domain": "kraken.io",
       "name": "Kraken.io Web Interface",
       "tested_url": "https://kraken.io/web-interface",
@@ -23562,6 +23597,41 @@
       "report_url": "https://realtest.org/reviews/ai-video-creation/facelessseries.com/",
       "panorama_url": "https://realtest.org/tools/facelessseries.com/",
       "badge_svg_url": "https://realtest.org/badges/ai-video-creation/facelessseries.com.svg"
+    },
+    {
+      "category": "ai-video-creation",
+      "rank": 9,
+      "domain": "seedance2.ink",
+      "name": "Seedance 2.0 (seedance2.ink)",
+      "tested_url": "https://www.seedance2.ink/",
+      "tested_at": "2026-12-29",
+      "anchor_id": "anchor_aivideo_v1",
+      "total_score": 77.1,
+      "honesty_score": 65,
+      "capability_score": 82.3,
+      "guest_usable": false,
+      "watermark_free": true,
+      "free_output_resolution": "854x480 24.0fps 5.04s native watermark-free MP4 (2,063.7 KB, Auto · HappyWan 480p)",
+      "server_speed_s": 153.32,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/ai-video-creation/seedance2.ink/",
+      "panorama_url": "https://realtest.org/tools/seedance2.ink/",
+      "badge_svg_url": "https://realtest.org/badges/ai-video-creation/seedance2.ink.svg"
     },
     {
       "category": "pdf-to-markdown",
