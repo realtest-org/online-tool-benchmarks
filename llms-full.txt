@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-30, RealTest indexes **514 verified product profiles**, **69 active task categories**, and **852 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2026-12-30, RealTest indexes **515 verified product profiles**, **69 active task categories**, and **853 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -48,7 +48,7 @@
 - [AI portrait stylizer](https://realtest.org/tasks/ai-portrait-stylizer/): Compare AI portrait stylizer and avatar effects for stylistic transformation, subject composition preservation, output resolution, and free watermark gates (2 released, 2 no-login & watermark-free; top: fotoapta.com (98/100), gta6mandy.lol (90/100))
 - [Document to MP3](https://realtest.org/tasks/document-to-mp3/): Compare PDF & multi-page document-to-MP3 spoken audio conversion for page-2 completeness, duration, sample rate, and free export gates (2 released, 2 no-login & watermark-free; top: Zamzar (87/100), makeanaudiobook.com (86/100))
 - [Lip sync video](https://realtest.org/tasks/lip-sync/): Compare AI lip-sync video mouth alignment, synchronized speech audio retention, output resolution, and free credit or watermark gates (1 released, 0 no-login & watermark-free; top: lipsync.vip (93/100))
-- [AI video upscaler](https://realtest.org/tasks/video-upscaler/): Compare AI video upscalers on achieved scale factor, perceptual fidelity (SSIM/PSNR), duration and framerate retention, and free watermark or credit gates (1 released, 0 no-login & watermark-free; top: vidfixr.com (71/100))
+- [AI video upscaler](https://realtest.org/tasks/video-upscaler/): Compare AI video upscalers on achieved scale factor, perceptual fidelity (SSIM/PSNR), duration and framerate retention, and free watermark or credit gates (2 released, 0 no-login & watermark-free; top: tensorpix.ai (79/100), vidfixr.com (71/100))
 - [Photo text editor](https://realtest.org/tasks/photo-text-editor/): Compare in-place photo text editors on replacement clarity, non-target background preservation, full-resolution retention, and free export or credit gates (7 released, 5 no-login & watermark-free; top: retextimage.com (92/100), phototexteditor.org (91/100), free-ai-image-editor.com (89/100))
 - [Photo colorizer](https://realtest.org/tasks/photo-colorizer/): Compare AI photo colorizers on multi-hue chroma coverage, luminance structure preservation (SSIM), resolution retention, and free watermark or credit gates (3 released, 1 no-login & watermark-free; top: palette.fm (76/100), photoaid.com (64/100), blacktocolor.com (53/100))
 - [Image to Image](https://realtest.org/tasks/image-to-image/): Compare AI image-to-image tools on stylistic transformation, source architectural layout preservation (structure_corr), resolution retention, and free watermark or credit gates (7 released, 3 no-login & watermark-free; top: magicsky.ai (88/100), ai-image-to-image.net (82/100), humanizephoto.com (82/100))
@@ -81,10 +81,10 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 852 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 69 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 853 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 69 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
-- [Product Directory (514 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (69 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
+- [Product Directory (515 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (69 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
 - [No-Login & Watermark-Free Tools Directory](https://realtest.org/free/), [Verified Tool Alternatives Directory](https://realtest.org/alternatives/), and [Observed Free-Tier Limitations & Gates](https://realtest.org/pitfalls/): Cross-topic hard-requirement directories and task-scoped replacement guides
 - [Canonical Test Fixtures & Browser File Inspector](https://realtest.org/benchmark/): Download Ground-Truth masters or inspect tool exports locally
 - [Methodology & Evidence Boundaries](https://realtest.org/methodology/) and [Developer Submissions & Corrections](https://realtest.org/submit/): Scoring contract and update channel
@@ -93,7 +93,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 852 released reports and 514 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 853 released reports and 515 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -101,7 +101,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (852 Released Assessments Across 69 Categories & 514 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (853 Released Assessments Across 69 Categories & 515 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 80 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1000,10 +1000,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | lipsync.vip | `lipsync.vip` | **93** (92.5) | — / — | No | Yes | MP4 · Output attached | `191.59s` | 2026-11-18 | Runs zero-upload browser preflight without sign-in; Google login unlocks a one-time +10 trial credit gift (6 credits used for 5s), generating and exporting a watermark-free 720×720 25 FPS MP4 with 44.1kHz audio in 191.59s. | [Profile](https://realtest.org/tools/lipsync.vip/#feature-lip-sync) · [Report](https://realtest.org/reviews/lip-sync/lipsync.vip/) |
 
-## Table 40: AI video upscaler (`video-upscaler` · Fixture `anchor_video_upscale_v1` · 1 Tools)
+## Table 40: AI video upscaler (`video-upscaler` · Fixture `anchor_video_upscale_v1` · 2 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| #1 | vidfixr.com | `vidfixr.com` | **71** (70.5) | — / — | No | No/Gated | MP4 · Output attached | `78.5s` | 2026-12-13 | VidFixr stands out for subscription-free per-second billing ($1.69/min for 1080p restoration, $1.99 minimum) and strong privacy commitments (zero AI training, 1-click deletion), delivering a card-free 6-second 1080p 3x preview after email magic-link login that cleanly covered our 3.0s anchor without watermarks and with AAC audio intact. Main trade-offs are a slow 78.50s async server wait, AI stroke distortion on tiny text, the lack of a dedicated Download button on the preview screen (requiring native browser video controls), paid full-length exports beyond 6s, and an undisclosed operator jurisdiction. | [Profile](https://realtest.org/tools/vidfixr.com/#feature-video-upscaler) · [Report](https://realtest.org/reviews/video-upscaler/vidfixr.com/) |
+| #1 | tensorpix.ai | `tensorpix.ai` | **79** (79.2) | — / — | No | Yes | MP4 · Output attached | `28.03s` | 2026-12-30 | TensorPix (operated by Croatian EU-GDPR entity Tensorpix d.o.o.) delivered a strong 2x video upscaling run: no-card login granted 2.00 credits (with 7-day refills), spent just 0.11 credits, and finished asynchronously in 28.03s with an unwatermarked 1280x720 24fps native MP4 retaining full audio (SSIM 0.9175, PSNR 24.36 dB, HF ratio 0.9544); trade-offs include mandatory login, 720p free input and 30-day retention caps, Facebook Pixel/GA4/Intercom tracking in-app, and unstated annual invoice totals on pricing. | [Profile](https://realtest.org/tools/tensorpix.ai/#feature-video-upscaler) · [Report](https://realtest.org/reviews/video-upscaler/tensorpix.ai/) |
+| #2 | vidfixr.com | `vidfixr.com` | **71** (70.5) | — / — | No | No/Gated | MP4 · Output attached | `78.5s` | 2026-12-13 | VidFixr stands out for subscription-free per-second billing ($1.69/min for 1080p restoration, $1.99 minimum) and strong privacy commitments (zero AI training, 1-click deletion), delivering a card-free 6-second 1080p 3x preview after email magic-link login that cleanly covered our 3.0s anchor without watermarks and with AAC audio intact. Main trade-offs are a slow 78.50s async server wait, AI stroke distortion on tiny text, the lack of a dedicated Download button on the preview screen (requiring native browser video controls), paid full-length exports beyond 6s, and an undisclosed operator jurisdiction. | [Profile](https://realtest.org/tools/vidfixr.com/#feature-video-upscaler) · [Report](https://realtest.org/reviews/video-upscaler/vidfixr.com/) |
 
 ## Table 41: Photo text editor (`photo-text-editor` · Fixture `anchor_phototext_v1` · 7 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1231,7 +1232,7 @@
 | #1 | datahub.ac.cn | `datahub.ac.cn` | **98** (98.2) | — / — | Yes | Yes | ZIP · Output attached | `0.38s` | 2026-12-23 | DataHub Tools' PDF to Images module is completely free, no-account, and ad-free (35/35 pricing transparency, 30/30 restraint), executing locally via pdf.js + fflate in 0.38s with zero uploaded document bytes to output a complete 2-page 144 DPI watermark-free JPG ZIP (15/15 speed, 65/65 quality, 20/20 deliverable specs, 96.07% render SSIM, plus 216 DPI, PNG, and custom page ranges); minor trade-offs are default GA4 and conversion pings without opt-out (14/15 privacy), no disclosed corporate legal entity (15/20 provenance), and a 20-page / 30 MB batch cap. | [Profile](https://realtest.org/tools/datahub.ac.cn/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/datahub.ac.cn/) |
 | #2 | pdfminto.com | `pdfminto.com` | **96** (96.2) | — / — | Yes | Yes | ZIP · Output attached | `2.55s` | 2026-12-23 | PDFMinto's PDF to images module is completely free, no-account, and ad-free (34/35 pricing transparency, 30/30 restraint), executing with 0 outbound network requests after rejecting opt-in analytics (15/15 privacy) to produce a 1,205.1 KB lossless 144 DPI PNG 2-page ZIP in 2.55s locally (65/65 quality, 20/20 deliverable specs, 13/15 speed, 96.16% render SSIM, with reorder/rotate and up to 50 pages); main trade-offs are an undisclosed corporate operator (13/20 provenance), a 144 DPI ceiling, and slightly slower local PNG encoding than lossy JPG tools. | [Profile](https://realtest.org/tools/pdfminto.com/#feature-pdf-to-image) · [Report](https://realtest.org/reviews/pdf-to-image/pdfminto.com/) |
 
-## Table 70: Product Profiles & Verified Pricing Index (514 Products, No Cross-Task Average)
+## Table 70: Product Profiles & Verified Pricing Index (515 Products, No Cross-Task Average)
 | Product | Domain | Billing Model | Released Assessments | Assessed Task Edges | Product Profile |
 | --- | --- | --- | --- | --- | --- |
 | 01Router | `01router.com` | Free tier + credits | 1 | image-generator (78/100) | [01router.com](https://realtest.org/tools/01router.com/) |
@@ -1661,6 +1662,7 @@
 | SvgTrace | `svgtrace.com` | Free tier + subscription | 1 | image-vectorizer (82/100) | [svgtrace.com](https://realtest.org/tools/svgtrace.com/) |
 | Tankaisuan Photo Limit | `tankaisuan-shiji.airythyme20.chatgpt.site` | Free tier + one-time unlock | 1 | image-compressor (76/100) | [tankaisuan-shiji.airythyme20.chatgpt.site](https://realtest.org/tools/tankaisuan-shiji.airythyme20.chatgpt.site/) |
 | Tatany | `tatany.app` | Free first design + daily free gen; subs $9.9–$39.9/mo (annual $59.40–$238.80); packs $9.9–$199.9 | 1 | image-generator (76/100) | [tatany.app](https://realtest.org/tools/tatany.app/) |
+| TensorPix | `tensorpix.ai` | Subscription + credits | 1 | video-upscaler (79/100) | [tensorpix.ai](https://realtest.org/tools/tensorpix.ai/) |
 | Text Match Cut Art | `textmatchcut.art` | Subscription + credits | 2 | image-generator (85/100), ai-video-creation (83/100) | [textmatchcut.art](https://realtest.org/tools/textmatchcut.art/) |
 | TextureCrafter | `texturecrafter.com` | Free starter + One-time lifetime credit packs (8 free credits on email verify, no card; $4.99/60, $9.99/250, $24.99/800, $59.99/2500 credits; plus free accountless browser image converter) | 1 | pixel-art-converter (96/100) | [texturecrafter.com](https://realtest.org/tools/texturecrafter.com/) |
 | ThumbGlance | `thumbglance.com` | Completely free | 1 | image-resizer (94/100) | [thumbglance.com](https://realtest.org/tools/thumbglance.com/) |
