@@ -45,7 +45,7 @@ configs:
 [![Live Dataset CSV](https://img.shields.io/badge/Live_CSV-realtest.org%2Fapi%2Fbenchmarks.csv-08695d)](https://realtest.org/api/benchmarks.csv)
 [![Ground-Truth Fixtures](https://img.shields.io/badge/Fixtures_%26_Inspector-realtest.org%2Fbenchmark-38bdf8)](https://realtest.org/benchmark/)
 
-**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **507 online utility and AI tool platforms** (within **507 verified product profiles**) across **69 scored active task categories** (**70 registered capability protocols**), comprising **845 released native-artifact benchmark assessments** (snapshot generated `2026-12-29`).
+**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **507 online utility and AI tool platforms** (within **507 verified product profiles**) across **69 scored active task categories** (**70 registered capability protocols**), comprising **845 released native-artifact benchmark assessments** (snapshot generated `2026-12-30`).
 
 Unlike subjective review directories or synthetic API leaderboards, every released record in RealTest is executed on a physical **Mac Mini + Chromium (Ego) browser** from an **ordinary anonymous user perspective** using versioned Ground-Truth master fixtures (`anchor_*_v1`), deterministic Python/OpenXML/DSP file inspectors, network-observed server wait timings, and SHA-256 verified evidence chains.
 
@@ -59,7 +59,7 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 
 ---
 
-## What's New in `v2026.12` (`2026-12-29` Snapshot)
+## What's New in `v2026.12` (`2026-12-30` Snapshot)
 
 - **845 Released Native-Artifact Assessments** across **507 benchmarked domains**, **507 verified product profiles**, and **69 scored task categories** (out of **70 active capability protocols**).
 - **Latest Verified Native-Artifact Benchmarks**:
@@ -212,6 +212,6 @@ When citing or redistributing records from this dataset, please preserve **the s
   doi          = {10.5281/zenodo.24921159},
   url          = {https://doi.org/10.5281/zenodo.24921159},
   howpublished = {\url{https://realtest.org/data/}},
-  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-29), 845 native-artifact assessments across 507 platforms and 69 scored categories. Concept DOI: 10.5281/zenodo.24921159; v2026.12.07 DOI: 10.5281/zenodo.24921160. Licensed under CC-BY-4.0.}
+  note         = {Release v2026.12 (Schema v3.0, snapshot 2026-12-30), 845 native-artifact assessments across 507 platforms and 69 scored categories. Concept DOI: 10.5281/zenodo.24921159; v2026.12.07 DOI: 10.5281/zenodo.24921160. Licensed under CC-BY-4.0.}
 }
 ```
