@@ -45,7 +45,7 @@ configs:
 [![Live Dataset CSV](https://img.shields.io/badge/Live_CSV-realtest.org%2Fapi%2Fbenchmarks.csv-08695d)](https://realtest.org/api/benchmarks.csv)
 [![Ground-Truth Fixtures](https://img.shields.io/badge/Fixtures_%26_Inspector-realtest.org%2Fbenchmark-38bdf8)](https://realtest.org/benchmark/)
 
-**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **523 online utility and AI tool platforms** (within **523 verified product profiles**) across **69 scored active task categories** (**70 registered capability protocols**), comprising **869 released native-artifact benchmark assessments** (snapshot generated `2027-01-01`).
+**[RealTest.org](https://realtest.org/)** is an open, reproducible benchmark evaluating **523 online utility and AI tool platforms** (within **523 verified product profiles**) across **69 scored active task categories** (**70 registered capability protocols**), comprising **870 released native-artifact benchmark assessments** (snapshot generated `2027-01-01`).
 
 Unlike subjective review directories or synthetic API leaderboards, every released record in RealTest is executed on a physical **Mac Mini + Chromium (Ego) browser** from an **ordinary anonymous user perspective** using versioned Ground-Truth master fixtures (`anchor_*_v1`), deterministic Python/OpenXML/DSP file inspectors, network-observed server wait timings, and SHA-256 verified evidence chains.
 
@@ -61,16 +61,16 @@ Unlike subjective review directories or synthetic API leaderboards, every releas
 
 ## What's New in `v2027.01` (`2027-01-01` Snapshot)
 
-- **869 Released Native-Artifact Assessments** across **523 benchmarked domains**, **523 verified product profiles**, and **69 scored task categories** (out of **70 active capability protocols**).
+- **870 Released Native-Artifact Assessments** across **523 benchmarked domains**, **523 verified product profiles**, and **69 scored task categories** (out of **70 active capability protocols**).
 - **Latest Verified Native-Artifact Benchmarks**:
   - `image-resizer` — [`batchbg.com`](https://realtest.org/reviews/image-resizer/batchbg.com/) (**93/100** (`93.3`), tested `2027-01-01`, guest-usable & watermark-free)
   - `image-to-3d-model` — [`easyto3d.com`](https://realtest.org/reviews/image-to-3d-model/easyto3d.com/) (**90/100** (`89.8`), tested `2027-01-01`, watermark-free)
   - `image-compressor` — [`batchbg.com`](https://realtest.org/reviews/image-compressor/batchbg.com/) (**81/100** (`80.7`), tested `2027-01-01`, guest-usable & watermark-free)
+  - `ai-video-object-swap` — [`magichour.ai`](https://realtest.org/reviews/ai-video-object-swap/magichour.ai/) (**77/100** (`77.1`), tested `2027-01-01`, guest-usable)
   - `background-remover` — [`batchbg.com`](https://realtest.org/reviews/background-remover/batchbg.com/) (**65/100** (`65`), tested `2027-01-01`, guest-usable & watermark-free)
   - `lip-sync` — [`domoai.app`](https://realtest.org/reviews/lip-sync/domoai.app/) (**57/100** (`57`), tested `2027-01-01`)
   - `image-to-pdf` — [`pngpond.com`](https://realtest.org/reviews/image-to-pdf/pngpond.com/) (**97/100** (`96.8`), tested `2026-12-31`, guest-usable & watermark-free)
   - `qr-code-generator` — [`crewattest.org`](https://realtest.org/reviews/qr-code-generator/crewattest.org/) (**97/100** (`96.5`), tested `2026-12-31`, guest-usable & watermark-free)
-  - `image-resizer` — [`pngpond.com`](https://realtest.org/reviews/image-resizer/pngpond.com/) (**94/100** (`94.4`), tested `2026-12-31`, guest-usable & watermark-free)
 
 ---
 
@@ -89,8 +89,8 @@ Full scoring contracts and scope disclaimers: **[https://realtest.org/methodolog
 
 | Resource | Format | URL | Description |
 | --- | --- | --- | --- |
-| **Open Benchmark Dataset** | JSON (Schema v3.0) | [`https://realtest.org/api/benchmarks.json`](https://realtest.org/api/benchmarks.json) | All 869 released benchmark records across 523 domains with nested deterministic quality metrics & SVG badge URLs |
-| **Tabular Benchmark Dataset** | CSV (UTF-8, 22 cols) | [`https://realtest.org/api/benchmarks.csv`](https://realtest.org/api/benchmarks.csv) | Flat 869-row table ready for `pandas`, `polars`, R, or HuggingFace `datasets` |
+| **Open Benchmark Dataset** | JSON (Schema v3.0) | [`https://realtest.org/api/benchmarks.json`](https://realtest.org/api/benchmarks.json) | All 870 released benchmark records across 523 domains with nested deterministic quality metrics & SVG badge URLs |
+| **Tabular Benchmark Dataset** | CSV (UTF-8, 22 cols) | [`https://realtest.org/api/benchmarks.csv`](https://realtest.org/api/benchmarks.csv) | Flat 870-row table ready for `pandas`, `polars`, R, or HuggingFace `datasets` |
 | **Bilingual Facts Catalogue** | JSON (EN / ZH) | [`https://realtest.org/api/catalog.json`](https://realtest.org/api/catalog.json) | Seven-aspect editorial assessments, structured pricing plans, and SHA-256 asset paths |
 | **Extension Decision Index** | JSON (EN / ZH) | [`https://realtest.org/api/extension-index.json`](https://realtest.org/api/extension-index.json) | Lightweight read-only index powering the Manifest V3 SERP & toolbar decision assistant |
 | **LLM Exhaustive Corpus** | Markdown | [`https://realtest.org/llms-full.txt`](https://realtest.org/llms-full.txt) | Complete Markdown comparison tables across all 69 scored categories & 523 verified product profiles |
@@ -119,7 +119,7 @@ Explore all 69 scored categories at **[https://realtest.org/tasks/](https://real
 
 ---
 
-## Schema & Field Reference (869 Released Benchmark Records)
+## Schema & Field Reference (870 Released Benchmark Records)
 
 Each entry in `benchmarks.json` (`benchmarks[]`) and row in `benchmarks.csv` describes **one verified `(category, domain)` benchmark assessment**:
 
@@ -212,6 +212,6 @@ When citing or redistributing records from this dataset, please preserve **the s
   doi          = {10.5281/zenodo.24921159},
   url          = {https://doi.org/10.5281/zenodo.24921159},
   howpublished = {\url{https://realtest.org/data/}},
-  note         = {Release v2027.01 (Schema v3.0, snapshot 2027-01-01), 869 native-artifact assessments across 523 platforms and 69 scored categories. Concept DOI: 10.5281/zenodo.24921159; v2026.12.07 DOI: 10.5281/zenodo.24921160. Licensed under CC-BY-4.0.}
+  note         = {Release v2027.01 (Schema v3.0, snapshot 2027-01-01), 870 native-artifact assessments across 523 platforms and 69 scored categories. Concept DOI: 10.5281/zenodo.24921159; v2026.12.07 DOI: 10.5281/zenodo.24921160. Licensed under CC-BY-4.0.}
 }
 ```

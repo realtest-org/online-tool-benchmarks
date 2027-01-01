@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2027-01-01, RealTest indexes **523 verified product profiles**, **69 active task categories**, and **869 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2027-01-01, RealTest indexes **523 verified product profiles**, **69 active task categories**, and **870 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -60,7 +60,7 @@
 - [AI Room Redesign](https://realtest.org/tasks/ai-room-redesign/): Compare AI room redesign and virtual staging tools on architectural perspective preservation (structure_corr), genuine interior restyling delta, output resolution retention, and free watermark or credit gates (4 released, 1 no-login & watermark-free; top: roomdesign-ai.online (89/100), airoomdesign.co (52/100), airoomredesign.net (50/100))
 - [Manga & comic image translator](https://realtest.org/tasks/manga-comic-translator/): Compare manga and comic image translators on speech-bubble OCR/inpainting & English typesetting clarity, non-bubble line-art/screentone retention, output resolution preservation, and free export or credit gates (1 released, 0 no-login & watermark-free; top: mangatranslate.com (84/100))
 - [Audio Trimmer](https://realtest.org/tasks/audio-trimmer/): Compare audio trimmers on segment cut duration accuracy (4.0s–11.0s, 7.0s target), spectral fidelity, sample rate and stereo channel retention, and free export format or duration gates (4 released, 3 no-login & watermark-free; top: soundtools.app (98/100), delkaro.de (98/100), cocuyo.ai (97/100))
-- [AI video object swap](https://realtest.org/tasks/ai-video-object-swap/): Compare AI video object & character swap tools on foreground replacement quality, background retention, duration & resolution preservation, and free watermark or credit gates (1 released, 0 no-login & watermark-free; top: anypose.art (79/100))
+- [AI video object swap](https://realtest.org/tasks/ai-video-object-swap/): Compare AI video object & character swap tools on foreground replacement quality, background retention, duration & resolution preservation, and free watermark or credit gates (2 released, 0 no-login & watermark-free; top: anypose.art (79/100), magichour.ai (77/100))
 - [AI Image Extender](https://realtest.org/tasks/ai-image-extender/): Compare AI image extender & outpainting tools on canvas expansion ratio (16:9 / >=1.3x), core subject preservation (core_preservation_corr), border texture synthesis quality, and free watermark or credit gates (2 released, 1 no-login & watermark-free; top: uncropai.pro (82/100), heyopen.ai (79/100))
 - [Image to 3D Model](https://realtest.org/tasks/image-to-3d-model/): Compare AI image-to-3D model generators on exported GLB/OBJ/STL/PLY vertex and face density, valid 3D bounding-box volume, PBR material/texture inclusion, and free export or credit gates (2 released, 0 no-login & watermark-free; top: meshpic.com (93/100), easyto3d.com (90/100))
 - [AI Lyrics Generator](https://realtest.org/tasks/ai-lyrics-generator/): Compare AI lyrics generators on thematic motif recall (5 anchor motifs), [Verse]/[Chorus]/[Bridge] structural compliance, end-rhyme density, and free text copy or export limits (2 released, 0 no-login & watermark-free; top: tinymusic.ai (88/100), yourmelody.ai (74/100))
@@ -81,7 +81,7 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 869 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 69 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 870 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 69 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
 - [Product Directory (523 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (69 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
@@ -93,7 +93,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 869 released reports and 523 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 870 released reports and 523 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -101,7 +101,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (869 Released Assessments Across 69 Categories & 523 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (870 Released Assessments Across 69 Categories & 523 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 81 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1118,10 +1118,11 @@
 | #3 | cocuyo.ai | `cocuyo.ai` | **97** (97.3) | — / — | No | Yes | MP3 · Output attached | `0.32s` | 2026-11-30 | Pure browser-side trimmer slices MP3s in 0.32s (7.03s vs 7.0s target, 99.6% duration accuracy, 0.9998 spectral similarity) with zero server upload and zero credit cost; free login required to download. | [Profile](https://realtest.org/tools/cocuyo.ai/#feature-audio-trimmer) · [Report](https://realtest.org/reviews/audio-trimmer/cocuyo.ai/) |
 | #4 | aiproducertag.com | `aiproducertag.com` | **95** (95.4) | — / — | Yes | Yes | WAV · Output attached | `0.07s` | 2026-12-10 | AI Producer Tag's Audio Trimmer excels in speed, fidelity, and usability—exporting an unwatermarked 24-bit stereo 48 kHz lossless WAV locally in 0.07s with zero audio uploads, no login, and simple subscription-free site pricing—with trade-offs limited to WAV-only export, percentage-based trim sliders, default GA4 telemetry, and boilerplate legal pages omitting operator identity and contact email. | [Profile](https://realtest.org/tools/aiproducertag.com/#feature-audio-trimmer) · [Report](https://realtest.org/reviews/audio-trimmer/aiproducertag.com/) |
 
-## Table 52: AI video object swap (`ai-video-object-swap` · Fixture `anchor_video_obj_swap_v1` · 1 Tools)
+## Table 52: AI video object swap (`ai-video-object-swap` · Fixture `anchor_video_obj_swap_v1` · 2 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | anypose.art | `anypose.art` | **79** (79.4) | — / — | No | Yes | MP4 · Output attached | `121.29s` | 2026-12-03 | Hong Kong-operated cloud video subject-swap studio whose live Google signup granted 80 free credits (beating outdated homepage copy) to accurately isolate subjects and export a watermark-free 854x480 native MP4; trade-offs include a slow 121.29s render wait, 16:9 pillarboxing on square video, undisclosed auxiliary credit fees on the pricing table, and a broken /guide/billing-rules page. | [Profile](https://realtest.org/tools/anypose.art/#feature-ai-video-object-swap) · [Report](https://realtest.org/reviews/ai-video-object-swap/anypose.art/) |
+| #2 | magichour.ai | `magichour.ai` | **77** (77.1) | — / — | Yes | No/Gated | MP4 · Output attached | `61.35s` | 2027-01-01 | Magic Hour (YC W24) combines transparent credit pricing, an unconditional no-training privacy commitment, and 300 cardless starter credits that render a native 4.0s 480×480 MP4 in 61.35s, though free exports carry a 480p cap and corner watermark and its Character Replace prior anthropomorphizes non-human objects. | [Profile](https://realtest.org/tools/magichour.ai/#feature-ai-video-object-swap) · [Report](https://realtest.org/reviews/ai-video-object-swap/magichour.ai/) |
 
 ## Table 53: AI Image Extender (`ai-image-extender` · Fixture `anchor_imgextend_v1` · 2 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1486,7 +1487,7 @@
 | Maestra | `maestra.ai` | Free tier + subscription | 1 | ai-dubbing (96/100) | [maestra.ai](https://realtest.org/tools/maestra.ai/) |
 | Mage | `mage.space` | Subscription + credits | 4 | image-to-video (90/100), image-upscaler (90/100), image-generator (85/100), object-remover (89/100) | [mage.space](https://realtest.org/tools/mage.space/) |
 | MagicEraser.org | `magiceraser.org` | Subscription + credits | 4 | object-remover (89/100), background-remover (85/100), image-upscaler (89/100), image-generator (82/100) | [magiceraser.org](https://realtest.org/tools/magiceraser.org/) |
-| Magic Hour | `magichour.ai` | Free trial + subscriptions (from NT$777/mo or NT$5,880/yr) & non-expiring credit packs (from NT$329.42; TW localized pricing) | 1 | background-remover (88/100) | [magichour.ai](https://realtest.org/tools/magichour.ai/) |
+| Magic Hour | `magichour.ai` | Free trial + subscriptions (from NT$777/mo or NT$5,880/yr) & non-expiring credit packs (from NT$329.42; TW localized pricing) | 2 | background-remover (88/100), ai-video-object-swap (77/100) | [magichour.ai](https://realtest.org/tools/magichour.ai/) |
 | MagicSky AI | `magicsky.ai` | Subscription + credits | 1 | image-to-image (88/100) | [magicsky.ai](https://realtest.org/tools/magicsky.ai/) |
 | Magic Studio | `magicstudio.com` | Free tier + subscription | 3 | object-remover (72/100), image-generator (44/100), background-remover (79/100) | [magicstudio.com](https://realtest.org/tools/magicstudio.com/) |
 | Magnific | `magnific.ai` | Free tier + subscription | 1 | image-generator (95/100) | [magnific.ai](https://realtest.org/tools/magnific.ai/) |
