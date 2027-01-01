@@ -1,10 +1,10 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 522,
-  "total_benchmarks": 864,
+  "total_platforms": 523,
+  "total_benchmarks": 867,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -2321,6 +2321,41 @@
     {
       "category": "background-remover",
       "rank": 65,
+      "domain": "batchbg.com",
+      "name": "BatchBG",
+      "tested_url": "https://batchbg.com/",
+      "tested_at": "2027-01-01",
+      "anchor_id": "anchor_bgremove_v1",
+      "total_score": 65,
+      "honesty_score": 88,
+      "capability_score": 55.2,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Full 2048x2048 native true-Alpha transparent PNG (5.19 MB, watermark-free, 100% pixel retention)",
+      "server_speed_s": 3.53,
+      "metrics": {
+        "mad_band": 0.1746,
+        "sad_k": 66.44,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/background-remover/batchbg.com/",
+      "panorama_url": "https://realtest.org/tools/batchbg.com/",
+      "badge_svg_url": "https://realtest.org/badges/background-remover/batchbg.com.svg"
+    },
+    {
+      "category": "background-remover",
+      "rank": 66,
       "domain": "lightxeditor.com",
       "name": "LightX AI Background Remover",
       "tested_url": "https://www.lightxeditor.com/photo-editing/remove-background/",
@@ -2355,7 +2390,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 66,
+      "rank": 67,
       "domain": "tinywow.com",
       "name": "TinyWow Image Background Remover",
       "tested_url": "https://tinywow.com/image/remove-bg",
@@ -2390,7 +2425,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 67,
+      "rank": 68,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Background Remover",
       "tested_url": "https://www.media.io/ai/ai-tools/bg-remover",
@@ -2425,7 +2460,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 68,
+      "rank": 69,
       "domain": "image-2-image.com",
       "name": "Image to Image (Free Image Tools)",
       "tested_url": "https://image-2-image.com/free-tools?tool=remove#tools",
@@ -2460,7 +2495,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 69,
+      "rank": 70,
       "domain": "bgproof.com",
       "name": "BGProof",
       "tested_url": "https://bgproof.com/",
@@ -2495,7 +2530,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 70,
+      "rank": 71,
       "domain": "erase.bg",
       "name": "Erase.bg",
       "tested_url": "https://www.erase.bg/",
@@ -2530,7 +2565,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 71,
+      "rank": 72,
       "domain": "inpixio.com",
       "name": "inPixio Remove Background",
       "tested_url": "https://www.inpixio.com/remove-background/",
@@ -2565,7 +2600,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 72,
+      "rank": 73,
       "domain": "tools.alinkgram.com",
       "name": "ALink Tools",
       "tested_url": "https://tools.alinkgram.com/remove-background/",
@@ -2600,7 +2635,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 73,
+      "rank": 74,
       "domain": "tidykit.io",
       "name": "Tidykit",
       "tested_url": "https://tidykit.io/zh/remove-background",
@@ -2635,7 +2670,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 74,
+      "rank": 75,
       "domain": "readystudio.co",
       "name": "Ready Studio",
       "tested_url": "https://www.readystudio.co/everyday/luxury-product-background-remover",
@@ -2670,7 +2705,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 75,
+      "rank": 76,
       "domain": "pfpmaker.com",
       "name": "PFPMaker",
       "tested_url": "https://ai.pfpmaker.com/pfpmaker-editor/remove-background",
@@ -2705,7 +2740,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 76,
+      "rank": 77,
       "domain": "phototosticker.org",
       "name": "PhotoToSticker",
       "tested_url": "https://www.phototosticker.org/",
@@ -2740,7 +2775,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 77,
+      "rank": 78,
       "domain": "upscalepics.com",
       "name": "Upscalepics (Background Remover)",
       "tested_url": "https://upscalepics.com/editor?product=BackGroundRemover",
@@ -2775,7 +2810,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 78,
+      "rank": 79,
       "domain": "socialecho.net",
       "name": "SocialEcho (Background Remover)",
       "tested_url": "https://www.socialecho.net/free-tools/background-remover/",
@@ -2810,7 +2845,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 79,
+      "rank": 80,
       "domain": "photoaid.com",
       "name": "PhotoAiD",
       "tested_url": "https://photoaid.com/en/tools/remove-background",
@@ -2845,7 +2880,7 @@
     },
     {
       "category": "background-remover",
-      "rank": 80,
+      "rank": 81,
       "domain": "simplified.com",
       "name": "Simplified",
       "tested_url": "https://simplified.com/ai-photo-editor",
@@ -4806,6 +4841,41 @@
     {
       "category": "image-compressor",
       "rank": 56,
+      "domain": "batchbg.com",
+      "name": "BatchBG",
+      "tested_url": "https://batchbg.com/batch-image-compressor/",
+      "tested_at": "2027-01-01",
+      "anchor_id": "anchor_compress_v1",
+      "total_score": 80.7,
+      "honesty_score": 87,
+      "capability_score": 78,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "2000x2000 watermark-free JPEG by default (422.5 KB; Max width editable, but PNG is silently converted to JPEG)",
+      "server_speed_s": 0.26,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 35.67,
+        "ssim": 0.9962,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": 89.79,
+        "compression_ratio": 9.79,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-compressor/batchbg.com/",
+      "panorama_url": "https://realtest.org/tools/batchbg.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-compressor/batchbg.com.svg"
+    },
+    {
+      "category": "image-compressor",
+      "rank": 57,
       "domain": "img2go.com",
       "name": "IMG2GO Compress Image",
       "tested_url": "https://www.img2go.com/compress-image",
@@ -4840,7 +4910,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 57,
+      "rank": 58,
       "domain": "everytool4u.com",
       "name": "EveryTool4U",
       "tested_url": "https://everytool4u.com/tools/compress-image",
@@ -4875,7 +4945,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 58,
+      "rank": 59,
       "domain": "meimengai.cn",
       "name": "Meimeng AI",
       "tested_url": "https://www.meimengai.cn/image-compression/",
@@ -4910,7 +4980,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 59,
+      "rank": 60,
       "domain": "imagesizeinkb.com",
       "name": "Reduce Image Size in KB",
       "tested_url": "https://imagesizeinkb.com/",
@@ -4945,7 +5015,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 60,
+      "rank": 61,
       "domain": "tankaisuan-shiji.airythyme20.chatgpt.site",
       "name": "Tankaisuan Photo Limit",
       "tested_url": "https://tankaisuan-shiji.airythyme20.chatgpt.site/photo.html",
@@ -4980,7 +5050,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 61,
+      "rank": 62,
       "domain": "picwish.com",
       "name": "PicWish Image Compressor",
       "tested_url": "https://picwish.com/compress-image",
@@ -5015,7 +5085,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 62,
+      "rank": 63,
       "domain": "ovov.ai",
       "name": "OVOV AI",
       "tested_url": "https://ovov.ai/image-compressor",
@@ -5050,7 +5120,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 63,
+      "rank": 64,
       "domain": "pixshrinks.com",
       "name": "PixShrinks",
       "tested_url": "https://pixshrinks.com/bulk-image-compressor",
@@ -5085,7 +5155,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 64,
+      "rank": 65,
       "domain": "resizebatch.com",
       "name": "ResizeBatch",
       "tested_url": "https://resizebatch.com/image-compressor",
@@ -5120,7 +5190,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 65,
+      "rank": 66,
       "domain": "handonweb.com",
       "name": "Hand On Web Image Compressor",
       "tested_url": "https://www.handonweb.com/tools/image-compressor",
@@ -5155,7 +5225,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 66,
+      "rank": 67,
       "domain": "qdcto.com",
       "name": "Qdcto",
       "tested_url": "https://qdcto.com/pages/image_compressor.html",
@@ -5190,7 +5260,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 67,
+      "rank": 68,
       "domain": "fotor.com",
       "name": "Fotor Free Image Compressor",
       "tested_url": "https://www.fotor.com/features/image-compressor/",
@@ -5225,7 +5295,7 @@
     },
     {
       "category": "image-compressor",
-      "rank": 68,
+      "rank": 69,
       "domain": "kraken.io",
       "name": "Kraken.io Web Interface",
       "tested_url": "https://kraken.io/web-interface",
@@ -24931,6 +25001,41 @@
     {
       "category": "image-resizer",
       "rank": 22,
+      "domain": "batchbg.com",
+      "name": "BatchBG",
+      "tested_url": "https://batchbg.com/bulk-image-resizer/",
+      "tested_at": "2027-01-01",
+      "anchor_id": "anchor_imgrsz_v1",
+      "total_score": 93.3,
+      "honesty_score": 88,
+      "capability_score": 95.5,
+      "guest_usable": true,
+      "watermark_free": true,
+      "free_output_resolution": "Exact 1200x800 watermark-free native PNG (59.6 KB, exact 3:2 aspect ratio)",
+      "server_speed_s": 0.13,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": null,
+        "count_binding_score": null,
+        "anatomy_score": null,
+        "psnr_db": 41.84,
+        "ssim": 0.9986,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-resizer/batchbg.com/",
+      "panorama_url": "https://realtest.org/tools/batchbg.com/",
+      "badge_svg_url": "https://realtest.org/badges/image-resizer/batchbg.com.svg"
+    },
+    {
+      "category": "image-resizer",
+      "rank": 23,
       "domain": "myonlineimages.top",
       "name": "MyOnlineImages",
       "tested_url": "https://myonlineimages.top/tools/image-resizer/",
@@ -24965,7 +25070,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 23,
+      "rank": 24,
       "domain": "readystudio.co",
       "name": "Ready Studio",
       "tested_url": "https://www.readystudio.co/everyday#edit-photo",
@@ -25000,7 +25105,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 24,
+      "rank": 25,
       "domain": "utility-lab-preview.zoeejada0033.workers.dev",
       "name": "Utility Lab",
       "tested_url": "https://utility-lab-preview.zoeejada0033.workers.dev/images",
@@ -25035,7 +25140,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 25,
+      "rank": 26,
       "domain": "ovov.ai",
       "name": "OVOV AI",
       "tested_url": "https://ovov.ai/image-resizer",
@@ -25070,7 +25175,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 26,
+      "rank": 27,
       "domain": "imgmov.com",
       "name": "imgmov",
       "tested_url": "https://imgmov.com/zh/resize-image-for-ai-video",
@@ -25105,7 +25210,7 @@
     },
     {
       "category": "image-resizer",
-      "rank": 27,
+      "rank": 28,
       "domain": "virtualstaging.tools",
       "name": "VirtualStaging.tools",
       "tested_url": "https://virtualstaging.tools/mls-photo-resizer",
