@@ -1,6 +1,6 @@
 # RealTest.org — Independent Fixed-Fixture Online Tool Benchmarks
 
-> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2027-01-01, RealTest indexes **526 verified product profiles**, **69 active task categories**, and **874 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
+> RealTest.org evaluates online utility and AI tools anonymously from an ordinary user perspective on a physical Mac Mini + AI Agent + Ego Chromium browser. As of 2027-01-01, RealTest indexes **526 verified product profiles**, **69 active task categories**, and **876 released native-artifact benchmark reports**. Operator provenance and verified site-wide pricing are maintained on product profiles (`/tools/<domain>/`), while task capabilities are scored independently per fixture edge (`/reviews/<category>/<domain>/`) with SHA-256 evidence chains and zero cross-task product average scores.
 
 ## Core Evaluation Principles & Scope Boundaries
 - **Anonymous Ordinary-User Flow**: Zero vendor-supplied VIP accounts. Guest usability, watermarks, silent client-side pre-downscaling, and paywall gates are recorded as verifiable facts.
@@ -31,7 +31,7 @@
 - [AI video motion transfer](https://realtest.org/tasks/ai-video-motion-transfer/): Compare AI video motion transfer fidelity, temporal motion alignment, subject identity retention, duration limits and watermark gates (2 released, 0 no-login & watermark-free; top: pixverse.ai (78/100), viggle.ai (77/100))
 - [AI video & audio dubbing](https://realtest.org/tasks/ai-dubbing/): Compare cross-lingual video dubbing fidelity, speech synthesis naturalness, temporal alignment, duration retention and free export watermark gates (3 released, 0 no-login & watermark-free; top: maestra.ai (96/100), dubbingnow.com (94/100), kapwing.com (94/100))
 - [Subtitle generator](https://realtest.org/tasks/subtitle-generator/): Compare video subtitle generation alignment accuracy, word error rate (WER), timestamp overlap, SRT/VTT formatting and free export limits (10 released, 2 no-login & watermark-free; top: clipscript.app (84/100), happyscribe.com (84/100), clideo.com (79/100))
-- [Audio & text translation](https://realtest.org/tasks/audio-translation/): Compare cross-lingual speech and text translation accuracy, keyword recall, format validity and free tier limits (1 released, 0 no-login & watermark-free; top: clideo.com (80/100))
+- [Audio & text translation](https://realtest.org/tasks/audio-translation/): Compare cross-lingual speech and text translation accuracy, keyword recall, format validity and free tier limits (3 released, 0 no-login & watermark-free; top: clideo.com (80/100), whisper-ai.app (77/100), sonix.ai (71/100))
 - [Music stem splitter](https://realtest.org/tasks/audio-stem-splitter/): Compare music stem separation quality, stem isolation fidelity, acoustic quality and free export limits (8 released, 2 no-login & watermark-free; top: vocalremover.me (97/100), voice.ai (97/100), mvsep.com (94/100))
 - [AI image to video](https://realtest.org/tasks/image-to-video/): Compare AI image-to-video dynamic generation quality, temporal motion smoothness, resolution retention, duration and free watermark gates (7 released, 0 no-login & watermark-free; top: mage.space (90/100), stivio.ai (86/100), poseloop.app (85/100))
 - [AI Song Generator](https://realtest.org/tasks/ai-song-generator/): Compare AI song generators on vocal and arrangement naturalness, full-song duration, acoustic sample rate, and free audio download or paywall gates (2 released, 0 no-login & watermark-free; top: flowmusicai.pro (90/100), sharkfoto.com (88/100))
@@ -81,7 +81,7 @@
 
 ## Key Entry Points & Machine-Readable Datasets
 - [State of "Free Online Tools" 2026 — Empirical Research Report](https://realtest.org/research/free-online-tools-report-2026/): Category paywall vs. guest-clean rates, three SHA-256 forensic degradation case studies, and CDP-verified zero-upload browser tools
-- [Complete Benchmark Corpus (Markdown Tables · All 874 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 69 categories
+- [Complete Benchmark Corpus (Markdown Tables · All 876 Reports)](https://realtest.org/llms-full.txt): Exhaustive structured tables across all 69 categories
 - [Open JSON Benchmark Dataset (CC-BY-4.0)](https://realtest.org/api/benchmarks.json) and [Open CSV Dataset](https://realtest.org/api/benchmarks.csv) (Zenodo DOI: [10.5281/zenodo.24921159](https://doi.org/10.5281/zenodo.24921159) · Public Mirrors: [GitHub](https://github.com/realtest-org/online-tool-benchmarks) · [Hugging Face](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks)): Machine-readable metrics and scores
 - [Facts Catalogue JSON](https://realtest.org/api/catalog.json) and [Browser Extension Decision Index](https://realtest.org/api/extension-index.json): Full pricing plans and seven-aspect decision facts
 - [Product Directory (526 Indexed Products)](https://realtest.org/tools/) and [Task Topics Directory (69 Categories)](https://realtest.org/tasks/): Browse by product node or task edge
@@ -93,7 +93,7 @@
 - [Chinese Version (简体中文)](https://realtest.org/zh/): [Chinese llms.txt](https://realtest.org/zh/llms.txt) and [Chinese llms-full.txt](https://realtest.org/zh/llms-full.txt)
 
 ## Optional
-- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 874 released reports and 526 product profiles
+- [Exhaustive Benchmark Tables (llms-full.txt)](https://realtest.org/llms-full.txt): Complete Markdown tables for all 876 released reports and 526 product profiles
 - [AI Discovery Summary (/ai/summary.json)](https://realtest.org/ai/summary.json), [AI FAQ (/ai/faq.json)](https://realtest.org/ai/faq.json), and [AI Service Definition (/ai/service.json)](https://realtest.org/ai/service.json)
 - [Extension Unpacked Bundle (.zip)](https://realtest.org/downloads/realtest-extension.zip)
 - [Privacy Policy](https://realtest.org/privacy/) and [Terms of Use & Disclaimers](https://realtest.org/terms/): CC BY 4.0 citation rules and official contacts (hello@realtest.org / privacy@realtest.org)
@@ -101,7 +101,7 @@
 
 ---
 
-# Complete Machine-Readable Benchmark Tables (874 Released Assessments Across 69 Categories & 526 Indexed Products)
+# Complete Machine-Readable Benchmark Tables (876 Released Assessments Across 69 Categories & 526 Indexed Products)
 
 ## Table 1: Background removal (`background-remover` · Fixture `anchor_bgremove_v1` · 81 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -834,10 +834,12 @@
 | #9 | turboscribe.ai | `turboscribe.ai` | **66** (66.2) | — / — | No | No/Gated | SRT · Output attached | `24.4s` | 2026-11-05 | TurboScribe provides 3 free daily video subtitle generations (up to 30 min/video, no credit card; Unlimited from $10/mo billed yearly), processing the 15.5s video anchor in 24.4s in Whale mode with customizable segment rules and native .SRT/.VTT exports, though cue 1 includes a free-tier attribution prefix. | [Profile](https://realtest.org/tools/turboscribe.ai/#feature-subtitle-generator) · [Report](https://realtest.org/reviews/subtitle-generator/turboscribe.ai/) |
 | #10 | wave.video | `wave.video` | **63** (63.4) | — / — | No | No/Gated | SRT · Output attached | `6.97s` | 2026-11-22 | Requires account login on a 14-day free trial (5 min/mo caption quota); processed the 15.5s anchor in 6.97s and exported an unwatermarked 305 B .srt via Captions → Settings (100% format compliance), though spelled-out tokens and missing tail digits raised WER to 77.78%. | [Profile](https://realtest.org/tools/wave.video/#feature-subtitle-generator) · [Report](https://realtest.org/reviews/subtitle-generator/wave.video/) |
 
-## Table 23: Audio & text translation (`audio-translation` · Fixture `anchor_audiotrans_v1` · 1 Tools)
+## Table 23: Audio & text translation (`audio-translation` · Fixture `anchor_audiotrans_v1` · 3 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #1 | clideo.com | `clideo.com` | **80** (80.3) | — / — | No | No/Gated | SRT · Output attached | `4.1s` | 2026-11-12 | Clideo completed cloud speech recognition and Spanish translation in 4.10s on the 10s benchmark audio, allowing free accounts to directly export standard compliant .SRT subtitle files with 60.0% keyword recall. | [Profile](https://realtest.org/tools/clideo.com/#feature-audio-translation) · [Report](https://realtest.org/reviews/audio-translation/clideo.com/) |
+| #2 | whisper-ai.app | `whisper-ai.app` | **77** (76.8) | — / — | No | Yes | TXT · Output attached | `6.16s` | 2027-01-01 | Whisper AI earns 76.8 overall with 5 free signup minutes, 6.16s sync Chinese translation, candid TXT-only upfront disclosure, and clean watermark-free native .txt delivery (74.3% accuracy, 80.0% keyword recall); drawbacks are the lack of timestamped SRT/VTT translation exports, tucked-away export UI inside the reopened Translate modal, and undisclosed legal entity and media retention timelines. | [Profile](https://realtest.org/tools/whisper-ai.app/#feature-audio-translation) · [Report](https://realtest.org/reviews/audio-translation/whisper-ai.app/) |
+| #3 | sonix.ai | `sonix.ai` | **71** (70.6) | — / — | No | No/Gated | SRT · Output attached | `4.86s` | 2027-01-01 | Sonix delivers 70.6 overall with a no-card 30-min trial covering ASR plus 54+ language translation (4.86s async wait), 15+ pro export formats (SRT/VTT/DOCX/FCPXML), transparent pricing, and SOC 2/HIPAA compliance; drawbacks are double duration billing across transcription plus translation and an upgrade banner line injected into free SRT exports. | [Profile](https://realtest.org/tools/sonix.ai/#feature-audio-translation) · [Report](https://realtest.org/reviews/audio-translation/sonix.ai/) |
 
 ## Table 24: Music stem splitter (`audio-stem-splitter` · Fixture `anchor_stem_v1` · 8 Tools)
 | # | Product | Domain | Score | Honesty / Cap | Guest | Watermark-Free | Tested Export | Server Wait | Tested Date | One-Sentence Verdict | Links |
@@ -1675,7 +1677,7 @@
 | Solvely.ai | `solvely.ai` | Free tier + subscription | 1 | ai-detector (63/100) | [solvely.ai](https://realtest.org/tools/solvely.ai/) |
 | SolveNook | `solvenooktools.com` | Completely free | 3 | pdf-to-word (96/100), pdf-compress (98/100), pdf-merge-split (100/100) | [solvenooktools.com](https://realtest.org/tools/solvenooktools.com/) |
 | Song Slower | `songslower.com` | Completely free | 1 | audio-pitch-tempo (97/100) | [songslower.com](https://realtest.org/tools/songslower.com/) |
-| Sonix | `sonix.ai` | Free tier + subscription | 1 | audio-transcription (61/100) | [sonix.ai](https://realtest.org/tools/sonix.ai/) |
+| Sonix | `sonix.ai` | Free tier + subscription | 2 | audio-transcription (61/100), audio-translation (71/100) | [sonix.ai](https://realtest.org/tools/sonix.ai/) |
 | Sound Tools | `soundtools.app` | Completely free | 7 | audio-transcription (74/100), text-to-speech (87/100), voice-isolator (92/100), audio-stem-splitter (92/100), audio-pitch-tempo (98/100), audio-trimmer (98/100), audio-converter (97/100) | [soundtools.app](https://realtest.org/tools/soundtools.app/) |
 | Speechify | `speechify.com` | Free tier + subscription | 2 | audio-transcription (86/100), text-to-speech (92/100) | [speechify.com](https://realtest.org/tools/speechify.com/) |
 | SpeedPainter | `speedpainter.org` | Subscription + credits | 1 | image-to-video (79/100) | [speedpainter.org](https://realtest.org/tools/speedpainter.org/) |
@@ -1762,7 +1764,7 @@
 | Wave.video | `wave.video` | Free tier + subscription | 1 | subtitle-generator (63/100) | [wave.video](https://realtest.org/tools/wave.video/) |
 | WeCompress | `wecompress.com` | Completely free | 2 | pdf-compress (96/100), image-compressor (92/100) | [wecompress.com](https://realtest.org/tools/wecompress.com/) |
 | Whisk AI | `whiskailabs.io` | Subscription + credits | 1 | image-generator (86/100) | [whiskailabs.io](https://realtest.org/tools/whiskailabs.io/) |
-| Whisper AI | `whisper-ai.app` | Subscription + credits | 1 | audio-transcription (75/100) | [whisper-ai.app](https://realtest.org/tools/whisper-ai.app/) |
+| Whisper AI | `whisper-ai.app` | Subscription + credits | 2 | audio-transcription (75/100), audio-translation (77/100) | [whisper-ai.app](https://realtest.org/tools/whisper-ai.app/) |
 | Whisper Web | `whisperweb.art` | Subscription + credits | 1 | audio-extractor (87/100) | [whisperweb.art](https://realtest.org/tools/whisperweb.art/) |
 | Whisper Web | `whisperwebfree.com` | Completely free | 1 | audio-extractor (96/100) | [whisperwebfree.com](https://realtest.org/tools/whisperwebfree.com/) |
 | WhiteBackground | `whitebackground.com` | Subscription + credits | 1 | background-remover (75/100) | [whitebackground.com](https://realtest.org/tools/whitebackground.com/) |
