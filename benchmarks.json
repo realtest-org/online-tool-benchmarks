@@ -3,8 +3,8 @@
   "generated_at": "2027-01-01",
   "license": "CC-BY-4.0",
   "citation_url": "https://realtest.org/methodology/",
-  "total_platforms": 523,
-  "total_benchmarks": 870,
+  "total_platforms": 524,
+  "total_benchmarks": 871,
   "categories": [
     "background-remover",
     "image-compressor",
@@ -10966,6 +10966,41 @@
     {
       "category": "image-generator",
       "rank": 36,
+      "domain": "rivya.ai",
+      "name": "Rivya AI",
+      "tested_url": "https://rivya.ai/image",
+      "tested_at": "2027-01-01",
+      "anchor_id": "anchor_t2i_v1",
+      "total_score": 85,
+      "honesty_score": 78,
+      "capability_score": 88,
+      "guest_usable": false,
+      "watermark_free": true,
+      "free_output_resolution": "1254×1254 unwatermarked native RGB PNG (2.87 MB, GPT Image 2.6 Economy, 5 credits)",
+      "server_speed_s": 27.98,
+      "metrics": {
+        "mad_band": null,
+        "sad_k": null,
+        "text_rendering_score": 25,
+        "count_binding_score": 20,
+        "anatomy_score": 20,
+        "psnr_db": null,
+        "ssim": null,
+        "edge_corr": null,
+        "hf_ratio": null,
+        "unmasked_psnr_db": null,
+        "reduction_pct": null,
+        "compression_ratio": null,
+        "text_retention_pct": null,
+        "table_cell_count": null
+      },
+      "report_url": "https://realtest.org/reviews/image-generator/rivya.ai/",
+      "panorama_url": "https://realtest.org/tools/rivya.ai/",
+      "badge_svg_url": "https://realtest.org/badges/image-generator/rivya.ai.svg"
+    },
+    {
+      "category": "image-generator",
+      "rank": 37,
       "domain": "mage.space",
       "name": "Mage (Mango 4 Image Generator)",
       "tested_url": "https://www.mage.space/advanced",
@@ -11000,7 +11035,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 37,
+      "rank": 38,
       "domain": "picwish.com",
       "name": "PicWish (AI Art Generator)",
       "tested_url": "https://picwish.com/ai-art-generator",
@@ -11035,7 +11070,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 38,
+      "rank": 39,
       "domain": "textmatchcut.art",
       "name": "Text Match Cut Art (AI Image Generator)",
       "tested_url": "https://textmatchcut.art/image",
@@ -11070,7 +11105,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 39,
+      "rank": 40,
       "domain": "createimage.online",
       "name": "Create Image (GPT Image 2)",
       "tested_url": "https://createimage.online/ai-image-generator",
@@ -11105,7 +11140,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 40,
+      "rank": 41,
       "domain": "seaart.ai",
       "name": "SeaArt",
       "tested_url": "https://www.seaart.ai/create/image",
@@ -11140,7 +11175,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 41,
+      "rank": 42,
       "domain": "fotor.com",
       "name": "Fotor (AI Image Generator)",
       "tested_url": "https://www.fotor.com/ai-image-generator/",
@@ -11175,7 +11210,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 42,
+      "rank": 43,
       "domain": "lightxeditor.com",
       "name": "LightX AI Image Generator",
       "tested_url": "https://www.lightxeditor.com/photo-editing/ai-image-generator/",
@@ -11210,7 +11245,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 43,
+      "rank": 44,
       "domain": "aiease.ai",
       "name": "AI Ease",
       "tested_url": "https://www.aiease.ai/ai-image-generator/?tab=text-to-image",
@@ -11245,7 +11280,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 44,
+      "rank": 45,
       "domain": "seedream6.dev",
       "name": "Seedream6",
       "tested_url": "https://seedream6.dev/generate/image",
@@ -11280,7 +11315,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 45,
+      "rank": 46,
       "domain": "picyep.com",
       "name": "PicYep",
       "tested_url": "https://picyep.com/",
@@ -11315,7 +11350,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 46,
+      "rank": 47,
       "domain": "poseloop.app",
       "name": "PoseLoop",
       "tested_url": "https://poseloop.app/ai-image-generator",
@@ -11350,7 +11385,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 47,
+      "rank": 48,
       "domain": "inpixio.com",
       "name": "inPixio AI Text to Image Generator",
       "tested_url": "https://online.inpixio.com/en",
@@ -11385,7 +11420,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 48,
+      "rank": 49,
       "domain": "magiceraser.org",
       "name": "MagicEraser.org (MagicEraser 6.0 Text-to-Image)",
       "tested_url": "https://magiceraser.org/ai-image-editor/",
@@ -11420,7 +11455,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 49,
+      "rank": 50,
       "domain": "viewmax.studio",
       "name": "ViewMax Studio",
       "tested_url": "https://viewmax.studio/nano-banana-2-1",
@@ -11455,7 +11490,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 50,
+      "rank": 51,
       "domain": "generowanieobrazow.com",
       "name": "generowanieobrazow.com",
       "tested_url": "https://generowanieobrazow.com/",
@@ -11490,7 +11525,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 51,
+      "rank": 52,
       "domain": "letsenhance.io",
       "name": "Let's Enhance (AI Image Generator)",
       "tested_url": "https://letsenhance.io/image-generation",
@@ -11525,7 +11560,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 52,
+      "rank": 53,
       "domain": "aiimagegenerator.org",
       "name": "AI Image Generator",
       "tested_url": "https://www.aiimagegenerator.org/",
@@ -11560,7 +11595,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 53,
+      "rank": 54,
       "domain": "fabbo.ai",
       "name": "Fabbo",
       "tested_url": "https://fabbo.ai/ai-image-generator",
@@ -11595,7 +11630,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 54,
+      "rank": 55,
       "domain": "01router.com",
       "name": "01Router",
       "tested_url": "https://01router.com/playground",
@@ -11630,7 +11665,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 55,
+      "rank": 56,
       "domain": "pixwit.ai",
       "name": "Pixwit",
       "tested_url": "https://pixwit.ai/ai-image-generator",
@@ -11665,7 +11700,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 56,
+      "rank": 57,
       "domain": "imgai.ai",
       "name": "ImgAI",
       "tested_url": "https://imgai.ai/ai-image-generator",
@@ -11700,7 +11735,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 57,
+      "rank": 58,
       "domain": "tatany.app",
       "name": "Tatany",
       "tested_url": "https://tatany.app/ai-tattoo-generator",
@@ -11735,7 +11770,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 58,
+      "rank": 59,
       "domain": "media.io",
       "name": "Wondershare Media.io AI Image Generator",
       "tested_url": "https://www.media.io/ai/text-to-image",
@@ -11770,7 +11805,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 59,
+      "rank": 60,
       "domain": "raphael.app",
       "name": "Raphael AI (AI Image Generator)",
       "tested_url": "https://raphael.app/",
@@ -11805,7 +11840,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 60,
+      "rank": 61,
       "domain": "zeemo.ai",
       "name": "Zeemo",
       "tested_url": "https://zeemo.ai/ai/image-generator",
@@ -11840,7 +11875,7 @@
     },
     {
       "category": "image-generator",
-      "rank": 61,
+      "rank": 62,
       "domain": "magicstudio.com",
       "name": "Magic Studio (AI Art Generator)",
       "tested_url": "https://magicstudio.com/zh/ai-art-generator/",
